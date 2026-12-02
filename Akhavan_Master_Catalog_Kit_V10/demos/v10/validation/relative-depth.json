@@ -1,0 +1,6 @@
+{
+  "status": "RELATIVE_DEPTH_REVIEW",
+  "engine": "Depth Anything V2 Small",
+  "model_sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+  "higher_is_nearer": true
+}

@@ -1,0 +1,11 @@
+{
+  "category": "detergent",
+  "fixture": "hero",
+  "denoise": false,
+  "samples": 32,
+  "device": "auto",
+  "resolution": [
+    1630,
+    1040
+  ]
+}

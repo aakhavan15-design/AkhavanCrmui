@@ -1,0 +1,263 @@
+{
+  "status": "VISUAL_REVIEW_REQUIRED",
+  "synthetic": true,
+  "pages": [
+    {
+      "page": 1,
+      "family": "Citrus beverages",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": [
+        {
+          "hero_sha256": "ebceb24ed862d5314b69c43e0cbc4965b84e4220f59bcb9b48823fb36632f4b7",
+          "reviewer": "V10 synthetic validation"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "family": "Citrus beverages",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 59.0,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.27,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "BEV-STUDIO-01",
+          "box_mm": [
+            44.17,
+            19.0,
+            24.647,
+            66.301
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        },
+        {
+          "id": "BEV-STUDIO-02",
+          "box_mm": [
+            90.497,
+            30.023,
+            22.011,
+            55.355
+          ],
+          "native_ppi": 309.27,
+          "measured_scale": true
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "family": "Coffee",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": [
+        {
+          "hero_sha256": "761e0529fed8819a8ad18de6fa7be3b73efe752f4f28aa56771a6fb4367b17d6",
+          "reviewer": "V10 synthetic validation"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "family": "Coffee",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 55.92,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.87,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "COF-STUDIO-01",
+          "box_mm": [
+            42.417,
+            19.0,
+            28.128,
+            62.191
+          ],
+          "native_ppi": 312.44,
+          "measured_scale": true
+        },
+        {
+          "id": "COF-STUDIO-02",
+          "box_mm": [
+            88.921,
+            29.34,
+            25.14,
+            51.923
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "family": "Legumes",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": [
+        {
+          "hero_sha256": "fddee42723406c7b848f1ecd1c2b660a811755ca197fa0d4dcb5cf144fd2b01d",
+          "reviewer": "V10 synthetic validation"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "family": "Legumes",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 55.92,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.87,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "LEG-STUDIO-01",
+          "box_mm": [
+            42.417,
+            19.0,
+            28.128,
+            62.191
+          ],
+          "native_ppi": 312.44,
+          "measured_scale": true
+        },
+        {
+          "id": "LEG-STUDIO-02",
+          "box_mm": [
+            88.921,
+            29.34,
+            25.14,
+            51.923
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "family": "Spices",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": [
+        {
+          "hero_sha256": "9f7c01587a657dbf49b5531767dca274d10742fc84015c8487e601460bffd12d",
+          "reviewer": "V10 synthetic validation"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "family": "Spices",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 59.53,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.51,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "SPI-STUDIO-01",
+          "box_mm": [
+            43.094,
+            19.0,
+            26.783,
+            66.383
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        },
+        {
+          "id": "SPI-STUDIO-02",
+          "box_mm": [
+            89.543,
+            30.037,
+            23.905,
+            55.423
+          ],
+          "native_ppi": 310.26,
+          "measured_scale": true
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "family": "Surface care",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": [
+        {
+          "hero_sha256": "1df3ef6e5fc10338f47cb706baec3690c8cc8db041e1216569b4f87df7c63f12",
+          "reviewer": "V10 synthetic validation"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "family": "Surface care",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 61.31,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.13,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "DET-STUDIO-01",
+          "box_mm": [
+            44.373,
+            18.211,
+            24.244,
+            68.882
+          ],
+          "native_ppi": 310.12,
+          "measured_scale": true
+        },
+        {
+          "id": "DET-STUDIO-02",
+          "box_mm": [
+            90.576,
+            29.663,
+            21.854,
+            57.51
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        }
+      ]
+    }
+  ],
+  "sku_count": 10,
+  "approved_assets": 10
+}

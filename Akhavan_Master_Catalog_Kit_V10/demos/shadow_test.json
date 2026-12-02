@@ -1,0 +1,44 @@
+[
+  {
+    "id": "0",
+    "box": [
+      80,
+      110,
+      252,
+      550
+    ],
+    "source_pixels": [
+      172,
+      439
+    ],
+    "upscaled": true
+  },
+  {
+    "id": "1",
+    "box": [
+      380,
+      175,
+      593,
+      525
+    ],
+    "source_pixels": [
+      212,
+      349
+    ],
+    "upscaled": true
+  },
+  {
+    "id": "2",
+    "box": [
+      680,
+      200,
+      822,
+      500
+    ],
+    "source_pixels": [
+      142,
+      299
+    ],
+    "upscaled": true
+  }
+]

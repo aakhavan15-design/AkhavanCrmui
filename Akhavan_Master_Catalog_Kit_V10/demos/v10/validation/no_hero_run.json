@@ -1,0 +1,54 @@
+{
+  "status": "VISUAL_REVIEW_REQUIRED",
+  "synthetic": true,
+  "pages": [
+    {
+      "page": 1,
+      "family": "Coffee",
+      "mode": "section opener",
+      "candidate_scores": [],
+      "placements": []
+    },
+    {
+      "page": 2,
+      "family": "Coffee",
+      "mode": "shelves",
+      "candidate_scores": [
+        {
+          "score": 55.92,
+          "mode": "shelves"
+        },
+        {
+          "score": 39.87,
+          "mode": "shelves"
+        }
+      ],
+      "placements": [
+        {
+          "id": "COF-STUDIO-01",
+          "box_mm": [
+            42.417,
+            19.0,
+            28.128,
+            62.191
+          ],
+          "native_ppi": 312.44,
+          "measured_scale": true
+        },
+        {
+          "id": "COF-STUDIO-02",
+          "box_mm": [
+            88.921,
+            29.34,
+            25.14,
+            51.923
+          ],
+          "native_ppi": 309.16,
+          "measured_scale": true
+        }
+      ]
+    }
+  ],
+  "sku_count": 2,
+  "approved_assets": 2
+}

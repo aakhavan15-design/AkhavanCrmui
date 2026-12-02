@@ -1,0 +1,29 @@
+# Final capability matrix
+
+The status applies to the evidence listed in each row. Synthetic output validates software operation and visual behavior under the test conditions.
+
+| Capability | Status | Evidence and limits |
+|---|---|---|
+| Supplier workbook, product facts, logos, hashes, optional dimensions/priorities/GLBs | Fully implemented and tested | Excel leading-zero SKU, duplicate rejection, source hashes and reviewed asset intake exercised. Product facts are operator-supplied. |
+| Review-gated product authenticity | Fully implemented and tested | Source and approved hashes, exact registered label pixel comparison, ICC equality, side-by-side image/difference panels. Geometry, text and material accuracy still require the reviewer. |
+| Automated image resolution and quality hints | Fully implemented and tested | Actual placement PPI, contrast and duplicate checks. Contrast is a screening heuristic. |
+| Segmentation and soft alpha candidates | Fully implemented and tested | BiRefNet Lite ONNX + guided uncertain-edge refinement ran on the rendered coffee scene. Existing GrabCut remains available. SAM 2 was not selected. |
+| Professional transparent product extraction from opaque source | Requires additional source assets | Existing alpha is preserved. Original photo fallback operates. Clear packaging with baked backgrounds needs approved masks, additional views or approved 3D geometry. |
+| Edge color decontamination | Implemented but not fully tested | Optional uniform-backdrop inversion restricted to intermediate-alpha pixels. Multi-background product dataset unavailable. |
+| Perspective, reversible enhancement and enlargement | Implemented but not fully tested | Perspective/sharpening and bounded Lanczos; actual ONNX sub-pixel inference and output inspected. Perspective on approved production assets and broad real-image testing remain. Enhanced label regions cannot auto-pass exact registration. |
+| Depth Anything V2 | Fully implemented and tested | Small quantized model ran on the coffee scene. Depth is relative, shown separately, and never substituted for measured dimensions. |
+| Cycles physical studio and GLB admission | Fully implemented and tested | Five physical multi-product scenes plus synthetic textured GLB re-import. CPU path tracing, light falloff, global bounce lighting, floor contact and independent OIDN were exercised. Authored commercial GLB scale and shaders require approval. |
+| GPU acceleration and built-in Cycles denoising | Implemented but not fully tested | No supported GPU in the test runtime. CPU fallback recovered a render when the system build lacked native OIDN. Standalone CPU denoise tested. |
+| Real materials, transparency and liquids | Fully implemented and tested | Synthetic glass shells/fill, metal lids, opaque plastic, printed stock and flexible laminated pouches rendered. Approved authored GLB materials pass through; no automatic reconstruction. Actual supplier materials need an approved source. |
+| Dedicated paperboard, dairy, sauce and energy fixtures | Requires additional source assets | Material and category direction are available; no matching physical scenes or supplier assets were supplied or validated for these groups. |
+| Provider-backed ingredients and background scenes | Requires external integration | File and executable adapter, approved hash gate, background-only request, white fallback and test provider executed. Live service or local diffusion model integration requires a configured provider/workflow. |
+| Original-photo composition and shadow fallback | Fully implemented and tested | Hash-locked approved cutouts, existing projected/contact shadow stack and intact-photo page path. 2D composites use approximate shadows. Their materials are established by the original photograph. |
+| Depth staging, platforms, scale and overlaps | Implemented but not fully tested | Physical staged scenes and relative page scaling executed. General 2D partial occlusion is rejected; use a reviewed Cycles arrangement or prepared photograph. Perspective matching remains manual. |
+| Editorial planning and 2–4 page grouping | Fully implemented and tested | Candidate shelves / asymmetric columns, native PPI objective, CTA-free layouts, variable pack sizes, no SKU dropped, same-type grouping and no-hero path. Pairing is workbook-driven. |
+| Persian RTL and English typography | Fully implemented and tested | Vazirmatn UI 500/700/900 from official release, glyph coverage checks, Chromium shaping, bilingual layout, embedded PDF fonts and supplied Akhavan logos/signature. |
+| Color-managed CMYK, boxes, safety, coverage and font preflight | Fully implemented and tested | Scoped generator using original ECI profile, K100 small text, support for an explicit rich black swatch, exact TrimBox/BleedBox, ink scan, measured placements and independent Ghostscript check. Printer must approve the coating profile and trim/binding assumptions. |
+| Soft proof and gamut diagnostics | Fully implemented and tested | Tagged RGB proof and Delta E 1976 round-trip proxy produced. Calibrated monitor and contract proofs needed for press matching. |
+| Independently validated PDF/X | Requires external integration | No PDF/X claim is written. Printer's PDF/X target and validator are needed. |
+| Commercial product image benchmark | Requires additional source assets | Synthetic lighting/material studies were compared to references. Supplier photography, approved GLBs, package verification and commercial sign-off remain outstanding. |
+| Setup and reproducibility | Implemented but not fully tested | Pinned Python 3.12 environment, Chromium install, Linux build and checkpoint workflows tested. Windows command paths supplied, Windows execution unavailable. |
+| Full commercial readiness certification | Not implemented | Release remains a supplier, art direction and printer decision. The sample is synthetic and for proofing. |

@@ -1,0 +1,31 @@
+{
+  "source": "demos/production/page_01.png",
+  "cmyk": {
+    "output": "demos/production/page_01.cmyk.tif",
+    "meta": {
+      "source_mode": "RGB",
+      "target_profile": "assets/FOGRA39L_coated.icc",
+      "intent": 1,
+      "bpc": true,
+      "size": [
+        2079,
+        2906
+      ]
+    },
+    "tac": {
+      "max_tac": 317.25,
+      "mean_tac": 35.98,
+      "pct_over_300": 0.1156,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "TAC_EXCEEDED"
+    },
+    "status": "TAC_EXCEEDED"
+  },
+  "soft_proof": {
+    "output": "demos/production/page_01.proof.png",
+    "status": "SOFT_PROOF_READY"
+  },
+  "fogra39_found": true,
+  "recommendation": "Review soft-proof and TAC before final PDF/X export via post_cmyk.py"
+}
