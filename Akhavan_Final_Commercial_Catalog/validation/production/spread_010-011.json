@@ -1,0 +1,164 @@
+{
+  "key": "20cb48a77722ff315a1cad2bebcb8d8f1f95cd8361f166f15d3f8137848506e5",
+  "spread": "010-011",
+  "rgb_sha256": "1655b303b78bc3cbbda637e132426ce7cb03284e2d452bd05d675c8c3bfc54b8",
+  "cmyk_sha256": "92c9d5f1ed5945321675ac279fae22506d54b8bb6982131e0aabc21ccc34a2d0",
+  "layout": [
+    {
+      "page": 10,
+      "brand": "Delpazir",
+      "strategy": "corner-anchored",
+      "render_score": {
+        "rank": 65.611,
+        "image_metrics": {
+          "white_fraction": 0.4185,
+          "saliency_center": [
+            0.4985,
+            0.4625
+          ],
+          "contrast": 39.362,
+          "detail": 4.717,
+          "dominant_saturation": 57.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "03-mayo"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0169",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "8d837a5bc1ae34017b6401c89b88f94ed830ee40b4c2b9a91ef18eeb03b8501a"
+          },
+          {
+            "id": "DEL-0168",
+            "ppi": 338.94,
+            "mode": "photograph",
+            "source_sha256": "f74c31a341c281a7acb41d8797e9bbba5e515f8bb714c0c62f2bcbfbda16a958"
+          },
+          {
+            "id": "DEL-0136",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "fa08131b788af7b062e84393144297eb1b924d8c355fdf5f17bcd9252aaebd02"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0169",
+        "DEL-0168",
+        "DEL-0136"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6922,
+        "saliency_center": [
+          0.5239,
+          0.5262
+        ],
+        "contrast": 34.892,
+        "detail": 4.973,
+        "dominant_saturation": 34.0
+      }
+    },
+    {
+      "page": 11,
+      "brand": "Delpazir",
+      "strategy": "hybrid-hero-assortment",
+      "render_score": {
+        "rank": 65.425,
+        "image_metrics": {
+          "white_fraction": 0.4608,
+          "saliency_center": [
+            0.505,
+            0.4763
+          ],
+          "contrast": 33.979,
+          "detail": 4.62,
+          "dominant_saturation": 55.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "04-mustard"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0139",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "2687bf4a26266860a09cb07b443528b1f3de002518a66d5abd4f69e3ccc262c9"
+          },
+          {
+            "id": "DEL-0176",
+            "ppi": 326.9,
+            "mode": "photograph",
+            "source_sha256": "9e3efef1c7deb136d4e3d9043758685ddb15953a4026b3ffcfeb2b1a82c030a9"
+          },
+          {
+            "id": "DEL-0134",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "991101dcacacee1b281e71894ae83adf26d806777fc9fe970645a5204eeb9434"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0139",
+        "DEL-0176",
+        "DEL-0134"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7116,
+        "saliency_center": [
+          0.4969,
+          0.5309
+        ],
+        "contrast": 30.925,
+        "detail": 4.865,
+        "dominant_saturation": 25.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 6
+}
