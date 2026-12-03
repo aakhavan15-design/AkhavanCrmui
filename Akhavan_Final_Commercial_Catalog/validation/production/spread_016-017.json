@@ -1,0 +1,173 @@
+{
+  "key": "f867e5e35dca3ce4765d7e0b935c3ce6be398b7e677253f78a10b08d1b5f9097",
+  "spread": "016-017",
+  "rgb_sha256": "eb1857185d3550b6d8ed0165a8851877420c27a1fc4b0007f09a2783ee4c8429",
+  "cmyk_sha256": "7963e9e0fea381cd54577edf1b76d72e2f3f3e46a891ae50ee9a00fdd90cb1b7",
+  "layout": [
+    {
+      "page": 16,
+      "brand": "Delpazir",
+      "strategy": "negative-space-luxury",
+      "render_score": {
+        "rank": 68.794,
+        "image_metrics": {
+          "white_fraction": 0.4783,
+          "saliency_center": [
+            0.5172,
+            0.5121
+          ],
+          "contrast": 51.917,
+          "detail": 6.069,
+          "dominant_saturation": 58.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "07-pantry-sauces"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0177",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "014e99981ebdc149260c54ff73106e405dfae3a60fdf7582e79b3c1a7b044e0b"
+          },
+          {
+            "id": "DEL-0140",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "85a21bf6d7b10dfb3b945c7b49c69aaf6ddf25db6d0517202b9a18e9c8062662"
+          }
+        ],
+        "ingredients": [
+          "tomato"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0177",
+        "DEL-0140"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7164,
+        "saliency_center": [
+          0.5403,
+          0.5575
+        ],
+        "contrast": 43.329,
+        "detail": 5.769,
+        "dominant_saturation": 43.0
+      }
+    },
+    {
+      "page": 17,
+      "brand": "Chavil",
+      "strategy": "layered-foreground-background",
+      "render_score": {
+        "rank": 52.794,
+        "image_metrics": {
+          "white_fraction": 0.4479,
+          "saliency_center": [
+            0.5248,
+            0.5109
+          ],
+          "contrast": 49.338,
+          "detail": 11.339,
+          "dominant_saturation": 34.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-beans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0083",
+            "ppi": 882.95,
+            "mode": "photograph",
+            "source_sha256": "26340ea14e5243f67e0a0928fb835d9960ff3e13212a5ca8058036b7084caed3"
+          },
+          {
+            "id": "CHA-0084",
+            "ppi": 939.31,
+            "mode": "photograph",
+            "source_sha256": "beaee545720c8bcc179c4f9a20eea583d5039ffcb1cbfa1a198d8abe2af5665f"
+          },
+          {
+            "id": "CHA-0053",
+            "ppi": 939.85,
+            "mode": "photograph",
+            "source_sha256": "70817bdd9a4ed8208a986f48b38edbcaae0eaedee60ef1958d5878db8c8e30f2"
+          },
+          {
+            "id": "CHA-0052",
+            "ppi": 826.51,
+            "mode": "photograph",
+            "source_sha256": "52c96b9fef856ac1720735298408df53067d793b2333b32149f09efecc814220"
+          },
+          {
+            "id": "CHA-0082",
+            "ppi": 938.24,
+            "mode": "photograph",
+            "source_sha256": "24f5168b4a90cda0a83acba2c81315578b7f400be3b72f231aca1d9155ec0698"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "CHA-0083",
+        "CHA-0084",
+        "CHA-0053",
+        "CHA-0052",
+        "CHA-0082"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7092,
+        "saliency_center": [
+          0.506,
+          0.5671
+        ],
+        "contrast": 41.693,
+        "detail": 8.705,
+        "dominant_saturation": 16.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 7
+}
