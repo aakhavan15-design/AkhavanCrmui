@@ -80,13 +80,51 @@
         "sources.json": "986f491dfbd47c22f144d4ef8874ab81ace6aca13256e3b43e5d1ec4e04dc68e"
       },
       "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
+      "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record.",
+      "verified_remote_commit": "f0fd82710802c57dda1532b7a819bd3ecf31e34a"
+    },
+    "5": {
+      "folder": "02_Zamzam/P05",
+      "products": [
+        "ZAM-09-05",
+        "ZAM-09-01",
+        "ZAM-09-02",
+        "ZAM-09-03",
+        "ZAM-09-04",
+        "ZAM-25-01",
+        "ZAM-25-02",
+        "ZAM-25-03",
+        "ZAM-25-04",
+        "ZAM-27-01",
+        "ZAM-27-02",
+        "ZAM-27-03",
+        "ZAM-27-04",
+        "ZAM-29-01",
+        "ZAM-29-02",
+        "ZAM-29-03",
+        "ZAM-29-04",
+        "ZAM-31-01",
+        "ZAM-31-02",
+        "ZAM-31-03",
+        "ZAM-31-04",
+        "ZAM-33-01",
+        "ZAM-33-02",
+        "ZAM-33-03"
+      ],
+      "outputs": {
+        "layout.svg": "1725170948243a3cd36f6d10df6c248effd26124a2eb8790a0ec7f90f02754b0",
+        "page.jpg": "c211f8e2f13b4d2e68b54011dcca302431a212ce53732bbcbacee6f0c56ccfa3",
+        "page.pdf": "b84e146c0c5a436cc4b0e3ef3b1e275631a849e630c9e37463f7ddf5abfa639a",
+        "preview.jpg": "ec9686362a498b6e6aefeb54310186d695c659a4daa7eecb9bb69201b12f2ba3",
+        "sources.json": "f6d1242cb33ca082b7db56c846368e20674b2ed2c140da062c6a2eaa83f7b317"
+      },
+      "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
       "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record."
     }
   },
-  "most_recent_page": 4,
+  "most_recent_page": 5,
   "in_design": [],
   "remaining_pages": [
-    5,
     6,
     7,
     8,
@@ -128,9 +166,9 @@
     44
   ],
   "current_supplier": "02_Zamzam",
-  "previous_verified_head": "4947847fd647d24b564c7d2693298f87e9a179c9",
+  "previous_verified_head": "f0fd82710802c57dda1532b7a819bd3ecf31e34a",
   "commit_push_status": "Atomic page checkpoint; authoritative only when this file is read on the named remote branch.",
-  "next_step": "Design and verify page 5",
+  "next_step": "Design and verify page 6",
   "resources_pending": [
     "Independent PDF/X and printer clearance",
     "Owner approved public publication of designed pages using supplementary supplier images"

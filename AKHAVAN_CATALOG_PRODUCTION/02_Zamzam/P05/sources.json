@@ -1,0 +1,253 @@
+{
+  "page": 5,
+  "title": "لیموناد و نوشیدنی میوه‌ای",
+  "supplier": "زمزم",
+  "group": "لیموناد و نوشیدنی میوه‌ای",
+  "products": [
+    "ZAM-09-05",
+    "ZAM-09-01",
+    "ZAM-09-02",
+    "ZAM-09-03",
+    "ZAM-09-04",
+    "ZAM-25-01",
+    "ZAM-25-02",
+    "ZAM-25-03",
+    "ZAM-25-04",
+    "ZAM-27-01",
+    "ZAM-27-02",
+    "ZAM-27-03",
+    "ZAM-27-04",
+    "ZAM-29-01",
+    "ZAM-29-02",
+    "ZAM-29-03",
+    "ZAM-29-04",
+    "ZAM-31-01",
+    "ZAM-31-02",
+    "ZAM-31-03",
+    "ZAM-31-04",
+    "ZAM-33-01",
+    "ZAM-33-02",
+    "ZAM-33-03"
+  ],
+  "placements": [
+    {
+      "sku": "ZAM-09-05",
+      "name": "لیموناد",
+      "source_sha256": "291aa4b35a7b2dd131953678210e768a847f6c7d97a21132420713759384319f",
+      "source": "09-05 - لیموناد - بطری پت - 1000.png",
+      "native_ppi": 485,
+      "role": "hero",
+      "stage": "lemon"
+    },
+    {
+      "sku": "ZAM-09-01",
+      "name": "لیموناد",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "09-01 - لیموناد - قوطی - 320.png",
+      "source_sha256": "9823370996ba2d31359337e0568d27460842b6a48798a54aa88c90d022946723",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-09-02",
+      "name": "لیموناد",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "09-02 - لیموناد - قوطی - 250.png",
+      "source_sha256": "308a7844f3503f6e353860f2c35e9cd66f62216c84c28e3e96b8436f94f220fc",
+      "native_ppi": 603,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-09-03",
+      "name": "لیموناد",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "09-03 - لیموناد - بطری پت - 330.png",
+      "source_sha256": "401c56e03b594e6d1434779ab9ed6ed74461b540d87bb3525f2f5603b27a030e",
+      "native_ppi": 774,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-09-04",
+      "name": "لیموناد",
+      "detail": "شیشه‌ای · ۲۸۰ میلی‌لیتر",
+      "source": "09-04 - لیموناد - بطری شیشه‌ای - 280.png",
+      "source_sha256": "516b9b614f13fe6c6a67fc3e6e2b8f811dab1249f4f6a9bbdf19c853f68b504a",
+      "native_ppi": 923,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-25-01",
+      "name": "شاتوت",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "25-01 - شاتوت - قوطی - 320.png",
+      "source_sha256": "2bf318d22c7809ff30145174e3fc9170003730363eb67504e61ac0df8a4e4b75",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-25-02",
+      "name": "شاتوت",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "25-02 - شاتوت - بطری پت - 330.png",
+      "source_sha256": "e1179cdac9ee7507a5a7b2da900d16ec0eb36093f662408ffe7175553a5befdb",
+      "native_ppi": 776,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-25-03",
+      "name": "شاتوت",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "25-03 - شاتوت - بطری شیشه‌ای - 250.png",
+      "source_sha256": "d81109f6d59cfb05593ee323daa939bc91c40cc10b137ba50a63502d7f9a7e92",
+      "native_ppi": 804,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-25-04",
+      "name": "شاتوت",
+      "detail": "پت · ۱۰۰۰ میلی‌لیتر",
+      "source": "25-04 - شاتوت - بطری پت - 1000.png",
+      "source_sha256": "597a66eb5aa60428b7883790679d324573a1b2ae145f1ca2688c777670b0f9d5",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-27-01",
+      "name": "انار",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "27-01 - انار - قوطی - 320.png",
+      "source_sha256": "5c97bc3b73c916e6ffa4e3f9bb19ba63f9d3f564851c86c8bfd57e6b4a91e242",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-27-02",
+      "name": "انار",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "27-02 - انار - بطری پت - 330.png",
+      "source_sha256": "e198cd3ee7e90cc132f19db1899dd8e25b228d2f249c00b59e94dea798787f71",
+      "native_ppi": 776,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-27-03",
+      "name": "انار",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "27-03 - انار - بطری شیشه‌ای - 250.png",
+      "source_sha256": "9686c337aacf44bbfff56b7d70490916e5b5677efb97da74db89a14f1e491abb",
+      "native_ppi": 804,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-27-04",
+      "name": "انار",
+      "detail": "پت · ۱۰۰۰ میلی‌لیتر",
+      "source": "27-04 - انار - بطری پت - 1000.png",
+      "source_sha256": "d8480eb8e223c080cdb0664127bea19d5d42b66e85235c83377b4ee9a63258ad",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-29-01",
+      "name": "موهیتو",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "29-01 - موهیتو - قوطی - 320.png",
+      "source_sha256": "bd3a592db54a5d05f0a7cc4e294b3d7671210cd19f2df8fe84cab6763397b02c",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-29-02",
+      "name": "موهیتو",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "29-02 - موهیتو - بطری پت - 330.png",
+      "source_sha256": "e543919dc80b255701daf05e53bbb77e7a699706a83c1b01fe98530fcd7726dc",
+      "native_ppi": 777,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-29-03",
+      "name": "موهیتو",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "29-03 - موهیتو - بطری شیشه‌ای - 250.png",
+      "source_sha256": "a5eeb0c22b2ddb17b3713d050001d04c89d5257e3797525a3fe4395ec74e9676",
+      "native_ppi": 803,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-29-04",
+      "name": "موهیتو",
+      "detail": "پت · ۱۰۰۰ میلی‌لیتر",
+      "source": "29-04 - موهیتو - بطری پت - 1000.png",
+      "source_sha256": "508441ad02a59b2ca0215cd72b7535dbf90fd6bcf4caf6b12462d9f69387611e",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-31-01",
+      "name": "کاکتوس",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "31-01 - کاکتوس - قوطی - 320.png",
+      "source_sha256": "d77c8bf4c248843b087a8101dc37cabebb52730ad70fa78fa3b8525541bf22b0",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-31-02",
+      "name": "کاکتوس",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "31-02 - کاکتوس - بطری پت - 330.png",
+      "source_sha256": "09171f5426bdaf3e4db8c277768f4c274bc8f4c5149e5fec06864e37d21f4b46",
+      "native_ppi": 776,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-31-03",
+      "name": "کاکتوس",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "31-03 - کاکتوس - بطری شیشه‌ای - 250.png",
+      "source_sha256": "979ed713bf333dd625a46ef60a16f6d48b97173eea0ff783c9cc899a509ef259",
+      "native_ppi": 803,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-31-04",
+      "name": "کاکتوس",
+      "detail": "پت · ۱۰۰۰ میلی‌لیتر",
+      "source": "31-04 - کاکتوس - بطری پت - 1000.png",
+      "source_sha256": "843364955eb50e4a76c0e9156e1a854bc8d3b73d78c38891ac082aae638f43c2",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-33-01",
+      "name": "اورنج‌آپ",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "33-01 - اورنج‌آپ - قوطی - 320.png",
+      "source_sha256": "a82ec41a55fc53fe586e943da49ace5de93a6ae99c7d30a70a324fccf9181c0f",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-33-02",
+      "name": "اورنج‌آپ",
+      "detail": "پت · ۳۳۰ میلی‌لیتر",
+      "source": "33-02 - اورنج‌آپ - بطری پت - 330.png",
+      "source_sha256": "269f14c35c9467e42f5deaded60252ab266eb4cd90cd73e1389815ea6a6f531e",
+      "native_ppi": 776,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-33-03",
+      "name": "اورنج‌آپ",
+      "detail": "پت · ۱۰۰۰ میلی‌لیتر",
+      "source": "33-03 - اورنج‌آپ - بطری پت - 1000.png",
+      "source_sha256": "0a43343a9572a9a615e932e11dd3578095e2ed8f4008618682c1f4058eda2b56",
+      "native_ppi": 1322,
+      "role": "range"
+    }
+  ],
+  "source_archive": "Aksha.zip and owner-approved supplementary archives",
+  "master": "layout.svg; embedded artwork and editable Persian text; install the reference kit Vazirmatn UI fonts",
+  "minimum_native_product_ppi": 485
+}
