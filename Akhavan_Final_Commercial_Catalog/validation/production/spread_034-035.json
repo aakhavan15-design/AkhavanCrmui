@@ -1,0 +1,227 @@
+{
+  "key": "63069d14d757451218709510aac3c7735fa72b874343a2a7ebcdd9f1a248e88c",
+  "spread": "034-035",
+  "rgb_sha256": "db1bce4adcb670003d06ece7f9095368e73ca719effd96ae8dcdd265adb0f800",
+  "cmyk_sha256": "42b5b6d5c3dc8a9ffed5ff12d9e3354275a1841929ae94d181099bb8345b50f1",
+  "layout": [
+    {
+      "page": 34,
+      "brand": "ISTAK",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 46.037,
+        "image_metrics": {
+          "white_fraction": 0.4946,
+          "saliency_center": [
+            0.5154,
+            0.4358
+          ],
+          "contrast": 70.127,
+          "detail": 11.819,
+          "dominant_saturation": 60.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "02-malt-can"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "IST-0201",
+            "ppi": 313.58,
+            "mode": "photograph",
+            "source_sha256": "0c950a47fde34b407bc394dc66f9a6399fe5097ef3ffb645ee3dcc6288fcd8f3"
+          },
+          {
+            "id": "IST-0200",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "5e6cc10febc04423e6b711e1c7de2754447c643b251dfbf6422f67d9433d4e7c"
+          },
+          {
+            "id": "IST-0195",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "af63c1cbf8beae69a22b47b6d43a130d9fbdbd52f6129ba5f48a9bdb9b68fabe"
+          },
+          {
+            "id": "IST-0197",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "be3eb859a696475f9b57ba9dda0122515ca28e80191e126db67479e7a01fb4ec"
+          },
+          {
+            "id": "IST-0196",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "4f42591f0613af3fd19bdb4063a1cdde905d560c5a5ddef9f78d8f6941126434"
+          },
+          {
+            "id": "IST-0198",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "3d90b28733645f4561b3a023ace81375b07e1cd4a2c0b4703830e5174df2d61f"
+          },
+          {
+            "id": "IST-0199",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "525fdcf702c93402d6861b8f29a3426e6b9bc4a01329ba28805d559bcb929bfb"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 3,
+      "asset_ids": [
+        "IST-0201",
+        "IST-0200",
+        "IST-0195",
+        "IST-0197",
+        "IST-0196",
+        "IST-0198",
+        "IST-0199"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7127,
+        "saliency_center": [
+          0.5382,
+          0.5224
+        ],
+        "contrast": 56.952,
+        "detail": 9.73,
+        "dominant_saturation": 33.0
+      }
+    },
+    {
+      "page": 35,
+      "brand": "ISTAK",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 47.085,
+        "image_metrics": {
+          "white_fraction": 0.5413,
+          "saliency_center": [
+            0.4997,
+            0.4445
+          ],
+          "contrast": 50.774,
+          "detail": 9.006,
+          "dominant_saturation": 61.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "03-malt-glass"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "IST-0210",
+            "ppi": 404.91,
+            "mode": "photograph",
+            "source_sha256": "919a1b8d2e20368a94a6d49f3698f4e911d424a8bdc63480ca45aba0ee8497fb"
+          },
+          {
+            "id": "IST-0213",
+            "ppi": 409.39,
+            "mode": "photograph",
+            "source_sha256": "97399ff78d1f19e215ff62e8955f3e5124e0618342dbe1d54abf7d7123fde17d"
+          },
+          {
+            "id": "IST-0211",
+            "ppi": 406.9,
+            "mode": "photograph",
+            "source_sha256": "6c47f65296bfa4fb6da82a39805cfa87ca36fa72071728c9a54bc3030fa219bf"
+          },
+          {
+            "id": "IST-0208",
+            "ppi": 409.39,
+            "mode": "photograph",
+            "source_sha256": "e4f16594eeb688372e8501e1d782f7c2f6796a0b09a99133a34e42b0d7608263"
+          },
+          {
+            "id": "IST-0212",
+            "ppi": 440.45,
+            "mode": "photograph",
+            "source_sha256": "c927b4679f07899fcb72a7f40b36037234b5c92d580f516e8d80e75e8d1a2824"
+          },
+          {
+            "id": "IST-0202",
+            "ppi": 445.85,
+            "mode": "photograph",
+            "source_sha256": "6788d44da97ea873c5ecc07c14e70b115eb3fd4fdb628391568553151a9fec12"
+          },
+          {
+            "id": "IST-0204",
+            "ppi": 444.77,
+            "mode": "photograph",
+            "source_sha256": "2c80967d61d77c98dd35ef26622a000ec6f646529a07f4c643ade2c24eb39975"
+          },
+          {
+            "id": "IST-0206",
+            "ppi": 440.45,
+            "mode": "photograph",
+            "source_sha256": "5f539c46349485ab88ab504e14e8492a7cebcc349ceca6442f65296ca85a5465"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 4,
+      "asset_ids": [
+        "IST-0210",
+        "IST-0213",
+        "IST-0211",
+        "IST-0208",
+        "IST-0212",
+        "IST-0202",
+        "IST-0204",
+        "IST-0206"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7306,
+        "saliency_center": [
+          0.4916,
+          0.5303
+        ],
+        "contrast": 42.373,
+        "detail": 8.43,
+        "dominant_saturation": 48.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 15
+}
