@@ -1,0 +1,164 @@
+{
+  "key": "66f5d9875156438d32b25c14480858955633efdeb81bc9fb3c330d59339753c7",
+  "spread": "012-013",
+  "rgb_sha256": "c7cfdd2234608c344de1bb1fa589d9ed4211914d878326fb24ff04f6c78c586c",
+  "cmyk_sha256": "fc5ae028a902a301aec8fb6654e636a83f35d42f483cd6bbc8fe8b819dc64c10",
+  "layout": [
+    {
+      "page": 12,
+      "brand": "Delpazir",
+      "strategy": "architectural-pedestal",
+      "render_score": {
+        "rank": 60.875,
+        "image_metrics": {
+          "white_fraction": 0.4015,
+          "saliency_center": [
+            0.5106,
+            0.539
+          ],
+          "contrast": 62.554,
+          "detail": 9.722,
+          "dominant_saturation": 59.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "05-dressings"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0154",
+            "ppi": 615.35,
+            "mode": "photograph",
+            "source_sha256": "9da36a72a33bf31b9ce5c3fa3fa2fb6528582e0bf93f3caefb3fcd800b900a4d"
+          },
+          {
+            "id": "DEL-0158",
+            "ppi": 505.74,
+            "mode": "photograph",
+            "source_sha256": "2ce3a39e639fa97183499538f916f57eaeb122ef52203e8feaebe2819d9f5cff"
+          },
+          {
+            "id": "DEL-0159",
+            "ppi": 501.47,
+            "mode": "photograph",
+            "source_sha256": "8cd8fd7f4f492835d2717b58d5d072d032b6f04e7a191ff705e9361f375ac8f5"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0154",
+        "DEL-0158",
+        "DEL-0159"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6855,
+        "saliency_center": [
+          0.5297,
+          0.5851
+        ],
+        "contrast": 53.136,
+        "detail": 7.848,
+        "dominant_saturation": 34.0
+      }
+    },
+    {
+      "page": 13,
+      "brand": "Delpazir",
+      "strategy": "large-hero-with-variants",
+      "render_score": {
+        "rank": 64.282,
+        "image_metrics": {
+          "white_fraction": 0.4004,
+          "saliency_center": [
+            0.4548,
+            0.4219
+          ],
+          "contrast": 39.378,
+          "detail": 5.878,
+          "dominant_saturation": 58.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "05-dressings"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0152",
+            "ppi": 453.01,
+            "mode": "photograph",
+            "source_sha256": "1c5c1db737e345bd35f3b933506421678177bb4e3733ea1973eaad4fcb211d3e"
+          },
+          {
+            "id": "DEL-0137",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "1d65850c65f43ef06c6219ffc51cd751193eb9f9415fe9be70bc418e742c4b45"
+          },
+          {
+            "id": "DEL-0131",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "704db42d14ec7ee4ca9153e7707bd29bd3d42a891841b76aacc4833485b05444"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0152",
+        "DEL-0137",
+        "DEL-0131"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6834,
+        "saliency_center": [
+          0.4678,
+          0.5115
+        ],
+        "contrast": 35.693,
+        "detail": 5.64,
+        "dominant_saturation": 47.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 6
+}
