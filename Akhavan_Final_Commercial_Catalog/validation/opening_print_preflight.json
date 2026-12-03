@@ -1,0 +1,175 @@
+{
+  "draft_scope": "front cover, corporate spread and back cover",
+  "structure": {
+    "file": "/workspace/akhavan-catalog-production/Akhavan_Final_Commercial_Catalog/proofs/AKHAVAN_OPENING_AND_BACK_CMYK.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "effective_ppi": [
+          1236.0,
+          650.55,
+          313.92
+        ]
+      },
+      {
+        "page": 2,
+        "effective_ppi": [
+          1613.18,
+          1389.82,
+          2558.77
+        ]
+      },
+      {
+        "page": 3,
+        "effective_ppi": [
+          1613.18,
+          1389.82,
+          2558.77
+        ]
+      },
+      {
+        "page": 4,
+        "effective_ppi": [
+          1285.5,
+          652.8,
+          2558.77
+        ]
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "PASSED_STRUCTURAL_PREFLIGHT",
+    "pdfx_validated": false,
+    "output_intent": {
+      "description": "ISO Coated v2 300% (ECI)",
+      "sha256": "c6b4b62f0726243742eced8b9669476a6be89e581f50a7600ed8b6fcbb9cdab8"
+    },
+    "embedded_fonts": [
+      "/AAAAAA+Vazirmatn-UI-Bold",
+      "/BAAAAA+Vazirmatn-UI-Black",
+      "/CAAAAA+Vazirmatn-UI-Medium"
+    ],
+    "max_tac": 298.04
+  },
+  "separation": {
+    "images": 4,
+    "max_tac": 298.04,
+    "text_black": "K100",
+    "image_tac": [
+      {
+        "max_tac": 298.04,
+        "mean_tac": 46.53,
+        "pct_over_300": 0.0,
+        "samples": 2149344,
+        "limit": 300,
+        "status": "OK"
+      },
+      {
+        "max_tac": 157.65,
+        "mean_tac": 21.59,
+        "pct_over_300": 0.0,
+        "samples": 529626,
+        "limit": 300,
+        "status": "OK"
+      },
+      {
+        "max_tac": 157.65,
+        "mean_tac": 39.19,
+        "pct_over_300": 0.0,
+        "samples": 736372,
+        "limit": 300,
+        "status": "OK"
+      },
+      {
+        "max_tac": 157.65,
+        "mean_tac": 17.93,
+        "pct_over_300": 0.0,
+        "samples": 372141,
+        "limit": 300,
+        "status": "OK"
+      }
+    ]
+  },
+  "qr_scans_at_450_dpi": {
+    "003_corporate_technology": "https://www.instagram.com/akhavanco_/",
+    "back_cover": "https://www.instagram.com/akhavanco_/"
+  },
+  "stock_assets": {
+    "sources": [
+      {
+        "id": "DEL-0150",
+        "contrast_luma_stddev": 54.73,
+        "source_sha256": "ea1ceaa9bd187a62f4358d3c6adfd84c8a4dda1139887fa29633ea7bd9205f23",
+        "asset_sha256": "ea1ceaa9bd187a62f4358d3c6adfd84c8a4dda1139887fa29633ea7bd9205f23",
+        "pixel_size": [
+          1040,
+          1728
+        ],
+        "alpha": true,
+        "icc_embedded": true,
+        "approved": true,
+        "max_print_mm_300ppi": [
+          88.05,
+          146.3
+        ],
+        "usage": "front cover illustration"
+      },
+      {
+        "id": "CHA-0113",
+        "contrast_luma_stddev": 62.31,
+        "source_sha256": "12491ce8d0e271adabe8d9f9dcaf5734a8e0ee2c7c10d4464407c9ab70de5b5e",
+        "asset_sha256": "58eade3638b21350aba592c1ecd0440dea4f10012f2bc36e3c8e4a9c3bf23566",
+        "pixel_size": [
+          1054,
+          1758
+        ],
+        "alpha": true,
+        "icc_embedded": false,
+        "approved": true,
+        "max_print_mm_300ppi": [
+          89.24,
+          148.84
+        ],
+        "usage": "front cover illustration"
+      },
+      {
+        "id": "DEL-0172",
+        "contrast_luma_stddev": 57.54,
+        "source_sha256": "b3742973417e7f4e17fed807b5f7b3f994c867468bbcd064bbb1e05675985e70",
+        "asset_sha256": "b3742973417e7f4e17fed807b5f7b3f994c867468bbcd064bbb1e05675985e70",
+        "pixel_size": [
+          191,
+          663
+        ],
+        "alpha": true,
+        "icc_embedded": true,
+        "approved": true,
+        "max_print_mm_300ppi": [
+          16.17,
+          56.13
+        ],
+        "usage": "front cover illustration"
+      }
+    ],
+    "placements": [
+      {
+        "id": "DEL-0150",
+        "ppi": 828.14,
+        "mode": "photograph",
+        "source_sha256": "ea1ceaa9bd187a62f4358d3c6adfd84c8a4dda1139887fa29633ea7bd9205f23"
+      },
+      {
+        "id": "CHA-0113",
+        "ppi": 628.92,
+        "mode": "photograph",
+        "source_sha256": "12491ce8d0e271adabe8d9f9dcaf5734a8e0ee2c7c10d4464407c9ab70de5b5e"
+      },
+      {
+        "id": "DEL-0172",
+        "ppi": 358.3,
+        "mode": "photograph",
+        "source_sha256": "b3742973417e7f4e17fed807b5f7b3f994c867468bbcd064bbb1e05675985e70"
+      }
+    ]
+  }
+}
