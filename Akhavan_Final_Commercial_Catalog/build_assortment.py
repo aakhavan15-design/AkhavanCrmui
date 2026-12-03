@@ -201,6 +201,20 @@ def publish(paths,message):
                    env={**os.environ,"GIT_TERMINAL_PROMPT":"0"})
 
 
+def report_progress(sequence,record_dir):
+    records={}
+    for file in record_dir.glob("spread_*.json"):
+        data=json.loads(file.read_text())
+        for part in data["layout"]:
+            records[part["page"]]=data["structural_preflight"]
+    target=HERE/"production_progress.json"
+    write_json(target,{"opening_status":"rendered, visually inspected, CMYK structurally screened",
+                      "print_release":"requires complete edition and printer approval",
+                      "product_pages_planned":len(sequence),"product_pages_screened":len(records),
+                      "pages":[{**x,"status":records.get(x["page"],"pending")} for x in sequence]})
+    return target
+
+
 def run(manifest,work,chromium,budget,should_publish,limit):
     spec,items=read_edition(manifest)
     current=HERE/"source/assortment_page_plan.json"
@@ -297,9 +311,10 @@ def run(manifest,work,chromium,budget,should_publish,limit):
         write_json(checkpoint,{"key":tag,"spread":block,"rgb_sha256":inventory.hash_file(rgb),
                    "cmyk_sha256":inventory.hash_file(cmyk),"layout":records,"structural_preflight":lint["status"],
                    "verified_products":sum(len(r["asset_ids"]) for r in records)})
+        progress=report_progress(sequence,record_dir)
         print("Completed spread",block,"with",sum(len(p) for p in chunk),"product records",flush=True)
         if should_publish:
-            publish([*produced,checkpoint,plan,Path(__file__),HERE/"source/archive_reconciliation.json",
+            publish([*produced,checkpoint,plan,progress,Path(__file__),HERE/"source/archive_reconciliation.json",
                      HERE/"validation/archive_intake_summary.json",HERE/"source/record_classification.py",
                      HERE/"reconcile.py",HERE/"dense_layout.py"],f"Deliver Akhavan commercial spread {block}")
 

@@ -1,0 +1,600 @@
+{
+  "opening_status": "rendered, visually inspected, CMYK structurally screened",
+  "print_release": "requires complete edition and printer approval",
+  "product_pages_planned": 48,
+  "product_pages_screened": 18,
+  "pages": [
+    {
+      "page": 4,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0150",
+        "DEL-0147",
+        "DEL-0145"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 5,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0143",
+        "DEL-0144",
+        "DEL-0141"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 6,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0142",
+        "DEL-0148",
+        "DEL-0149",
+        "DEL-0146"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 7,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0132",
+        "DEL-0171",
+        "DEL-0129",
+        "DEL-0135"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 8,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0170",
+        "DEL-0172",
+        "DEL-0175",
+        "DEL-0173",
+        "DEL-0174"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 9,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0130",
+        "DEL-0163",
+        "DEL-0164",
+        "DEL-0165",
+        "DEL-0166",
+        "DEL-0167"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 10,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0136",
+        "DEL-0169",
+        "DEL-0168"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 11,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0176",
+        "DEL-0134",
+        "DEL-0139"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 12,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0158",
+        "DEL-0159",
+        "DEL-0154"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 13,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0152",
+        "DEL-0131",
+        "DEL-0137"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 14,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0156",
+        "DEL-0151",
+        "DEL-0133",
+        "DEL-0138"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 15,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0155",
+        "DEL-0162",
+        "DEL-0153",
+        "DEL-0160",
+        "DEL-0161"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 16,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0140",
+        "DEL-0177"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 17,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0052",
+        "CHA-0053",
+        "CHA-0082",
+        "CHA-0083",
+        "CHA-0084"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 18,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0085",
+        "CHA-0086",
+        "CHA-0096",
+        "CHA-0097"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 19,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0098",
+        "CHA-0099",
+        "CHA-0100",
+        "CHA-0101",
+        "CHA-0102",
+        "CHA-0103"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 20,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0104",
+        "CHA-0105",
+        "CHA-0108",
+        "CHA-0109",
+        "CHA-0112",
+        "CHA-0113",
+        "CHA-0022"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 21,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0023",
+        "CHA-0024",
+        "CHA-0025",
+        "CHA-0032",
+        "CHA-0033",
+        "CHA-0034",
+        "CHA-0039",
+        "CHA-0040"
+      ],
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
+    },
+    {
+      "page": 22,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0041",
+        "CHA-0042",
+        "CHA-0054",
+        "CHA-0027",
+        "CHA-0028",
+        "CHA-0029",
+        "CHA-0030",
+        "CHA-0031"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 23,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0051",
+        "CHA-0125",
+        "CHA-0126",
+        "CHA-0055",
+        "CHA-0056",
+        "CHA-0057",
+        "CHA-0127"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 24,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0058",
+        "CHA-0062",
+        "CHA-0128",
+        "CHA-0063",
+        "CHA-0064",
+        "CHA-0065",
+        "CHA-0066",
+        "CHA-0078"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 25,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0077",
+        "CHA-0088",
+        "CHA-0089",
+        "CHA-0090",
+        "CHA-0091",
+        "CHA-0092",
+        "CHA-0106",
+        "CHA-0107"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 26,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0116",
+        "CHA-0117",
+        "CHA-0118",
+        "CHA-0119",
+        "CHA-0122",
+        "CHA-0123",
+        "CHA-0067",
+        "CHA-0068"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 27,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0069",
+        "CHA-0070",
+        "CHA-0071",
+        "CHA-0072",
+        "CHA-0073",
+        "CHA-0074",
+        "CHA-0075",
+        "CHA-0076"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 28,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0035",
+        "CHA-0036",
+        "CHA-0043",
+        "CHA-0044",
+        "CHA-0045",
+        "CHA-0049",
+        "CHA-0050"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 29,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0093",
+        "CHA-0094",
+        "CHA-0114",
+        "CHA-0115",
+        "CHA-0120",
+        "CHA-0121",
+        "CHA-0124"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 30,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0026",
+        "CHA-0037",
+        "CHA-0038",
+        "CHA-0046",
+        "CHA-0047"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 31,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0048",
+        "CHA-0087",
+        "CHA-0095",
+        "CHA-0110",
+        "CHA-0111"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 32,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0079",
+        "CHA-0080",
+        "CHA-0081",
+        "CHA-0059",
+        "CHA-0060",
+        "CHA-0061"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 33,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0187",
+        "IST-0193",
+        "IST-0190",
+        "IST-0188",
+        "IST-0186",
+        "IST-0189",
+        "IST-0192",
+        "IST-0191"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 34,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0201",
+        "IST-0200",
+        "IST-0195",
+        "IST-0197",
+        "IST-0196",
+        "IST-0198",
+        "IST-0199"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 35,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0210",
+        "IST-0213",
+        "IST-0211",
+        "IST-0208",
+        "IST-0212",
+        "IST-0202",
+        "IST-0204",
+        "IST-0206"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 36,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0205",
+        "IST-0207",
+        "IST-0203",
+        "IST-0209",
+        "IST-0218",
+        "IST-0220",
+        "IST-0219",
+        "IST-0214"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 37,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0215",
+        "IST-0216",
+        "IST-0217",
+        "IST-0224",
+        "IST-0225",
+        "IST-0222",
+        "IST-0223",
+        "IST-0226"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 38,
+      "brand": "Antares",
+      "items": [
+        "ANT-0001",
+        "ANT-0015",
+        "ANT-0005",
+        "ANT-0016",
+        "ANT-0017"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 39,
+      "brand": "Antares",
+      "items": [
+        "ANT-0003",
+        "ANT-0021",
+        "ANT-0002",
+        "ANT-0020"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 40,
+      "brand": "Antares",
+      "items": [
+        "ANT-0006",
+        "ANT-0018",
+        "ANT-0004",
+        "ANT-0019",
+        "ANT-0011"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 41,
+      "brand": "Antares",
+      "items": [
+        "ANT-0009",
+        "ANT-0010",
+        "ANT-0013",
+        "ANT-0012",
+        "ANT-0014",
+        "ANT-0008"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 42,
+      "brand": "Hype",
+      "items": [
+        "HYP-0178",
+        "HYP-0181",
+        "HYP-0184",
+        "HYP-0185",
+        "HYP-0180",
+        "HYP-0179"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 43,
+      "brand": "Black Royal",
+      "items": [
+        "KAD-0227",
+        "KAD-0232",
+        "KAD-0243",
+        "KAD-0247"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 44,
+      "brand": "Black Royal",
+      "items": [
+        "KAD-0238",
+        "KAD-0241",
+        "KAD-0250"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 45,
+      "brand": "Royal",
+      "items": [
+        "KAD-0256",
+        "KAD-0258",
+        "KAD-0255",
+        "KAD-0257"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 46,
+      "brand": "Royal",
+      "items": [
+        "KAD-0254",
+        "KAD-0261",
+        "KAD-0262",
+        "KAD-0260"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 47,
+      "brand": "Kadbanooye Shargh",
+      "items": [
+        "KAD-0228",
+        "KAD-0233",
+        "KAD-0236",
+        "KAD-0248"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 48,
+      "brand": "Kadbanooye Shargh",
+      "items": [
+        "KAD-0244",
+        "KAD-0237",
+        "KAD-0240",
+        "KAD-0229",
+        "KAD-0234"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 49,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0230",
+        "KAD-0235",
+        "KAD-0251",
+        "KAD-0242",
+        "KAD-0253"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 50,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0249",
+        "KAD-0246",
+        "KAD-0239",
+        "KAD-0252",
+        "KAD-0245",
+        "KAD-0259"
+      ],
+      "status": "pending"
+    },
+    {
+      "page": 51,
+      "brand": "Good Bye",
+      "items": [
+        "KAD-0231"
+      ],
+      "status": "pending"
+    }
+  ]
+}
