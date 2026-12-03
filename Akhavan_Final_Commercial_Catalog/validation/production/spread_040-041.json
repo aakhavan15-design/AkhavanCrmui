@@ -1,0 +1,200 @@
+{
+  "key": "718db825d24c1c2cbddecb9bdb6a7a8a629c70e2800c28ee295abc0f25820e5b",
+  "spread": "040-041",
+  "rgb_sha256": "28584da2cc37108899a8a07806b323e04895d33ee7ab491464c4732b43c6b5ac",
+  "cmyk_sha256": "df6a538fa5cffa64c43b7d4d778b725fbf93e19548177e2d6d6f78fa6fc22749",
+  "layout": [
+    {
+      "page": 40,
+      "brand": "Antares",
+      "strategy": "adaptive-high-density",
+      "render_score": {
+        "rank": 51.942,
+        "image_metrics": {
+          "white_fraction": 0.3562,
+          "saliency_center": [
+            0.5389,
+            0.4733
+          ],
+          "contrast": 43.559,
+          "detail": 7.318,
+          "dominant_saturation": 61.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "03-flavored",
+        "04-seed"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "ANT-0004",
+            "ppi": 816.77,
+            "mode": "photograph",
+            "source_sha256": "52e2432503751616f4fee04b83119b6817f1a447714d1a9b85415a8b64b9b623"
+          },
+          {
+            "id": "ANT-0006",
+            "ppi": 844.96,
+            "mode": "photograph",
+            "source_sha256": "2dc4549ee4dea731eb5459c91e5bc986da6046dc51271559b938e4e5b0ffde78"
+          },
+          {
+            "id": "ANT-0019",
+            "ppi": 553.57,
+            "mode": "photograph",
+            "source_sha256": "0079c765ae7bebf9bcffb5e66c81a89563f7fe1e74b717852daa2ae660d97bbb"
+          },
+          {
+            "id": "ANT-0011",
+            "ppi": 553.57,
+            "mode": "photograph",
+            "source_sha256": "b46ad779a10807db8a8d75defce8321e53dc773f72d262a8a4d651e4554a0495"
+          },
+          {
+            "id": "ANT-0018",
+            "ppi": 553.57,
+            "mode": "photograph",
+            "source_sha256": "d98e1360fdb1243a882aef9198676323185c00adcd309c3f76d8ef2b445f1a7e"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 9,
+      "asset_ids": [
+        "ANT-0004",
+        "ANT-0006",
+        "ANT-0019",
+        "ANT-0011",
+        "ANT-0018"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6548,
+        "saliency_center": [
+          0.5535,
+          0.5331
+        ],
+        "contrast": 39.167,
+        "detail": 7.04,
+        "dominant_saturation": 57.0
+      }
+    },
+    {
+      "page": 41,
+      "brand": "Antares",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 42.605,
+        "image_metrics": {
+          "white_fraction": 0.4396,
+          "saliency_center": [
+            0.4784,
+            0.4897
+          ],
+          "contrast": 50.062,
+          "detail": 8.056,
+          "dominant_saturation": 59.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "04-seed"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "ANT-0009",
+            "ppi": 506.51,
+            "mode": "photograph",
+            "source_sha256": "5ebe517cb2f3a7a508adac7440dbb48402814858e4f0abad66abfd456527f216"
+          },
+          {
+            "id": "ANT-0010",
+            "ppi": 508.0,
+            "mode": "photograph",
+            "source_sha256": "bb9c13492797282c42fca8af35b30fae8b634f9ad9242385ce0de78492308be8"
+          },
+          {
+            "id": "ANT-0013",
+            "ppi": 597.55,
+            "mode": "photograph",
+            "source_sha256": "828af3ca997a518a24d27997735e692748ee91b12e9e7fbae52e434680892967"
+          },
+          {
+            "id": "ANT-0012",
+            "ppi": 544.75,
+            "mode": "photograph",
+            "source_sha256": "ef635848ac061e3c70d6c9933b73c5d23267bd3ef197315847c6e7ee82eebb40"
+          },
+          {
+            "id": "ANT-0014",
+            "ppi": 544.75,
+            "mode": "photograph",
+            "source_sha256": "f54e119a1255231cb2841aa0ffd86c423758fdf26ac8569083295453dc8a67c0"
+          },
+          {
+            "id": "ANT-0008",
+            "ppi": 553.4,
+            "mode": "photograph",
+            "source_sha256": "82836b8b132ba5257a16417c99b6caf564c931a4a4f588a512b2dd1f345654a9"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 4,
+      "asset_ids": [
+        "ANT-0009",
+        "ANT-0010",
+        "ANT-0013",
+        "ANT-0012",
+        "ANT-0014",
+        "ANT-0008"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7072,
+        "saliency_center": [
+          0.4782,
+          0.5581
+        ],
+        "contrast": 43.064,
+        "detail": 7.859,
+        "dominant_saturation": 45.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 11
+}

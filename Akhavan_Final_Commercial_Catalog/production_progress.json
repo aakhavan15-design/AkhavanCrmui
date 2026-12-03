@@ -2,7 +2,7 @@
   "opening_status": "rendered, visually inspected, CMYK structurally screened",
   "print_release": "requires complete edition and printer approval",
   "product_pages_planned": 48,
-  "product_pages_screened": 36,
+  "product_pages_screened": 38,
   "pages": [
     {
       "page": 4,
@@ -469,7 +469,7 @@
         "ANT-0019",
         "ANT-0011"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 41,
@@ -482,7 +482,7 @@
         "ANT-0014",
         "ANT-0008"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 42,
