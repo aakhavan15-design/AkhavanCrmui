@@ -13,7 +13,7 @@ from advanced.color_management import estimate_tac
 from post_cmyk import MEDIA, MM
 
 
-def inspect(path):
+def inspect(path, binding=6, first_left=False):
     report = {"file": str(path), "pages": [], "errors": [], "warnings": [],
               "status": "FAILED", "pdfx_validated": False}
     errors = report["errors"]
@@ -98,7 +98,8 @@ def inspect(path):
                     errors.append(f"Page {i}: invalid {key}")
             if page.rotation:
                 errors.append(f"Page {i}: page is rotated")
-            left,right = (19,13) if i%2 else (13,19)
+            inside_left = bool(i%2) != first_left
+            left,right = (13+binding,13) if inside_left else (13,13+binding)
             tolerance = .75  # sub-point Chromium quantization
             safe = fitz.Rect(left*MM-tolerance,13*MM-tolerance,
                              (176-right)*MM+tolerance,233*MM+tolerance)

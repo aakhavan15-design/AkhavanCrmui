@@ -1,0 +1,56 @@
+{
+  "scope": "Representative benchmark selection from Aksha.zip. Archive IDs are routing identifiers and may differ from commercial SKU codes.",
+  "sections": [
+    {"supplier":"Delpazir","brand":"Delpazir","brand_fa":"دلپذیر","families":[
+      {"family":"Canned pantry","fa":"کنسروها","category":"canned","material":"printed metal","rows":[
+        ["DEL-0141","Pinto beans","کنسرو لوبیا چیتی","pinto-beans",null,null,["pinto beans"]],
+        ["DEL-0142","Pinto beans with mushrooms","لوبیا چیتی با قارچ","pinto-and-mushrooms",null,null,["pinto beans","mushroom"]],
+        ["DEL-0145","Sweet corn","ذرت شیرین","sweet-corn",null,null,["sweet corn"]],
+        ["DEL-0146","Green peas","نخود سبز","green-peas",null,null,["green peas"]],
+        ["DEL-0150","Sliced mushrooms","قارچ ورقه‌ای","sliced-mushrooms",null,null,["mushroom"]]
+      ]},
+      {"family":"Tomato ketchup","fa":"سس کچاپ","category":"sauce","material":"plastic","rows":[
+        ["DEL-0170","Pointed-cap ketchup","کچاپ موشکی","pointed-cap","454 g",null,["tomato"]],
+        ["DEL-0172","Pointed-cap ketchup","کچاپ موشکی","pointed-cap","709 g",null,["tomato"]],
+        ["DEL-0173","Flat-bottle ketchup","کچاپ کتابی","flat-bottle","510 g",null,["tomato"]],
+        ["DEL-0174","Flat-bottle ketchup","کچاپ کتابی","flat-bottle","709 g",null,["tomato"]]
+      ]}
+    ]},
+    {"supplier":"Chavil","brand":"Chavil","brand_fa":"چویل","families":[
+      {"family":"Dried legumes","fa":"حبوبات","category":"legume","material":"flexible pouch","rows":[
+        ["CHA-0083","Large lentils","عدس درشت","large-lentils","400 g",null,["lentils"]],
+        ["CHA-0084","Large lentils","عدس درشت","large-lentils","900 g",null,["lentils"]],
+        ["CHA-0098","Red kidney beans","لوبیا قرمز","red-kidney-beans","400 g",null,["red kidney beans"]],
+        ["CHA-0099","Red kidney beans","لوبیا قرمز","red-kidney-beans","900 g",null,["red kidney beans"]],
+        ["CHA-0102","Pinto beans","لوبیا چیتی","pinto-beans","400 g",null,["pinto beans"]],
+        ["CHA-0103","Pinto beans","لوبیا چیتی","pinto-beans","900 g",null,["pinto beans"]],
+        ["CHA-0112","Large chickpeas","نخود درشت","large-chickpeas","400 g",null,["chickpea"]],
+        ["CHA-0113","Large chickpeas","نخود درشت","large-chickpeas","900 g",null,["chickpea"]]
+      ]}
+    ]},
+    {"supplier":"Kadbanooye Shargh","brand":"Black Royal","brand_fa":"بلک رویال","families":[
+      {"family":"Energy drinks","fa":"نوشابه‌های انرژی‌زا","category":"energy","rows":[
+        ["KAD-0227","Energy drink can","نوشابه انرژی‌زا","energy-cans",null,"500 mL",[]],
+        ["KAD-0232","Energy drink can","نوشابه انرژی‌زا","energy-cans",null,"250 mL",[]],
+        ["KAD-0243","Energy drink bottle","نوشابه انرژی‌زا","energy-bottles",null,"1 L",[]],
+        ["KAD-0247","Energy drink bottle","نوشابه انرژی‌زا","energy-bottles",null,"500 mL",[]]
+      ]},
+      {"family":"Vitamin C drinks","fa":"نوشیدنی‌های ویتامین سی","category":"beverage","rows":[
+        ["KAD-0238","Vitamin C drink","نوشیدنی ویتامین سی","vitamin-c",null,null,[]],
+        ["KAD-0241","Vitamin C drink","نوشیدنی ویتامین سی","vitamin-c",null,null,[]],
+        ["KAD-0250","Vitamin C drink","نوشیدنی ویتامین سی","vitamin-c",null,null,[]]
+      ]}
+    ]},
+    {"supplier":"Kadbanooye Shargh","brand":"Miscaf","brand_fa":"میسکاف","families":[
+      {"family":"Coffee mixes","fa":"ترکیبات قهوه","category":"coffee","material":"printed flexible packaging","rows":[
+        ["KAD-0230","Classic 3-in-1","کافی میکس کلاسیک","classic-3-in-1",null,null,["coffee"]],
+        ["KAD-0235","Classic 3-in-1","کافی میکس کلاسیک","classic-3-in-1",null,null,["coffee"]],
+        ["KAD-0242","Cappuccino","کاپوچینو","cappuccino",null,null,["coffee"]]
+      ]},
+      {"family":"Instant coffee","fa":"قهوه فوری","category":"coffee","material":"printed flexible packaging","rows":[
+        ["KAD-0246","Gold coffee","قهوه گلد","gold",null,null,["coffee"]],
+        ["KAD-0249","Instant espresso","اسپرسو","espresso",null,null,["coffee"]]
+      ]}
+    ]}
+  ]
+}

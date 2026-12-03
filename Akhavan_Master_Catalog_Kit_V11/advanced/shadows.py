@@ -5,6 +5,7 @@ Not full ray-tracing; suitable for hybrid photo compositing on flat ground.
 from __future__ import annotations
 from typing import Tuple, List
 
+import cv2
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 
@@ -90,7 +91,9 @@ def ambient_occlusion_proxy(
     base = Image.new("L", (W, H), 0)
     base.paste(alpha, (x, baseline - h))
     # dilate and blur for AO
-    dilated = base.filter(ImageFilter.MaxFilter(radius | 1))
+    side = radius | 1
+    footprint = np.ones((side,side),dtype=np.uint8)
+    dilated = Image.fromarray(cv2.dilate(np.asarray(base),footprint,borderType=cv2.BORDER_REPLICATE))
     blurred = dilated.filter(ImageFilter.GaussianBlur(radius * 0.55))
     ao = np.asarray(blurred, dtype=np.float32) * strength
     # only keep under and near the product base

@@ -1,0 +1,46 @@
+[
+  {
+    "ingredient": "tomato",
+    "category": [
+      "sauce"
+    ],
+    "image": "tomato.png",
+    "sha256": "98a560d545c26774655b65987da7fd45fd757aeda82e88fe028955e12214a28b",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "chickpea",
+    "category": [
+      "legume"
+    ],
+    "image": "chickpea.png",
+    "sha256": "89cd112d8877855a3cb613c8feb1cc67fa382a9bfdd8882cfd829bdd11bb9f25",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "coffee",
+    "category": [
+      "coffee"
+    ],
+    "image": "coffee.png",
+    "sha256": "8d163a4b079f64530fdbc6f10ae1077edd9cf33b765e6cb97890d329ffda2fd0",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "red kidney beans",
+    "category": [
+      "legume"
+    ],
+    "image": "red-kidney-beans.png",
+    "sha256": "34037424b53d0afb12e2286eb04ded73bdf271f4f8e1708869a29e83eb0748a7",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  }
+]
