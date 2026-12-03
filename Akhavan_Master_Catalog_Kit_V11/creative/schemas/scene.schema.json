@@ -7,6 +7,7 @@
     "version": {"const": 1},
     "title": {"type": "string", "minLength": 1},
     "brief": {"type": "string", "minLength": 1},
+    "background": {"oneOf":[{"type":"string","pattern":"^#[0-9A-Fa-f]{6}$"},{"type":"object","additionalProperties":false,"required":["colors"],"properties":{"colors":{"type":"array","minItems":2,"maxItems":16,"items":{"type":"string","pattern":"^#[0-9A-Fa-f]{6}$"}},"angle_deg":{"type":"number"}}},{"type":"object","additionalProperties":false,"required":["asset"],"properties":{"asset":{"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_-]*$"}}}]},
     "binding_mm": {"type": "number", "minimum": 6, "maximum": 25},
     "pages": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"$ref": "#/$defs/page"}},
     "light": {

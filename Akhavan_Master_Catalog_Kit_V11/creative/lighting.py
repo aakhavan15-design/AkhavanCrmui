@@ -34,6 +34,8 @@ def design_request(products, brief=""):
             "native_max_mm_at_300ppi":[round(n*25.4/300,2) for n in p["source_size"]],
             "source_sha256":p["source_sha256"],
         } for p in products],
-        "asset_response":"Return separate transparent cuisine props, textured set pieces or a reviewed organic mask; exclude all packaging, labels, logos and text.",
-        "white_substrate":True,
+        "asset_response":"Return separate transparent cuisine props, textured set pieces, a reviewed organic mask or an opaque background plate; exclude all packaging, labels, logos and text.",
+        "visual_standard":"Photorealistic commercial product photography for each SKU and group. Compare material, light, ingredients and staging with the canonical reference board.",
+        "background_direction":"White, colored, gradient or mixed is allowed when integrated and category-appropriate. Reject arbitrary blurred blobs, muddy patches and disconnected effects.",
+        "reference_board":"references/AKHAVAN_REFERENCE_BOARD.webp",
     }

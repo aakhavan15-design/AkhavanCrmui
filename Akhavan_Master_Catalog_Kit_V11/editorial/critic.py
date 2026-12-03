@@ -25,13 +25,10 @@ def estimate(image, candidate, proof, strategy_memory):
     m=image_metrics(image)
     x,y=m["saliency_center"]
     balance=max(0,1-abs(x-.5)*1.5-abs(y-.53)*1.1)
-    reserve=max(0,1-abs(m["white_fraction"]-.48)*1.45)
     legibility=min(1,m["detail"]/5.5)
-    result=candidate.geometric_score+7*balance+6*reserve+4*legibility
+    result=candidate.geometric_score+7*balance+4*legibility
     result+=min(4,len(proof["ingredients"])*3)-4.5*strategy_memory.count(candidate.strategy)
     findings=[]
-    if m["white_fraction"]>.79:
-        findings.append("Very sparse tonal coverage. Explore larger staging context or improved native photos.")
     if m["contrast"]<17:
         findings.append("Weak visual contrast. Compare directional light and material separation in the source photography.")
     if abs(x-.5)>.22:
@@ -57,10 +54,10 @@ def verify_human_review(record, proof_sha, policies=None):
 
 
 QA_CRITERIA={
-    "photo_materials":"Review source light, believable finish, reflections and shadows",
+    "photo_materials":"Compare dedicated product lighting, reflections, material and depth with the reference board benchmark",
     "perspective":"Review grounding and consistent photographic perspective",
-    "cohesion":"Review ingredient relevance, white page integration and visible edges",
-    "hierarchy":"Review hero scale, negative space, typesetting and repeated rhythms",
+    "cohesion":"Check photorealistic ingredients and integrated backdrop, props and type; reject muddy patches, blurred blobs, illustration and detached effects",
+    "hierarchy":"Review full and mini-hero hierarchy, editorial typography and grouping; reject flat or mechanically repetitive placement",
     "identity":"Review label, physical proportions, group and variant identity",
     "continuity":"Review reading order, group transitions and binding across facing pages",
 }
@@ -70,8 +67,6 @@ def assess_creative(image, notes):
     """Report leads from real rendered pixels, leaving art approval to a named reviewer."""
     diagnostics=image_metrics(image)
     findings=list(dict.fromkeys(notes))
-    if diagnostics["white_fraction"]<.56:
-        findings.append("Review whether photographic scenery overwhelms the required white substrate.")
     if diagnostics["contrast"]<17:
         findings.append("Review tonal separation and material legibility at print scale.")
     return {"image_diagnostics":diagnostics,

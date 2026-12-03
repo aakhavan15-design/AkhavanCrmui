@@ -13,10 +13,11 @@ from catalog.edition import get_fonts, image_tag, render_proof, write_json
 from editorial.critic import assess_creative, verify_review
 from post_cmyk import process
 from preflight import inspect
+from portable.background import make_background
 from portable.page_pdfs import split_pages
 
 from . import rendering
-from .scene import safe_box
+from .scene import rgba, safe_box
 
 KIT=Path(__file__).resolve().parents[1]
 MM=72/25.4
@@ -38,7 +39,7 @@ DOM_CHECK="""() => {
 }"""
 
 
-def art_tile(art,critical,out,number,offset,binding,dpi):
+def safe_art(art,critical,number,offset,binding,dpi):
     f=dpi/25.4
     left,top,right,bottom=safe_box(number,binding,offset)
     bounds=tuple(round(v*f) for v in (left,top,right,bottom))
@@ -61,20 +62,30 @@ def art_tile(art,critical,out,number,offset,binding,dpi):
         approved=np.asarray(critical.crop(bounds))>0
         a[approved]=np.asarray(image.getchannel("A"))[approved]
         image.putalpha(Image.fromarray(a.astype(np.uint8)))
-    crop=image.crop(cut)
+    return image.crop(cut),(left-offset,top),cut
+
+
+def art_tile(art,critical,out,number,offset,binding,dpi,background=None):
+    f=dpi/25.4
+    crop,(left,top),cut=safe_art(art,critical,number,offset,binding,dpi)
     name=out/f"page-{number:03d}-art.png"
-    rendering.tagged(rendering.flatten(crop),name,dpi)
-    x=left-offset+3+cut[0]/f
+    x=left+3+cut[0]/f
     y=top+3+cut[1]/f
+    if background is not None:
+        canvas=background.convert("RGBA")
+        canvas.alpha_composite(crop,(round((left+3)*f)+cut[0],round((top+3)*f)+cut[1]))
+        rendering.tagged(canvas.convert("RGB"),name,dpi)
+        return name,(0,0,176,246)
+    rendering.tagged(rendering.flatten(crop),name,dpi)
     return name,(x,y,crop.width/f,crop.height/f)
 
 
-def html_page(spec,out,art,critical,dpi):
+def html_page(spec,out,art,critical,dpi,backdrops):
     pages=[]
     for i,page in enumerate(spec["pages"]):
         number=page["number"]
         offset=(1-i)*170 if len(spec["pages"])==2 else 0
-        tile,(x,y,w,h)=art_tile(art,critical,out,number,offset,spec.get("binding_mm",6),dpi)
+        tile,(x,y,w,h)=art_tile(art,critical,out,number,offset,spec.get("binding_mm",6),dpi,backdrops.get(number))
         markup=[f'<section><div style="position:absolute;left:{x:.5f}mm;top:{y:.5f}mm">'
                 f'{image_tag(tile,w,h,"Photographic composition")}</div>']
         for t in spec["text"]:
@@ -160,6 +171,25 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
                 shutil.copyfile(license_file,font_dir/license_file.name)
     else:
         sources={}
+    backdrops={}
+    if (background:=spec.get("background")) is not None:
+        asset=None
+        if isinstance(background,dict) and "asset" in background:
+            item=library.get(background["asset"])
+            if item is None or item["kind"]!="background":
+                raise ValueError("Use a reviewed background entry in the asset library")
+            asset=rgba(item["path"])
+        f=PRINT_PPI/25.4
+        size=(round(176*f),round(246*f))
+        width=170*len(spec["pages"])
+        backdrop=make_background(background,(round((width+6)*f),size[1]),asset=asset,min_scale=300/PRINT_PPI)
+        for i,page in enumerate(spec["pages"]):
+            x=round((len(spec["pages"])-1-i)*170*f)
+            backdrops[page["number"]]=backdrop.crop((x,0,x+size[0],size[1]))
+        background_png=elements/"substrate.png"
+        bx=round(3*f)
+        rendering.tagged(backdrop.crop((bx,bx,bx+art.width,bx+art.height)),background_png,PRINT_PPI)
+        svg_elements.insert(0,("page-background",background_png,(0,0,width,240),0))
     rendering.write_svg(output/"editable.svg",spec,svg_elements)
     rendering.tagged(art,output/"transparent.png",PRINT_PPI)
     previews=[]
@@ -170,7 +200,7 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
         rendering.tagged(hero_art.crop(box),output/relative,PRINT_PPI)
         previews.append({**hero,"transparent_preview":relative,"scene_bounds_px":box})
     rgb=output/"page-review.pdf"
-    render_proof(html_page(spec,output,art,critical,PRINT_PPI),rgb,chromium,DOM_CHECK)
+    render_proof(html_page(spec,output,art,critical,PRINT_PPI,backdrops),rgb,chromium,DOM_CHECK)
     reads(rgb,rows)
     split_pages(rgb,output/"pages", [r["number"] for r in rows])
     facing=output/"facing-review.pdf"
@@ -182,6 +212,7 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
     report={
         "profile":"sRGB review; ISO Coated v2 300% ECI FOGRA39 for CMYK export",
         "proof_sha256":inventory.hash_file(facing),
+        "background":spec.get("background"),
         "pages":rows, "assets":[layer_record(p) for p in layers], "sources":sources,
         "heroes":previews, "technical_checks":{
             "native_ppi":True,"product_coverage":True,"alpha_boundaries":True,
@@ -194,7 +225,8 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
     if press:
         target=output/"CMYK_CANDIDATE.pdf"
         process(rgb,target,spec["title"])
-        preflight=inspect(target,binding=spec.get("binding_mm",6),first_left=bool(spec["pages"][0]["number"]%2))
+        preflight=inspect(target,binding=spec.get("binding_mm",6),first_left=bool(spec["pages"][0]["number"]%2),
+                          bleed_art_pages=range(1,len(rows)+1) if backdrops else ())
         if preflight["errors"]:
             raise ValueError("; ".join(preflight["errors"]))
         reads(target,rows)

@@ -7,7 +7,7 @@
     "required":["id","kind","image","sha256","source","rights","reviewed"],
     "properties":{
       "id":{"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9_-]*$"},
-      "kind":{"enum":["ingredient","surface","set","brand","mask"]},
+      "kind":{"enum":["ingredient","surface","set","brand","mask","background"]},
       "image":{"type":"string","minLength":1},
       "sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
       "source":{"type":"string","minLength":1},

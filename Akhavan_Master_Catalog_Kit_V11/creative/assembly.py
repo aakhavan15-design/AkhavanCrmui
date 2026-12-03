@@ -1,5 +1,6 @@
 """Combine reconciled editorial scenes and an optional approved corporate opening."""
 import hashlib
+import json
 from pathlib import Path
 
 import pikepdf
@@ -50,7 +51,14 @@ def export_book(bundles,result,output,binding,opening_rgb=None,opening_cmyk=None
     if cmyk:
         candidate=output/"EDITION_CMYK_CANDIDATE.pdf"
         merge(book_parts(bundles,opening_cmyk,"CMYK_CANDIDATE.pdf"),candidate,True)
-        lint=inspect(candidate,binding=binding,first_left=bool(opening_cmyk))
+        offset=3 if opening_cmyk else 0
+        bleed_art_pages=[]
+        for folder,count in bundles:
+            report=json.loads((folder/"qa.json").read_text(encoding="utf-8"))
+            if report.get("background") is not None:
+                bleed_art_pages.extend(range(offset+1,offset+count+1))
+            offset+=count
+        lint=inspect(candidate,binding=binding,first_left=bool(opening_cmyk),bleed_art_pages=bleed_art_pages)
         lint["file"]=candidate.name
         if lint["errors"]:
             raise ValueError(f"Combined preflight: {lint['errors']}")

@@ -32,7 +32,7 @@ class Direction:
     depth: str = "Shared contact surfaces and layered photographic set pieces"
     shadow: str = "Restrained directional contact"
     continuity: str = "Shared surface, light direction and binding-safe subjects"
-    substrate: str = "white"
+    substrate: str = "Art-directed; white, colored, gradient or mixed"
 
     def record(self):
         return asdict(self)

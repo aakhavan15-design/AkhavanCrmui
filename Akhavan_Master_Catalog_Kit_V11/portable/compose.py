@@ -10,6 +10,7 @@ from pathlib import Path
 import fitz
 from PIL import Image, ImageChops, ImageCms
 
+from .background import make_background
 from .page_pdfs import split_pages
 
 MM=72/25.4
@@ -177,14 +178,24 @@ def render(design, library_path, fonts, out):
             art=compose_page(page,root,library,binding)
             picture=(out/f"page-{number:03d}-alpha.png")
             art.save(picture,icc_profile=ICC,dpi=(PPI,PPI))
-            canvas=Image.alpha_composite(Image.new("RGBA",art.size,"white"),art).convert("RGB")
+            spec=page.get("background",group.get("background"))
+            asset=None
+            if isinstance(spec,dict) and "asset" in spec:
+                asset,row=load_asset(root,library,spec["asset"])
+                if row["kind"]!="background" or row.get("reviewed") is not True:
+                    raise ValueError("Use a reviewed background entry in the asset library")
+                if profile:=asset.info.get("icc_profile"):
+                    asset=ImageCms.profileToProfile(asset,BytesIO(profile),BytesIO(ICC),outputMode="RGBA")
+            size=rgb_pixels((176,246)) if spec is not None else art.size
+            canvas=make_background(spec,size,asset=asset,min_scale=300/PPI).convert("RGBA")
+            canvas.alpha_composite(art,rgb_pixels((3,3)) if spec is not None else (0,0))
             png=BytesIO()
-            canvas.save(png,format="PNG",icc_profile=ICC)
+            canvas.convert("RGB").save(png,format="PNG",icc_profile=ICC)
             p=pdf.new_page(width=176*MM,height=246*MM)
             inset=fitz.Rect(3*MM,3*MM,173*MM,243*MM)
             p.set_trimbox(inset)
             p.set_bleedbox(p.rect)
-            p.insert_image(inset,stream=png.getvalue(),keep_proportion=False)
+            p.insert_image(p.rect if spec is not None else inset,stream=png.getvalue(),keep_proportion=False)
             for paragraph in page["text"]:
                 export_text(p,paragraph,fonts)
         pdf.subset_fonts()

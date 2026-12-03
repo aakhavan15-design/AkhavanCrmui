@@ -13,10 +13,11 @@ from advanced.color_management import estimate_tac
 from post_cmyk import MEDIA, MM
 
 
-def inspect(path, binding=6, first_left=False):
+def inspect(path, binding=6, first_left=False, bleed_art_pages=()):
     report = {"file": str(path), "pages": [], "errors": [], "warnings": [],
               "status": "FAILED", "pdfx_validated": False}
     errors = report["errors"]
+    bleed_art_pages=set(bleed_art_pages)
     with fitz.open(path) as doc, pikepdf.open(path) as pdf:
         if not len(doc):
             errors.append("No pages")
@@ -104,13 +105,18 @@ def inspect(path, binding=6, first_left=False):
             safe = fitz.Rect(left*MM-tolerance,13*MM-tolerance,
                              (176-right)*MM+tolerance,233*MM+tolerance)
             ppis = []
-            for item in page.get_image_info():
+            images=page.get_image_info()
+            for item in images:
                 rect = fitz.Rect(item["bbox"])
                 ppi = min(item["width"]*72/rect.width, item["height"]*72/rect.height)
                 ppis.append(round(ppi, 2))
                 if ppi < 299.8:
                     errors.append(f"Page {i}: effective image resolution {ppi:.1f} PPI")
-                if not safe.contains(rect):
+                # Authored scenes validate the critical foreground before
+                # flattening it with an edge-to-edge backdrop for press.
+                is_authored_plate=(i in bleed_art_pages and len(images)==1 and
+                    max(abs(actual-expected) for actual,expected in zip(rect,page.rect))<=tolerance)
+                if not safe.contains(rect) and not is_authored_plate:
                     errors.append(f"Page {i}: image outside the safe/binding region")
             for word in page.get_text("words"):
                 if not safe.contains(fitz.Rect(word[:4])):
@@ -129,7 +135,9 @@ def inspect(path, binding=6, first_left=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pdf", type=Path)
+    parser.add_argument("--bleed-art-pages",type=int,nargs="+",default=(),
+                        help="1-based PDF page indexes with a validated full-bleed artwork plate")
     args = parser.parse_args()
-    result = inspect(args.pdf)
+    result = inspect(args.pdf,bleed_art_pages=args.bleed_art_pages)
     print(json.dumps(result, indent=2))
     raise SystemExit(bool(result["errors"]))
