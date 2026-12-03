@@ -1,0 +1,220 @@
+{
+  "key": "057b26bc0b9ceb9ca075a273a367efbcfe57c0858d4a6053c0b12d353a05109e",
+  "spread": "028-029",
+  "rgb_sha256": "1acff1771ce3671ed2ab48d762cced7f583b85be8bd854e2e00a3a8d2c15e496",
+  "cmyk_sha256": "448feda3ec24952098b869c6105c13f487383fe5a7942e79dd1a0906074c8c85",
+  "layout": [
+    {
+      "page": 28,
+      "brand": "Chavil",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 35.214,
+        "image_metrics": {
+          "white_fraction": 0.2822,
+          "saliency_center": [
+            0.517,
+            0.4474
+          ],
+          "contrast": 51.522,
+          "detail": 13.391,
+          "dominant_saturation": 81.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "05-baking"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0035",
+            "ppi": 1064.5,
+            "mode": "photograph",
+            "source_sha256": "6931570ec26309fb222881b671205e18d306269a24d1999233cc6692506a07ff"
+          },
+          {
+            "id": "CHA-0036",
+            "ppi": 874.56,
+            "mode": "photograph",
+            "source_sha256": "30c014c802f8ad7e911a1675d37ceef90b19adff850cb96b9feb033cae387038"
+          },
+          {
+            "id": "CHA-0043",
+            "ppi": 1064.5,
+            "mode": "photograph",
+            "source_sha256": "a3aa33fa669865d6f9d4d60a4e05012cff3e352c54623c0c21c50ae7723fedea"
+          },
+          {
+            "id": "CHA-0044",
+            "ppi": 874.56,
+            "mode": "photograph",
+            "source_sha256": "0c0f090b20fcb8beea82ae84916b19d3ddc3ee2d48bab5657877709265909ddf"
+          },
+          {
+            "id": "CHA-0045",
+            "ppi": 818.02,
+            "mode": "photograph",
+            "source_sha256": "126d235f62aacac034304f4beb4158d23139abe163c930a55cc105ad286cec67"
+          },
+          {
+            "id": "CHA-0049",
+            "ppi": 949.53,
+            "mode": "photograph",
+            "source_sha256": "8796b97eb8bb3b9ea2022ec90619d8e8f152884e9d790986cb8f16b3489c7b38"
+          },
+          {
+            "id": "CHA-0050",
+            "ppi": 816.82,
+            "mode": "photograph",
+            "source_sha256": "f18feef8508f6f22141a43854d93169a95ac36660399987423024bad8e3dd9ca"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 3,
+      "asset_ids": [
+        "CHA-0035",
+        "CHA-0036",
+        "CHA-0043",
+        "CHA-0044",
+        "CHA-0045",
+        "CHA-0049",
+        "CHA-0050"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6323,
+        "saliency_center": [
+          0.5356,
+          0.5353
+        ],
+        "contrast": 47.075,
+        "detail": 10.771,
+        "dominant_saturation": 28.0
+      }
+    },
+    {
+      "page": 29,
+      "brand": "Chavil",
+      "strategy": "adaptive-high-density",
+      "render_score": {
+        "rank": 43.903,
+        "image_metrics": {
+          "white_fraction": 0.373,
+          "saliency_center": [
+            0.5085,
+            0.4401
+          ],
+          "contrast": 35.507,
+          "detail": 5.783,
+          "dominant_saturation": 28.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "05-baking"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0093",
+            "ppi": 1729.12,
+            "mode": "photograph",
+            "source_sha256": "1aec54f338996bc82ef4a63429743229e3ac7ddd62f7227dd507083d72be2f0e"
+          },
+          {
+            "id": "CHA-0094",
+            "ppi": 1840.53,
+            "mode": "photograph",
+            "source_sha256": "73adea278f12164a1e15d82605f571c863bbcd18ea59e826af3bd9c0be3928a9"
+          },
+          {
+            "id": "CHA-0121",
+            "ppi": 1838.44,
+            "mode": "photograph",
+            "source_sha256": "12633c1dce7a6a451ddb3b8b52e53a3236cc94c5c832c104b6294216f6e40a3b"
+          },
+          {
+            "id": "CHA-0114",
+            "ppi": 1838.44,
+            "mode": "photograph",
+            "source_sha256": "23ae67c7ad0ec372aa56d328ae47a8aab2963752b4c3df21807d99ef6c3c41da"
+          },
+          {
+            "id": "CHA-0115",
+            "ppi": 1836.34,
+            "mode": "photograph",
+            "source_sha256": "62227ebce4ac9f3d9f9e73a48e2353221dcc396a29e17537095305ea4e973ebb"
+          },
+          {
+            "id": "CHA-0120",
+            "ppi": 1838.44,
+            "mode": "photograph",
+            "source_sha256": "8980bb10765677e1039043831300ab0d174581a0a769c80d3f7919be7ac73a02"
+          },
+          {
+            "id": "CHA-0124",
+            "ppi": 1838.44,
+            "mode": "photograph",
+            "source_sha256": "0a6b48165fc52ae616f777f2f13e1bc11c6e4fc63f5e60d14d6ee7ac1604ac9a"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 7,
+      "asset_ids": [
+        "CHA-0093",
+        "CHA-0094",
+        "CHA-0121",
+        "CHA-0114",
+        "CHA-0115",
+        "CHA-0120",
+        "CHA-0124"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6665,
+        "saliency_center": [
+          0.5017,
+          0.5136
+        ],
+        "contrast": 34.251,
+        "detail": 6.168,
+        "dominant_saturation": 26.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 14
+}
