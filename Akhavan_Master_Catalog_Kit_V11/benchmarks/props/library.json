@@ -42,5 +42,50 @@
     "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
     "rights": "Generated V11 editorial prop; illustration only",
     "reviewed": true
+  },
+  {
+    "ingredient": "pinto beans",
+    "category": [
+      "canned",
+      "legume"
+    ],
+    "image": "pinto-beans.png",
+    "sha256": "96065f49b01d9a35eabcf402f9120fb4727d49284ad012cd07112df7efbe80ac",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection; edge alpha conditioned, RGB pixels retained",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "mushroom",
+    "category": [
+      "canned"
+    ],
+    "image": "mushroom.png",
+    "sha256": "297939cad829aebbb035a30a641fdb43110af573f33293f09316daef4340a004",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection; edge alpha conditioned, RGB pixels retained",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "sweet corn",
+    "category": [
+      "canned"
+    ],
+    "image": "sweet-corn.png",
+    "sha256": "073ad9c8287306e3713d21b67ff4fd39f6698e064fc1b5edf860700f656cc656",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection; edge alpha conditioned, RGB pixels retained",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
+  },
+  {
+    "ingredient": "green peas",
+    "category": [
+      "canned"
+    ],
+    "image": "green-peas.png",
+    "sha256": "61adb1e5e3d506ace4bbe58046093fbe8f68eeb9be8c512ead8128a2af536d3b",
+    "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection; edge alpha conditioned, RGB pixels retained",
+    "rights": "Generated V11 editorial prop; illustration only",
+    "reviewed": true
   }
 ]

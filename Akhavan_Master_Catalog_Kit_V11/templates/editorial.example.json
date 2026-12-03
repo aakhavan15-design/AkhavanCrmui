@@ -1,0 +1,18 @@
+{
+  "title": "Supplier editorial catalog",
+  "seed": 11,
+  "relationship": "rtl",
+  "persian_digits": true,
+  "binding_extra_mm": 6,
+  "minimum_product_mm": 22,
+  "redesign_iterations": 1,
+  "press_profile_approval": "",
+  "budgets": {
+    "default": {"min": 2, "max": 4, "capacity": 6},
+    "Delpazir": {"exact": 2, "capacity": 6},
+    "Black Royal": {"min": 2, "max": 4, "capacity": 6},
+    "Miscaf": {"exact": 2, "capacity": 6},
+    "Chavil": {"min": 2, "max": 12, "capacity": 6}
+  },
+  "families": {}
+}

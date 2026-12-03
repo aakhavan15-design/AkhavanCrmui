@@ -1,32 +1,40 @@
-# Akhavan Master Catalog Kit V10
+# Akhavan Master Catalog Kit V11
 
-V10 builds bilingual product-family catalogs from reviewed photographs. The kit includes a Cycles studio renderer, optional neural asset tools, Excel intake, editorial layout candidate scoring, and a color-managed CMYK workflow. See [final capability matrix](docs/CAPABILITIES_V10.md) and [validation](docs/VALIDATION_V10.md) for what was exercised and what still needs supplier or printer input.
+V11 turns reviewed product records into bilingual facing-page catalogs. It adds a product relationship graph, category-based scene plans, a 32-strategy composition library, editorial page budgets, raster-based candidate comparison, and print preflight.
 
-## Open the sample
+The included **real-product proofs** use 29 visually reconciled archive records from Delpazir, Chavil, Black Royal, and Miscaf. Read the [validation report](VALIDATION_V11.md) and [capability matrix](CAPABILITIES_V11.md) before publishing a commercial edition.
 
-- [Print candidate](demos/v10/edition/candidate_CMYK.pdf) and [RGB screen proof](demos/v10/edition/proof_RGB.pdf)
-- [Studio scenes and comparison images](demos/v10/validation/) and [SKU review](demos/v10/edition/review.json)
-- [Automated press checks](demos/v10/edition/preflight.json) and [Ghostscript separation check](demos/v10/edition/rip_check.json)
+## Setup and first build
 
-The sample depicts **synthetic fixtures** in five categories. The packaging and SKU records are test assets. The Akhavan identity assets are the supplied originals. Review both PDFs in [references](references/) before drawing up a live edition. Use Whitex for variant grouping.
-
-## Setup and sample build
-
-Install 64-bit Python 3.12. Run from the extracted kit root.
+Use 64-bit Python 3.12. Install Blender 4.x for the approved-GLB path and Ghostscript for independent ink verification.
 
 ```sh
 python setup.py
-.venv/bin/python akhavan.py build demos/v10/fixture_inventory.json output/sample --cmyk
+.venv/bin/python v11.py build inventory.xlsx output/edition --mode final
 ```
 
-On Windows use PowerShell and `py -3.12 setup.py`, followed by ` .\.venv\Scripts\python.exe akhavan.py build demos/v10/fixture_inventory.json output/sample --cmyk`. Install Ghostscript for independent ink coverage checks and Blender 4.x to render supplied scenes. Optional neural runtime and model steps are in [setup and production](docs/OPERATIONS.md).
+On Windows use `py -3.12 setup.py` and `.venv\Scripts\python.exe`. The command-line architecture is portable; Windows execution has not been verified. Linux installation was checked with the pinned Python dependencies and Playwright's Chromium headless shell.
 
-## Supplier production
+## Reproduce the real-product proofs
 
-1. Fill [supplier_inventory.xlsx](templates/supplier_inventory.xlsx). Place photos, supplier logos and optional GLBs beside the input or use paths relative to it.
-2. Copy [edition.example.json](templates/edition.example.json) to the same stem as the workbook. Set bilingual group names and optional editorial notes. A hero requires reviewed artwork, a reviewer and SHA-256. It is optional.
-3. Run `akhavan.py validate source.xlsx output/intake.json` with the environment Python. Verify image resolution, confirm product specifications, and compare derivatives to originals. Record reviewer and hashes. Use original photos when a cutout or reconstruction loses information.
-4. Run `akhavan.py build source.xlsx output/proof`. Examine every page and resolve layout or intake defects. Build into a fresh output directory to keep the previous edition.
-5. For a CMYK candidate, record printer profile approval and add `--cmyk`. Review the generated preflight and run the independent 300 PPI Ghostscript check. The printer must approve the proof and run its requested PDF/X validation.
+Get the original [Aksha.zip](https://drive.google.com/file/d/1k_Lu4kiZgeasFbRvCFUug0bzZ6psRinx/view?usp=drivesdk) through the authorized Drive account. Preserve the archive bytes. Run from the kit root after setup.
 
-The compatibility modules for V9 asset prep, planning and proofing remain available. Historical status reports describe their respective releases. Start V10 work with the commands above.
+```sh
+python v11.py archive Aksha.zip output/discovery.json --extract-to output/aksha
+python -m benchmarks.prepare output/aksha/AKHAVAN_MASTER_ASSETS_PREMIUM output/bench-assets
+python v11.py build output/bench-assets/benchmark.json output/real --cmyk
+python -m benchmarks.atlas output/bench-assets/benchmark.json output/atlas
+python -m scripts.rip_check output/real/AKHAVAN_V11_CMYK_Candidate.pdf output/real/rip_check.json
+python -m benchmarks.evidence output/real
+python -m unittest discover -s tests -v
+```
+
+The generated booklet, matched-source comparison, proofs, graph, test results and press evidence are under [benchmarks](benchmarks/). The full distribution includes the visual evidence. The portable package keeps the engine, templates, small fixture set, generated prop library, and reproduction workflow. Use a reviewed supplier workbook or the benchmark manifest for portable builds.
+
+## Operators
+
+- [Supplier onboarding](SUPPLIER_ONBOARDING.md)
+- [Provider setup](PROVIDER_SETUP.md)
+- [Print production](PRINT_PRODUCTION_GUIDE.md)
+- [Handoff](HANDOFF.md)
+- [Known limitations](KNOWN_LIMITATIONS.md)

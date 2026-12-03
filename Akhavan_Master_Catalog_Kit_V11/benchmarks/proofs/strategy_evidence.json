@@ -1,0 +1,391 @@
+[
+  {
+    "name": "asymmetric-editorial",
+    "image": "01-asymmetric-editorial.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 47.865,
+    "field": "sweep"
+  },
+  {
+    "name": "large-hero-with-variants",
+    "image": "02-large-hero-with-variants.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 44.695,
+    "field": "side"
+  },
+  {
+    "name": "multi-product-group-hero",
+    "image": "03-multi-product-group-hero.jpg",
+    "items": [
+      "DEL-0150",
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 49.147,
+    "field": "upper"
+  },
+  {
+    "name": "diagonal-flow",
+    "image": "04-diagonal-flow.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 49.243,
+    "field": "crease"
+  },
+  {
+    "name": "s-curve",
+    "image": "05-s-curve.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0098"
+    ],
+    "rank": 45.619,
+    "field": "sweep"
+  },
+  {
+    "name": "z-shaped-flow",
+    "image": "06-z-shaped-flow.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 48.078,
+    "field": "double"
+  },
+  {
+    "name": "radial",
+    "image": "07-radial.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 47.797,
+    "field": "oval"
+  },
+  {
+    "name": "triangular",
+    "image": "08-triangular.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 54.527,
+    "field": "upper"
+  },
+  {
+    "name": "pyramid",
+    "image": "09-pyramid.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 43.142,
+    "field": "upper"
+  },
+  {
+    "name": "cascading",
+    "image": "10-cascading.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 47.049,
+    "field": "crease"
+  },
+  {
+    "name": "staggered-platforms",
+    "image": "11-staggered-platforms.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 44.682,
+    "field": "steps"
+  },
+  {
+    "name": "layered-foreground-background",
+    "image": "12-layered-foreground-background.jpg",
+    "items": [
+      "DEL-0150",
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 49.678,
+    "field": "lower"
+  },
+  {
+    "name": "controlled-overlap",
+    "image": "13-controlled-overlap.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 50.654,
+    "field": "lower"
+  },
+  {
+    "name": "floating-products",
+    "image": "14-floating-products.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 49.488,
+    "field": "oval"
+  },
+  {
+    "name": "architectural-pedestal",
+    "image": "15-architectural-pedestal.jpg",
+    "items": [
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 45.609,
+    "field": "steps"
+  },
+  {
+    "name": "stepped-family",
+    "image": "16-stepped-family.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 50.776,
+    "field": "steps"
+  },
+  {
+    "name": "split-editorial",
+    "image": "17-split-editorial.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 47.156,
+    "field": "split"
+  },
+  {
+    "name": "borderless-scene",
+    "image": "18-borderless-scene.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 47.631,
+    "field": "fade"
+  },
+  {
+    "name": "ingredient-led",
+    "image": "19-ingredient-led.jpg",
+    "items": [
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 49.172,
+    "field": "lower"
+  },
+  {
+    "name": "negative-space-luxury",
+    "image": "20-negative-space-luxury.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 50.82,
+    "field": "side"
+  },
+  {
+    "name": "corner-anchored",
+    "image": "21-corner-anchored.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 45.809,
+    "field": "sweep"
+  },
+  {
+    "name": "offset-hero",
+    "image": "22-offset-hero.jpg",
+    "items": [
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 49.573,
+    "field": "upper"
+  },
+  {
+    "name": "panoramic-family",
+    "image": "23-panoramic-family.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 52.632,
+    "field": "lower"
+  },
+  {
+    "name": "size-progression",
+    "image": "24-size-progression.jpg",
+    "items": [
+      "DEL-0141",
+      "DEL-0142",
+      "DEL-0145"
+    ],
+    "rank": 48.235,
+    "field": "crease"
+  },
+  {
+    "name": "flavor-progression",
+    "image": "25-flavor-progression.jpg",
+    "items": [
+      "DEL-0141",
+      "DEL-0142",
+      "DEL-0145"
+    ],
+    "rank": 50.944,
+    "field": "fade"
+  },
+  {
+    "name": "organic-cluster",
+    "image": "26-organic-cluster.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 48.867,
+    "field": "oval"
+  },
+  {
+    "name": "continuous-facing-spread",
+    "image": "27-continuous-facing-spread.jpg",
+    "items": [
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 54.651,
+    "field": "seam"
+  },
+  {
+    "name": "dual-hero-balance",
+    "image": "28-dual-hero-balance.jpg",
+    "items": [
+      "DEL-0150",
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 45.691,
+    "field": "double"
+  },
+  {
+    "name": "editorial-mosaic",
+    "image": "29-editorial-mosaic.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0102",
+      "CHA-0098"
+    ],
+    "rank": 47.746,
+    "field": "split"
+  },
+  {
+    "name": "hybrid-hero-assortment",
+    "image": "30-hybrid-hero-assortment.jpg",
+    "items": [
+      "CHA-0083",
+      "CHA-0084",
+      "CHA-0099",
+      "CHA-0098"
+    ],
+    "rank": 44.113,
+    "field": "side"
+  },
+  {
+    "name": "adaptive-high-density",
+    "image": "31-adaptive-high-density.jpg",
+    "items": [
+      "DEL-0150",
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 46.441,
+    "field": "fade"
+  },
+  {
+    "name": "freeform-constraint-editorial",
+    "image": "32-freeform-constraint-editorial.jpg",
+    "items": [
+      "DEL-0150",
+      "DEL-0146",
+      "DEL-0142",
+      "DEL-0141",
+      "DEL-0145"
+    ],
+    "rank": 47.501,
+    "field": "sweep"
+  }
+]
