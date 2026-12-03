@@ -1,0 +1,194 @@
+{
+  "key": "9ca8d9e2f50610303faaaef770b6a63e6c96171646ecae042a9857e45d6135bc",
+  "spread": "048-049",
+  "rgb_sha256": "5c65d14472f9001287b54a4cd82c10c5ef23edded15071885cefba59115bab84",
+  "cmyk_sha256": "b21bc8c4442d061a31cfb7e57f97637243a97155275751b41eb60285f4492a88",
+  "layout": [
+    {
+      "page": 48,
+      "brand": "Kadbanooye Shargh",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 52.428,
+        "image_metrics": {
+          "white_fraction": 0.4896,
+          "saliency_center": [
+            0.5107,
+            0.5425
+          ],
+          "contrast": 36.402,
+          "detail": 3.762,
+          "dominant_saturation": 59.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-still"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0244",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "6869efbbbb0a11f0d8ceadab83e7f632a74c6a6916dfe6f8c1b43cba668ab184"
+          },
+          {
+            "id": "KAD-0237",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "003a37cc7c2e3498832033f37c6b5ef73f6444acfe50b7cf9726575802823bbb"
+          },
+          {
+            "id": "KAD-0240",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "bc1373d2d840ae404dec498637f214c01c8f7dde13406d1af6f99cf2cb4608e9"
+          },
+          {
+            "id": "KAD-0229",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "3c2a441eb90944e120701ec6886b53a4565c64d3dcdc72b441c784fd588961df"
+          },
+          {
+            "id": "KAD-0234",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "a3a156ee0d670887d3a5f7b42c51b26319403766c455a7e8a2d06659c9ded19c"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "KAD-0244",
+        "KAD-0237",
+        "KAD-0240",
+        "KAD-0229",
+        "KAD-0234"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.717,
+        "saliency_center": [
+          0.542,
+          0.57
+        ],
+        "contrast": 33.845,
+        "detail": 5.31,
+        "dominant_saturation": 49.0
+      }
+    },
+    {
+      "page": 49,
+      "brand": "Miscaf",
+      "strategy": "freeform-constraint-editorial",
+      "render_score": {
+        "rank": 55.999,
+        "image_metrics": {
+          "white_fraction": 0.498,
+          "saliency_center": [
+            0.4429,
+            0.5033
+          ],
+          "contrast": 50.174,
+          "detail": 5.039,
+          "dominant_saturation": 46.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-coffee"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0230",
+            "ppi": 430.56,
+            "mode": "photograph",
+            "source_sha256": "7fa678515d89e2ed3767bc5d828e53650cb0a59c21eaf33af76edc2386d0cd40"
+          },
+          {
+            "id": "KAD-0235",
+            "ppi": 458.48,
+            "mode": "photograph",
+            "source_sha256": "92bcdbe520bebb88635c9def1d6fc068c209e748ee908435551168a72f310e07"
+          },
+          {
+            "id": "KAD-0242",
+            "ppi": 456.27,
+            "mode": "photograph",
+            "source_sha256": "6eb1e28ea85f6306a9481b6bb8aa7c9a547d276598db28ebb0997392d3430037"
+          },
+          {
+            "id": "KAD-0251",
+            "ppi": 457.38,
+            "mode": "photograph",
+            "source_sha256": "7164a96a8b41dfbeece488fdc1fdcf6b63ca7574e260f156153709dec06fe9a2"
+          },
+          {
+            "id": "KAD-0253",
+            "ppi": 456.27,
+            "mode": "photograph",
+            "source_sha256": "c67aef746bdc7618772efb789f1a71ed7a8a7867618a1693eac7d392c08cf3a5"
+          }
+        ],
+        "ingredients": [
+          "coffee"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 4,
+      "asset_ids": [
+        "KAD-0230",
+        "KAD-0235",
+        "KAD-0242",
+        "KAD-0251",
+        "KAD-0253"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7228,
+        "saliency_center": [
+          0.4644,
+          0.5423
+        ],
+        "contrast": 43.085,
+        "detail": 5.714,
+        "dominant_saturation": 37.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 10
+}
