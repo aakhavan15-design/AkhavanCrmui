@@ -1,6 +1,6 @@
 # Graphics engines
 
-See [V10 production commands](../docs/OPERATIONS.md) and [the capability matrix](../docs/CAPABILITIES_V10.md).
+See the [canonical kit instructions](../KIT_README.md).
 
 - `cycles.py` runs inside Blender. It supports color-managed studio renders of hash-approved GLBs, cameras, stages, area lights and synthetic scene fixtures. `external.py` stages and verifies renders.
 - `neural.py` runs the supported BiRefNet and Depth Anything ONNX exports. `candidates.py` emits reviewed perspective, sharpening and bounded enlargement candidates.

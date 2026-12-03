@@ -1,3 +1,1 @@
-# Mandatory catalog instructions
-Before any catalog planning, coding, rendering or export, read and obey `CATALOG_RULES.md`. It is the single owner-approved authority. Conflicting legacy instructions and sample budgets are superseded. Do not modify CRM/main. Do not declare compliance until the implementation and visual proofs are verified.
-Use [the canonical creative workflow](CREATIVE_DESIGNER_GUIDE.md) for active graphic production and preserve the original source assets, rules and reviewed proofs. Editable scene and edition schemas are in `creative/schemas/`. Keep screen review, structural preflight and printer approval distinct.
+Read and follow [KIT_README.md](KIT_README.md), the canonical instructions. Work on the catalog branch. Preserve approved stock and leave CRM and main untouched.

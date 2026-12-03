@@ -1,6 +1,0 @@
-@font-face {font-family:"Vazirmatn UI";src:url("fonts/reference/Vazirmatn-UI-Medium.ttf");font-weight:500;}
-@font-face {font-family:"Vazirmatn UI";src:url("fonts/reference/Vazirmatn-UI-Bold.ttf");font-weight:700;}
-@font-face {font-family:"Vazirmatn UI";src:url("fonts/reference/Vazirmatn-UI-Black.ttf");font-weight:900;}
-body {font-family:"Vazirmatn UI";font-weight:500;}
-h1,h2 {font-weight:900;}
-h3,strong {font-weight:700;}

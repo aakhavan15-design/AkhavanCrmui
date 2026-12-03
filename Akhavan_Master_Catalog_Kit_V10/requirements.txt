@@ -1,8 +1,0 @@
--c constraints-py312.txt
-Pillow==11.3.0
-numpy==2.2.6
-pikepdf==9.5.2
-playwright==1.62.0
-PyMuPDF==1.26.6
-opencv-python-headless==4.12.0.88
-openpyxl==3.1.5

@@ -56,9 +56,35 @@ def import_asset(base, item, scene):
     root.rotation_euler.z = math.radians(item.get("rotation", 0))
 
 
-def platform_material(spec, fallback):
+def add_maps(material, maps, base):
+    nodes=material.node_tree.nodes
+    link=material.node_tree.links.new
+    shader=nodes["Principled BSDF"]
+    uv=nodes.new("ShaderNodeTexCoord")
+    for role, filename in maps.items():
+        channel={"color":"Base Color","roughness":"Roughness","metalness":"Metallic","normal":"Normal"}[role]
+        texture=nodes.new("ShaderNodeTexImage")
+        texture.image=bpy.data.images.load(str((base/filename).resolve()),check_existing=True)
+        if role!="color":
+            texture.image.colorspace_settings.name="Non-Color"
+        link(uv.outputs["UV"],texture.inputs["Vector"])
+        if role=="normal":
+            normal=nodes.new("ShaderNodeNormalMap")
+            normal.inputs["Strength"].default_value=.55
+            link(texture.outputs["Color"],normal.inputs["Color"])
+            link(normal.outputs["Normal"],shader.inputs[channel])
+        else:
+            link(texture.outputs["Color"],shader.inputs[channel])
+
+
+def platform_material(spec, fallback, base):
     color = spec.get("color", fallback)
-    material = fixture_scene.material("Studio surface", color, rough=spec.get("roughness", .44))
+    material = fixture_scene.material("Studio surface", color, rough=spec.get("roughness", .44),
+                                      metal=spec.get("metallic",0), transmission=spec.get("transmission",0),
+                                      ior=spec.get("ior",1.46))
+    if maps:=spec.get("maps"):
+        add_maps(material,maps,base)
+        return material
     texture = spec.get("texture")
     if texture is None:
         return material
@@ -106,8 +132,21 @@ def main(path, output):
     scene.world = bpy.data.worlds.new("Studio ambience")
     scene.world.use_nodes = True
     scene.world.node_tree.nodes["Background"].inputs[1].default_value = spec.get("ambient", 0.23)
-    scene.view_settings.view_transform = "AgX"
-    scene.view_settings.look = "AgX - Medium High Contrast"
+    if env:=spec.get("environment"):
+        nodes=scene.world.node_tree.nodes
+        link=scene.world.node_tree.links.new
+        texture=nodes.new("ShaderNodeTexEnvironment")
+        texture.image=bpy.data.images.load(str((path.parent/env["image"]).resolve()),check_existing=True)
+        coordinates=nodes.new("ShaderNodeTexCoord")
+        rotation=nodes.new("ShaderNodeVectorRotate")
+        rotation.rotation_type="Z_AXIS"
+        rotation.inputs["Angle"].default_value=math.radians(env.get("rotation_deg",0))
+        link(coordinates.outputs["Normal"],rotation.inputs["Vector"])
+        link(rotation.outputs["Vector"],texture.inputs["Vector"])
+        link(texture.outputs["Color"],nodes["Background"].inputs["Color"])
+        nodes["Background"].inputs["Strength"].default_value=env.get("strength",.8)
+    scene.view_settings.view_transform = spec.get("view_transform","AgX")
+    scene.view_settings.look = spec.get("look","AgX - Medium High Contrast")
     scene.view_settings.exposure = spec.get("exposure", 0)
     device = configure_device(scene, spec.get("device", "auto"))
     colors = fixture_scene.STUDIOS.get(spec.get("category"), fixture_scene.STUDIOS["coffee"])
@@ -128,7 +167,7 @@ def main(path, output):
                             fixture_scene.material("Set", spec.get("floor", colors[0]), rough=.31), .015)
     for platform in spec.get("platforms", []):
         fixture_scene.block("Studio riser", platform["position"], platform["dimensions"],
-                            platform_material(platform, colors[1]), platform.get("bevel", .035))
+                            platform_material(platform, colors[1], path.parent), platform.get("bevel", .035))
     for light in spec.get("lights", fixture_scene.LIGHTS):
         data = bpy.data.lights.new(light["name"], "AREA")
         data.energy = light["watts"]
@@ -166,7 +205,7 @@ def main(path, output):
         raise RuntimeError("Cycles exhausted device and denoising fallbacks")
     output.with_suffix(".render.json").write_text(json.dumps({
         "engine": "Cycles", "device": device, "resolution": [scene.render.resolution_x, scene.render.resolution_y],
-        "samples": scene.cycles.samples, "set_only": bool(spec.get("set_only")), "denoised": scene.cycles.use_denoising, "synthetic": "fixture" in spec or spec.get("synthetic",False), "blender": bpy.app.version_string,
+        "samples": scene.cycles.samples, "set_only": bool(spec.get("set_only")), "environment": spec.get("environment"), "view_transform": scene.view_settings.view_transform, "denoised": scene.cycles.use_denoising, "synthetic": "fixture" in spec or spec.get("synthetic",False), "blender": bpy.app.version_string,
     }, indent=2), encoding="utf-8")
 
 

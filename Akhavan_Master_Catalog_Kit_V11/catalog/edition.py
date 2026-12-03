@@ -6,6 +6,7 @@ import re
 import tempfile
 import unicodedata
 from pathlib import Path
+from portable.page_pdfs import split_pages
 from urllib.request import url2pathname
 
 import fitz
@@ -283,6 +284,7 @@ def run(manifest, output, chromium=None, cmyk=False):
         review = {"status":"VISUAL_REVIEW_REQUIRED","synthetic":bool(spec.get("synthetic")),
                   "pages":records,"sku_count":len(ids),"approved_assets":sum(p["verified"] for p in products)}
         (work/"proof_RGB.pdf").replace(output/"proof_RGB.pdf")
+        split_pages(output/"proof_RGB.pdf",output/"pages")
         write_json(output/"review.json",review)
         if cmyk:
             if not all(p["verified"] for p in products):

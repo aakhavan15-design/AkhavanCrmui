@@ -1,0 +1,91 @@
+{
+  "set_only": true,
+  "transparent": true,
+  "device": "cpu",
+  "ambient": 0.33,
+  "samples": 30,
+  "denoise": true,
+  "resolution": [
+    1500,
+    630
+  ],
+  "lights": [
+    {
+      "name": "Large softbox",
+      "position": [
+        -3.5,
+        -4,
+        5.5
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "watts": 950,
+      "size": 4.5,
+      "height": 3.0
+    },
+    {
+      "name": "Fill",
+      "position": [
+        4,
+        -2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "watts": 215,
+      "size": 3.3,
+      "height": 3.3
+    }
+  ],
+  "camera": {
+    "position": [
+      1.55,
+      -13,
+      4.7
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "orthographic_scale": 6.0
+  },
+  "platforms": [
+    {
+      "position": [
+        0,
+        0,
+        -0.12
+      ],
+      "dimensions": [
+        4.9,
+        1.53,
+        0.28
+      ],
+      "texture": "uncoated-paper",
+      "color": [
+        0.79,
+        0.65,
+        0.52
+      ],
+      "roughness": 0.58,
+      "bevel": 0.085,
+      "maps": {
+        "color": "../../studio_assets/pbr/Paper001/Color.jpg",
+        "roughness": "../../studio_assets/pbr/Paper001/Roughness.jpg",
+        "normal": "../../studio_assets/pbr/Paper001/NormalGL.jpg"
+      }
+    }
+  ],
+  "environment": {
+    "image": "../../studio_assets/hdr/studio_small_03_1k.hdr",
+    "strength": 0.65,
+    "rotation_deg": -22
+  }
+}

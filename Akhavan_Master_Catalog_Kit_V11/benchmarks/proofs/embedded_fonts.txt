@@ -1,5 +1,0 @@
-name                                 type              encoding         emb sub uni object ID
------------------------------------- ----------------- ---------------- --- --- --- ---------
-AAAAAA+Vazirmatn-UI-Black            CID TrueType      Identity-H       yes yes yes     15  0
-BAAAAA+Vazirmatn-UI-Medium           CID TrueType      Identity-H       yes yes yes     16  0
-CAAAAA+Vazirmatn-UI-Bold             CID TrueType      Identity-H       yes yes yes     17  0

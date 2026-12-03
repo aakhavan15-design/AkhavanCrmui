@@ -1,5 +1,0 @@
-{
-  "pages": 8,
-  "status": "HUMAN_REVIEW_REQUIRED",
-  "output": "/workspace/v11-final"
-}

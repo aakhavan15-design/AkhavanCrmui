@@ -13,6 +13,7 @@ from catalog.edition import get_fonts, image_tag, render_proof, write_json
 from editorial.critic import assess_creative, verify_review
 from post_cmyk import process
 from preflight import inspect
+from portable.page_pdfs import split_pages
 
 from . import rendering
 from .scene import safe_box
@@ -171,6 +172,7 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
     rgb=output/"page-review.pdf"
     render_proof(html_page(spec,output,art,critical,PRINT_PPI),rgb,chromium,DOM_CHECK)
     reads(rgb,rows)
+    split_pages(rgb,output/"pages", [r["number"] for r in rows])
     facing=output/"facing-review.pdf"
     preview_pdf(rgb,spec,facing)
     with fitz.open(facing) as proof:
@@ -196,6 +198,7 @@ def make_bundle(spec,layers,rows,notes,library,output,chromium=None,press=False,
         if preflight["errors"]:
             raise ValueError("; ".join(preflight["errors"]))
         reads(target,rows)
+        split_pages(target,output/"print-pages", [r["number"] for r in rows])
         preflight["file"]=target.name
         write_json(output/"print-preflight.json",preflight)
     return report

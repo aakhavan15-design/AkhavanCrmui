@@ -11,6 +11,7 @@ from PIL import Image
 
 from advanced.color_management import SRGB
 from catalog import inventory
+from portable.page_pdfs import split_pages
 from catalog.edition import ROOT,cache_image,get_fonts,image_tag,render_proof,write_json
 from editorial import assets,critic,direction,intelligence,solver,staging
 from post_cmyk import process
@@ -307,6 +308,7 @@ def run(manifest,output,mode="final",chromium=None,cmyk=False,supplier=None,resu
                 image=Image.frombytes("RGB",(pixels.width,pixels.height),pixels.samples)
                 record["exported_page_metrics"]=critic.image_metrics(image)
         temporary.replace(rgb)
+    split_pages(rgb,output/"pages")
     facing_pdf(rgb,output/"AKHAVAN_V11_Facing_Spreads.pdf",spec.get("relationship")=="rtl",output/"spreads")
     split_suppliers(rgb,records,output)
     review={"checkpoint":checkpoint,"rgb_sha256":inventory.hash_file(rgb),"status":"HUMAN_REVIEW_REQUIRED",

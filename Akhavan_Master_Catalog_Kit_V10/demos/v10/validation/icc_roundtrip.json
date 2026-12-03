@@ -1,9 +1,0 @@
-{
-  "output": "demos/v10/validation/beverage_softproof.png",
-  "status": "SOFT_PROOF_READY",
-  "gamut_proxy": "demos/v10/validation/beverage_softproof.delta-e.png",
-  "median_delta_e76": 0.76,
-  "p95_delta_e76": 10.95,
-  "pct_delta_e76_over_5": 21.12,
-  "note": "Round-trip difference proxy. It includes mapping and quantization. White in the map is delta E 20 or more."
-}

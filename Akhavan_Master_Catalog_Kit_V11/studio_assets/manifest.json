@@ -1,0 +1,74 @@
+[
+  {
+    "file": "hdr/studio_small_03_1k.hdr",
+    "source": "https://polyhaven.com/a/studio_small_03",
+    "license": "CC0-1.0",
+    "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817"
+  },
+  {
+    "file": "hdr/studio_small_08_1k.hdr",
+    "source": "https://polyhaven.com/a/studio_small_08",
+    "license": "CC0-1.0",
+    "sha256": "f6a989f89432eb4eee3191364a9c1ceed195c4ec3544173a3c04fd96cb91d0ba"
+  },
+  {
+    "file": "pbr/Metal032/Color.jpg",
+    "source": "https://ambientcg.com/view?id=Metal032",
+    "license": "CC0-1.0",
+    "sha256": "49493d6ade78ccbbbd270c6a15e4b4c9b1a097e66ddf28a1073de3e85712d9af"
+  },
+  {
+    "file": "pbr/Metal032/NormalGL.jpg",
+    "source": "https://ambientcg.com/view?id=Metal032",
+    "license": "CC0-1.0",
+    "sha256": "8537c1015de5cc33d20231e5b6aa27309edcb983e1c37e608d08bb00f733747d"
+  },
+  {
+    "file": "pbr/Metal032/Roughness.jpg",
+    "source": "https://ambientcg.com/view?id=Metal032",
+    "license": "CC0-1.0",
+    "sha256": "55d3eee2b69008ad3701b18977495531d0e3515105102e56f40a4d1098d10bce"
+  },
+  {
+    "file": "pbr/Metal032/Metalness.jpg",
+    "source": "https://ambientcg.com/view?id=Metal032",
+    "license": "CC0-1.0",
+    "sha256": "843102638fa0a5bf897888868877efab8ccdc4cb84a48e57bdb52bfb30f5e714"
+  },
+  {
+    "file": "pbr/Paper001/Color.jpg",
+    "source": "https://ambientcg.com/view?id=Paper001",
+    "license": "CC0-1.0",
+    "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a"
+  },
+  {
+    "file": "pbr/Paper001/NormalGL.jpg",
+    "source": "https://ambientcg.com/view?id=Paper001",
+    "license": "CC0-1.0",
+    "sha256": "ae083d9d11e13f686d1de0b5ba30518c3ecac6ec5ec06c2016462c9eb197c0dd"
+  },
+  {
+    "file": "pbr/Paper001/Roughness.jpg",
+    "source": "https://ambientcg.com/view?id=Paper001",
+    "license": "CC0-1.0",
+    "sha256": "28bcbbc7648ff0f99a47417b272bf98ae130126f74e8e5de640b7c2defd4e855"
+  },
+  {
+    "file": "pbr/Plastic010/Color.jpg",
+    "source": "https://ambientcg.com/view?id=Plastic010",
+    "license": "CC0-1.0",
+    "sha256": "4a91d8a74184acb5e84fb9ddbfbc12c49102864157c91e2b3b5950133ef05e06"
+  },
+  {
+    "file": "pbr/Plastic010/NormalGL.jpg",
+    "source": "https://ambientcg.com/view?id=Plastic010",
+    "license": "CC0-1.0",
+    "sha256": "cc073c8312edd35f42e038c45861e055f511f7f627dcb04f420324e38b5ce861"
+  },
+  {
+    "file": "pbr/Plastic010/Roughness.jpg",
+    "source": "https://ambientcg.com/view?id=Plastic010",
+    "license": "CC0-1.0",
+    "sha256": "02f35e8fdb8f1ba78594a3e43792683276d7f713e53d3002a8c8f53bb35a88cb"
+  }
+]

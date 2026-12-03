@@ -1,3 +1,0 @@
-birefnet.onnx
-depth.onnx
-subpixel.onnx

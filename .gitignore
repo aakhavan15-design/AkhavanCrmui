@@ -1,0 +1,9 @@
+# Generated catalog output and local processing dependencies.
+*.pdf
+**/output/
+**/outputs/
+**/.akhavan-cache/
+**/__pycache__/
+**/.venv/
+**/models/
+*.pyc

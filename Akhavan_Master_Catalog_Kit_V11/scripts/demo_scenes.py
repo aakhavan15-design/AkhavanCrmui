@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 from advanced.external import cycles
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "demos/v10"
+OUT = ROOT / "demos/fixtures"
 FONT = ROOT / "fonts/reference"
 CATEGORIES = {
     "beverage": ("CITRUS", ["Orange", "Blood orange"], ["#c8582a", "#8d3330"]),
