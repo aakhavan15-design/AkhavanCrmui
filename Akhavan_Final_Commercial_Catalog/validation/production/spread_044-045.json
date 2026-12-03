@@ -1,0 +1,171 @@
+{
+  "key": "4bcf37fb19903c1a282dfe9d4e5c0ffa44b1aa1a256ef42a7b5e052bbed35e2f",
+  "spread": "044-045",
+  "rgb_sha256": "c6920051a2c918e8f3d96379b47814a8bf1f075521bd880ffd9f0001dc5e23a9",
+  "cmyk_sha256": "5f936aff575087b5885dbe2db07359830b1e95415230f3339ba673859863b485",
+  "layout": [
+    {
+      "page": 44,
+      "brand": "Black Royal",
+      "strategy": "floating-products",
+      "render_score": {
+        "rank": 68.491,
+        "image_metrics": {
+          "white_fraction": 0.4891,
+          "saliency_center": [
+            0.5423,
+            0.4907
+          ],
+          "contrast": 33.791,
+          "detail": 2.537,
+          "dominant_saturation": 60.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "02-vitamin"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0250",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "c204bde15af8f83e3baad5b528f84986fb8f7fd6ef7df7a5c48eac397a6c6bae"
+          },
+          {
+            "id": "KAD-0238",
+            "ppi": 329.53,
+            "mode": "photograph",
+            "source_sha256": "e69f31c13d17201d37eb8f2ccf1b41b8e400090c1873b8d4b8112eb1b3050bf3"
+          },
+          {
+            "id": "KAD-0241",
+            "ppi": 329.53,
+            "mode": "photograph",
+            "source_sha256": "980a304fab03e3096f8387f4f9cfae514512680548a05a5a625b5e94a91a9744"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "KAD-0250",
+        "KAD-0238",
+        "KAD-0241"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7156,
+        "saliency_center": [
+          0.5557,
+          0.5226
+        ],
+        "contrast": 31.501,
+        "detail": 4.108,
+        "dominant_saturation": 54.0
+      }
+    },
+    {
+      "page": 45,
+      "brand": "Royal",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 55.662,
+        "image_metrics": {
+          "white_fraction": 0.5552,
+          "saliency_center": [
+            0.501,
+            0.5023
+          ],
+          "contrast": 43.998,
+          "detail": 4.483,
+          "dominant_saturation": 57.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-sparkling"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0256",
+            "ppi": 835.71,
+            "mode": "photograph",
+            "source_sha256": "9537a3a522d743a9c6361e21e5e257b36c6402deb46b03de0ba7d7b53156dc6b"
+          },
+          {
+            "id": "KAD-0258",
+            "ppi": 857.62,
+            "mode": "photograph",
+            "source_sha256": "275dc653976bbd57173095b4db72536d3e171a3968f9e76df4ff1faede8d4840"
+          },
+          {
+            "id": "KAD-0255",
+            "ppi": 881.43,
+            "mode": "photograph",
+            "source_sha256": "82040a2af2bb5213e436a851a9e9765b6978e74f74739e99c8e4d80ec95d65da"
+          },
+          {
+            "id": "KAD-0257",
+            "ppi": 940.88,
+            "mode": "photograph",
+            "source_sha256": "c8103ebc58b74445b9c2c4318012f29fd3d2548b3981807804b73e14e77aefd9"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 8,
+      "asset_ids": [
+        "KAD-0256",
+        "KAD-0258",
+        "KAD-0255",
+        "KAD-0257"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7608,
+        "saliency_center": [
+          0.4925,
+          0.5486
+        ],
+        "contrast": 36.6,
+        "detail": 5.196,
+        "dominant_saturation": 12.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 7
+}
