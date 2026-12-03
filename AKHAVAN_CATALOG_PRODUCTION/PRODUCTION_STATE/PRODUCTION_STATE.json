@@ -27,13 +27,25 @@
         "preview.jpg": "d7ea5e47a369fd71a3e0532ec82ae59da6e9fa0c8616472da1b55151e3497d89"
       },
       "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
+      "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record.",
+      "verified_remote_commit": "ebfea292b6f2aa3fdd4182a739235357cc6c40b9"
+    },
+    "3": {
+      "folder": "01_Introduction/P03",
+      "products": [],
+      "outputs": {
+        "layout.svg": "d2d7c23ff91ae9f30380e70d4daa5f47ce8e30a3461ed380707ed5467a5f8d37",
+        "page.jpg": "3c6b24aa9e3e931ddbc15ddef2981c64c85a23e5dfaa00d3b1a5ba28917170a8",
+        "page.pdf": "c096dc841673897d47914b5e7ec6d5f70c9541612494ac8aceea7c66d64f5db6",
+        "preview.jpg": "7b836544397fb8eb1949675019ea23cc65a4de0ca5f1d7f277b452ddb845d704"
+      },
+      "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
       "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record."
     }
   },
-  "most_recent_page": 2,
+  "most_recent_page": 3,
   "in_design": [],
   "remaining_pages": [
-    3,
     4,
     5,
     6,
@@ -77,9 +89,9 @@
     44
   ],
   "current_supplier": "01_Introduction",
-  "previous_verified_head": "9c01d0fdf5078bf24e7be19c5baf63a0f49a2698",
+  "previous_verified_head": "ebfea292b6f2aa3fdd4182a739235357cc6c40b9",
   "commit_push_status": "Atomic page checkpoint; authoritative only when this file is read on the named remote branch.",
-  "next_step": "Design and verify page 3",
+  "next_step": "Design and verify page 4",
   "resources_pending": [
     "Independent PDF/X and printer clearance",
     "Owner approved public publication of designed pages using supplementary supplier images"
