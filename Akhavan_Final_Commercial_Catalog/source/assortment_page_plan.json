@@ -1,0 +1,700 @@
+{
+  "pages": [
+    {
+      "page": 4,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0150",
+        "DEL-0147",
+        "DEL-0145"
+      ]
+    },
+    {
+      "page": 5,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0143",
+        "DEL-0144",
+        "DEL-0141"
+      ]
+    },
+    {
+      "page": 6,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0142",
+        "DEL-0148",
+        "DEL-0149",
+        "DEL-0146"
+      ]
+    },
+    {
+      "page": 7,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0132",
+        "DEL-0171",
+        "DEL-0129",
+        "DEL-0135"
+      ]
+    },
+    {
+      "page": 8,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0170",
+        "DEL-0172",
+        "DEL-0175",
+        "DEL-0173",
+        "DEL-0174"
+      ]
+    },
+    {
+      "page": 9,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0130",
+        "DEL-0163",
+        "DEL-0164",
+        "DEL-0165",
+        "DEL-0166",
+        "DEL-0167"
+      ]
+    },
+    {
+      "page": 10,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0136",
+        "DEL-0169",
+        "DEL-0168"
+      ]
+    },
+    {
+      "page": 11,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0176",
+        "DEL-0134",
+        "DEL-0139"
+      ]
+    },
+    {
+      "page": 12,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0158",
+        "DEL-0159",
+        "DEL-0154"
+      ]
+    },
+    {
+      "page": 13,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0152",
+        "DEL-0131",
+        "DEL-0137"
+      ]
+    },
+    {
+      "page": 14,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0156",
+        "DEL-0151",
+        "DEL-0133",
+        "DEL-0138"
+      ]
+    },
+    {
+      "page": 15,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0155",
+        "DEL-0162",
+        "DEL-0153",
+        "DEL-0160",
+        "DEL-0161"
+      ]
+    },
+    {
+      "page": 16,
+      "brand": "Delpazir",
+      "items": [
+        "DEL-0140",
+        "DEL-0177"
+      ]
+    },
+    {
+      "page": 17,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0052",
+        "CHA-0053",
+        "CHA-0082",
+        "CHA-0083",
+        "CHA-0084"
+      ]
+    },
+    {
+      "page": 18,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0085",
+        "CHA-0086",
+        "CHA-0096",
+        "CHA-0097"
+      ]
+    },
+    {
+      "page": 19,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0098",
+        "CHA-0099",
+        "CHA-0100",
+        "CHA-0101",
+        "CHA-0102",
+        "CHA-0103"
+      ]
+    },
+    {
+      "page": 20,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0104",
+        "CHA-0105",
+        "CHA-0108",
+        "CHA-0109",
+        "CHA-0112",
+        "CHA-0113"
+      ]
+    },
+    {
+      "page": 21,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0022",
+        "CHA-0023",
+        "CHA-0024",
+        "CHA-0025"
+      ]
+    },
+    {
+      "page": 22,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0032",
+        "CHA-0033",
+        "CHA-0034",
+        "CHA-0039"
+      ]
+    },
+    {
+      "page": 23,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0040",
+        "CHA-0041",
+        "CHA-0042",
+        "CHA-0054"
+      ]
+    },
+    {
+      "page": 24,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0027",
+        "CHA-0028",
+        "CHA-0029",
+        "CHA-0030",
+        "CHA-0031"
+      ]
+    },
+    {
+      "page": 25,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0051",
+        "CHA-0125",
+        "CHA-0126"
+      ]
+    },
+    {
+      "page": 26,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0055",
+        "CHA-0056",
+        "CHA-0057",
+        "CHA-0127"
+      ]
+    },
+    {
+      "page": 27,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0058",
+        "CHA-0062",
+        "CHA-0128",
+        "CHA-0063",
+        "CHA-0064"
+      ]
+    },
+    {
+      "page": 28,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0065",
+        "CHA-0066",
+        "CHA-0078",
+        "CHA-0077",
+        "CHA-0088"
+      ]
+    },
+    {
+      "page": 29,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0089",
+        "CHA-0090",
+        "CHA-0091",
+        "CHA-0092",
+        "CHA-0106",
+        "CHA-0107"
+      ]
+    },
+    {
+      "page": 30,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0116",
+        "CHA-0117",
+        "CHA-0118",
+        "CHA-0119",
+        "CHA-0122",
+        "CHA-0123"
+      ]
+    },
+    {
+      "page": 31,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0067",
+        "CHA-0068",
+        "CHA-0069",
+        "CHA-0070",
+        "CHA-0071"
+      ]
+    },
+    {
+      "page": 32,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0072",
+        "CHA-0073",
+        "CHA-0074",
+        "CHA-0075",
+        "CHA-0076"
+      ]
+    },
+    {
+      "page": 33,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0035",
+        "CHA-0036",
+        "CHA-0043",
+        "CHA-0044",
+        "CHA-0045"
+      ]
+    },
+    {
+      "page": 34,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0049",
+        "CHA-0050",
+        "CHA-0093",
+        "CHA-0094"
+      ]
+    },
+    {
+      "page": 35,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0114",
+        "CHA-0115",
+        "CHA-0120",
+        "CHA-0121",
+        "CHA-0124"
+      ]
+    },
+    {
+      "page": 36,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0026",
+        "CHA-0037",
+        "CHA-0038",
+        "CHA-0046",
+        "CHA-0047"
+      ]
+    },
+    {
+      "page": 37,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0048",
+        "CHA-0087",
+        "CHA-0095",
+        "CHA-0110",
+        "CHA-0111"
+      ]
+    },
+    {
+      "page": 38,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0079",
+        "CHA-0080",
+        "CHA-0081"
+      ]
+    },
+    {
+      "page": 39,
+      "brand": "Chavil",
+      "items": [
+        "CHA-0059",
+        "CHA-0060",
+        "CHA-0061"
+      ]
+    },
+    {
+      "page": 40,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0187",
+        "IST-0193",
+        "IST-0190",
+        "IST-0188"
+      ]
+    },
+    {
+      "page": 41,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0186",
+        "IST-0189",
+        "IST-0192",
+        "IST-0191"
+      ]
+    },
+    {
+      "page": 42,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0201",
+        "IST-0200",
+        "IST-0195"
+      ]
+    },
+    {
+      "page": 43,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0197",
+        "IST-0196",
+        "IST-0198",
+        "IST-0199"
+      ]
+    },
+    {
+      "page": 44,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0210",
+        "IST-0213",
+        "IST-0211",
+        "IST-0208"
+      ]
+    },
+    {
+      "page": 45,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0212",
+        "IST-0202",
+        "IST-0204",
+        "IST-0206"
+      ]
+    },
+    {
+      "page": 46,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0205",
+        "IST-0207",
+        "IST-0203",
+        "IST-0209"
+      ]
+    },
+    {
+      "page": 47,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0218",
+        "IST-0220",
+        "IST-0219"
+      ]
+    },
+    {
+      "page": 48,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0214",
+        "IST-0215",
+        "IST-0216",
+        "IST-0217"
+      ]
+    },
+    {
+      "page": 49,
+      "brand": "ISTAK",
+      "items": [
+        "IST-0224",
+        "IST-0225",
+        "IST-0222",
+        "IST-0223",
+        "IST-0226"
+      ]
+    },
+    {
+      "page": 50,
+      "brand": "Antares",
+      "items": [
+        "ANT-0001",
+        "ANT-0015",
+        "ANT-0005",
+        "ANT-0016"
+      ]
+    },
+    {
+      "page": 51,
+      "brand": "Antares",
+      "items": [
+        "ANT-0017",
+        "ANT-0003",
+        "ANT-0021",
+        "ANT-0002",
+        "ANT-0020"
+      ]
+    },
+    {
+      "page": 52,
+      "brand": "Antares",
+      "items": [
+        "ANT-0006",
+        "ANT-0018",
+        "ANT-0004",
+        "ANT-0019",
+        "ANT-0011"
+      ]
+    },
+    {
+      "page": 53,
+      "brand": "Antares",
+      "items": [
+        "ANT-0009",
+        "ANT-0010",
+        "ANT-0013",
+        "ANT-0012",
+        "ANT-0014",
+        "ANT-0008"
+      ]
+    },
+    {
+      "page": 54,
+      "brand": "Hype",
+      "items": [
+        "HYP-0178",
+        "HYP-0181",
+        "HYP-0184",
+        "HYP-0185",
+        "HYP-0180",
+        "HYP-0179"
+      ]
+    },
+    {
+      "page": 55,
+      "brand": "Black Royal",
+      "items": [
+        "KAD-0227",
+        "KAD-0232",
+        "KAD-0243",
+        "KAD-0247"
+      ]
+    },
+    {
+      "page": 56,
+      "brand": "Black Royal",
+      "items": [
+        "KAD-0238",
+        "KAD-0241",
+        "KAD-0250"
+      ]
+    },
+    {
+      "page": 57,
+      "brand": "Royal",
+      "items": [
+        "KAD-0256",
+        "KAD-0258",
+        "KAD-0255",
+        "KAD-0257"
+      ]
+    },
+    {
+      "page": 58,
+      "brand": "Royal",
+      "items": [
+        "KAD-0254",
+        "KAD-0261",
+        "KAD-0262",
+        "KAD-0260"
+      ]
+    },
+    {
+      "page": 59,
+      "brand": "Kadbanooye Shargh",
+      "items": [
+        "KAD-0228",
+        "KAD-0233",
+        "KAD-0236",
+        "KAD-0248"
+      ]
+    },
+    {
+      "page": 60,
+      "brand": "Kadbanooye Shargh",
+      "items": [
+        "KAD-0244",
+        "KAD-0237",
+        "KAD-0240",
+        "KAD-0229",
+        "KAD-0234"
+      ]
+    },
+    {
+      "page": 61,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0230",
+        "KAD-0235",
+        "KAD-0251"
+      ]
+    },
+    {
+      "page": 62,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0242",
+        "KAD-0253"
+      ]
+    },
+    {
+      "page": 63,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0249",
+        "KAD-0246"
+      ]
+    },
+    {
+      "page": 64,
+      "brand": "Miscaf",
+      "items": [
+        "KAD-0239",
+        "KAD-0252",
+        "KAD-0245",
+        "KAD-0259"
+      ]
+    },
+    {
+      "page": 65,
+      "brand": "Good Bye",
+      "items": [
+        "KAD-0231"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "brand": "Delpazir",
+      "start": 4,
+      "pages": 13,
+      "products": 48
+    },
+    {
+      "brand": "Chavil",
+      "start": 17,
+      "pages": 23,
+      "products": 107
+    },
+    {
+      "brand": "ISTAK",
+      "start": 40,
+      "pages": 10,
+      "products": 39
+    },
+    {
+      "brand": "Antares",
+      "start": 50,
+      "pages": 4,
+      "products": 20
+    },
+    {
+      "brand": "Hype",
+      "start": 54,
+      "pages": 1,
+      "products": 6
+    },
+    {
+      "brand": "Black Royal",
+      "start": 55,
+      "pages": 2,
+      "products": 7
+    },
+    {
+      "brand": "Royal",
+      "start": 57,
+      "pages": 2,
+      "products": 8
+    },
+    {
+      "brand": "Kadbanooye Shargh",
+      "start": 59,
+      "pages": 2,
+      "products": 9
+    },
+    {
+      "brand": "Miscaf",
+      "start": 61,
+      "pages": 4,
+      "products": 11
+    },
+    {
+      "brand": "Good Bye",
+      "start": 65,
+      "pages": 1,
+      "products": 1
+    }
+  ],
+  "rtl_first_spread": [
+    2,
+    3
+  ],
+  "product_pages_start": 4,
+  "last_page": 66
+}

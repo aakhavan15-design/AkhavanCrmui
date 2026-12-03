@@ -1,0 +1,169 @@
+{
+  "key": "dd1b8f3b79d58997189b20828cb8dff0aee4cb4af1315ddaefa2555e9b65c33f",
+  "spread": "004-005",
+  "rgb_sha256": "5440ce616592a01fff94aef9048d1392e954f395edff9399edc07b474eb8b1bb",
+  "cmyk_sha256": "644f4111726dc9173d9a262c14f89aa5bde20c7f4b3c050a29bd55bc9bef1657",
+  "layout": [
+    {
+      "page": 4,
+      "brand": "Delpazir",
+      "strategy": "flavor-progression",
+      "render_score": {
+        "rank": 59.216,
+        "image_metrics": {
+          "white_fraction": 0.4106,
+          "saliency_center": [
+            0.5198,
+            0.4978
+          ],
+          "contrast": 47.688,
+          "detail": 8.789,
+          "dominant_saturation": 51.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-cans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0145",
+            "ppi": 484.38,
+            "mode": "photograph",
+            "source_sha256": "c64c79266a23567829273cec2c4e8a0da7fa9d95d2d6af55001c29e7ceb6daea"
+          },
+          {
+            "id": "DEL-0147",
+            "ppi": 514.52,
+            "mode": "photograph",
+            "source_sha256": "f43d037c6e11e30df027f92f47ab3b956bba1616a364cde4df8ca4cf831bc65d"
+          },
+          {
+            "id": "DEL-0150",
+            "ppi": 680.78,
+            "mode": "photograph",
+            "source_sha256": "ea1ceaa9bd187a62f4358d3c6adfd84c8a4dda1139887fa29633ea7bd9205f23"
+          }
+        ],
+        "ingredients": [
+          "mushroom",
+          "sweet corn"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0145",
+        "DEL-0147",
+        "DEL-0150"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6834,
+        "saliency_center": [
+          0.5414,
+          0.5565
+        ],
+        "contrast": 40.904,
+        "detail": 7.385,
+        "dominant_saturation": 43.0
+      }
+    },
+    {
+      "page": 5,
+      "brand": "Delpazir",
+      "strategy": "panoramic-family",
+      "render_score": {
+        "rank": 55.087,
+        "image_metrics": {
+          "white_fraction": 0.5255,
+          "saliency_center": [
+            0.5307,
+            0.5499
+          ],
+          "contrast": 56.302,
+          "detail": 9.712,
+          "dominant_saturation": 69.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-cans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0143",
+            "ppi": 554.76,
+            "mode": "photograph",
+            "source_sha256": "93c6e08cd621d48245e070dfecfe3e1c372379ddb8ec253cfdb32a2f57a085a8"
+          },
+          {
+            "id": "DEL-0144",
+            "ppi": 588.36,
+            "mode": "photograph",
+            "source_sha256": "07e3750c6621e72606e57f8834251e606e9acb7127ef0ad5f928c53ea0b242b5"
+          },
+          {
+            "id": "DEL-0141",
+            "ppi": 573.87,
+            "mode": "photograph",
+            "source_sha256": "8656f10db7e05397abde170512b543d89aec69db750ed58d857e08fa5d504800"
+          }
+        ],
+        "ingredients": [
+          "pinto beans"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0143",
+        "DEL-0144",
+        "DEL-0141"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7491,
+        "saliency_center": [
+          0.5106,
+          0.5901
+        ],
+        "contrast": 46.272,
+        "detail": 7.966,
+        "dominant_saturation": 12.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 6
+}

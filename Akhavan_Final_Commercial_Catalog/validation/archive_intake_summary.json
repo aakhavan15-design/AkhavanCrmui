@@ -1,0 +1,25 @@
+{
+  "records": 262,
+  "dispositions": {
+    "product": 256,
+    "brand_artwork": 3,
+    "same_bytes": 1,
+    "alternate_view": 1,
+    "assortment_image": 1
+  },
+  "products_by_brand": {
+    "Antares": 20,
+    "Chavil": 107,
+    "Delpazir": 48,
+    "Hype": 6,
+    "ISTAK": 39,
+    "Black Royal": 7,
+    "Kadbanooye Shargh": 9,
+    "Miscaf": 11,
+    "Good Bye": 1,
+    "Royal": 8
+  },
+  "classification_review": 28,
+  "dimensions": "No approved measured physical dimensions supplied; output keeps source aspect ratios",
+  "source_archive_sha256": "b29bf85e59c515bca967c40044ee801c8b340079e6997dfb62d51b43d593a7c3"
+}
