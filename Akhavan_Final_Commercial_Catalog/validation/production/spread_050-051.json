@@ -1,0 +1,174 @@
+{
+  "key": "15671903be6654c554508f7a1d9129c12e7cb15c790956e83e937342c428d25f",
+  "spread": "050-051",
+  "rgb_sha256": "4f176978439c0af41f51c02a7997ee5beaab163bf29dcef9a933c7e6bf50a235",
+  "cmyk_sha256": "b0075eda7465af127b3b11a6b23449fe822aeded2e11c300741e4c0f4cfb7aae",
+  "layout": [
+    {
+      "page": 50,
+      "brand": "Miscaf",
+      "strategy": "adaptive-high-density",
+      "render_score": {
+        "rank": 69.607,
+        "image_metrics": {
+          "white_fraction": 0.3907,
+          "saliency_center": [
+            0.5,
+            0.4945
+          ],
+          "contrast": 62.355,
+          "detail": 8.978,
+          "dominant_saturation": 48.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "02-instant",
+        "03-hot"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0245",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "ea4828b8f4af1eab5b431477149d0af0b28e9c36fb80502118c415e8a748085f"
+          },
+          {
+            "id": "KAD-0259",
+            "ppi": 329.79,
+            "mode": "photograph",
+            "source_sha256": "cc4f7f3bb27103d826c041d5dcba0b78e52cef9791a1bd1df3c67228d22e3d74"
+          },
+          {
+            "id": "KAD-0246",
+            "ppi": 329.79,
+            "mode": "photograph",
+            "source_sha256": "bfb554a4799938e485f49376d191589fefb35e53fc885782fbf4433a17a0b625"
+          },
+          {
+            "id": "KAD-0249",
+            "ppi": 328.99,
+            "mode": "photograph",
+            "source_sha256": "97a5f0ce644423a25c277398b66a2d56cfc4174129e5c7f93332177ba41e29fa"
+          },
+          {
+            "id": "KAD-0239",
+            "ppi": 328.99,
+            "mode": "photograph",
+            "source_sha256": "0c6683ae48c6a5e65e8548a62df910e346fd120424464ef277532b415ee92cbf"
+          },
+          {
+            "id": "KAD-0252",
+            "ppi": 328.99,
+            "mode": "photograph",
+            "source_sha256": "1c907a0120df3305796694f1d8a52e3d5dd4e6493dc56989afa286caa08828e6"
+          }
+        ],
+        "ingredients": [
+          "coffee"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 4,
+      "asset_ids": [
+        "KAD-0245",
+        "KAD-0259",
+        "KAD-0246",
+        "KAD-0249",
+        "KAD-0239",
+        "KAD-0252"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6681,
+        "saliency_center": [
+          0.5282,
+          0.5466
+        ],
+        "contrast": 53.074,
+        "detail": 7.889,
+        "dominant_saturation": 44.0
+      }
+    },
+    {
+      "page": 51,
+      "brand": "Good Bye",
+      "strategy": "single-product-study",
+      "render_score": {
+        "rank": 62.285,
+        "image_metrics": {
+          "white_fraction": 0.5482,
+          "saliency_center": [
+            0.4063,
+            0.4537
+          ],
+          "contrast": 35.95,
+          "detail": 2.367,
+          "dominant_saturation": 46.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-coffee"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0231",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "d30867b61bbff06208905fcdceedf071bc3db805c5704e1bdfd23f57c3373339"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 2,
+      "asset_ids": [
+        "KAD-0231"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7467,
+        "saliency_center": [
+          0.4467,
+          0.4903
+        ],
+        "contrast": 31.751,
+        "detail": 3.393,
+        "dominant_saturation": 24.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 7
+}
