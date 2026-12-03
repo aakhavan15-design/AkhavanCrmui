@@ -1,0 +1,192 @@
+{
+  "key": "c289ed9dfa0d5ce6fa0fa4969efedc553fd4635ff1aa9443dfefbd2f8cf4c072",
+  "spread": "030-031",
+  "rgb_sha256": "a54d63323b6ccf6254a86193e562dd0dd4d2fa55ae84cbbc5a87098faa98b89a",
+  "cmyk_sha256": "594d650270936b8675acf98e2e7b9685ff7c9de7b8f969f8bad6c490f342e4e9",
+  "layout": [
+    {
+      "page": 30,
+      "brand": "Chavil",
+      "strategy": "radial",
+      "render_score": {
+        "rank": 44.723,
+        "image_metrics": {
+          "white_fraction": 0.4454,
+          "saliency_center": [
+            0.5321,
+            0.4622
+          ],
+          "contrast": 51.476,
+          "detail": 6.764,
+          "dominant_saturation": 30.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "06-dried"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0037",
+            "ppi": 1364.9,
+            "mode": "photograph",
+            "source_sha256": "d923c9154e78714ba5d761dcd6cebd9bd38fc7cbe7fa6771f6fb0279ed85fa03"
+          },
+          {
+            "id": "CHA-0038",
+            "ppi": 1498.14,
+            "mode": "photograph",
+            "source_sha256": "1930e78a8b1e65fa1d6e79a11548647c9ff0815eef147d19ede4fb518bd13f04"
+          },
+          {
+            "id": "CHA-0047",
+            "ppi": 968.38,
+            "mode": "photograph",
+            "source_sha256": "cbb050b3423d4ecba03e7174bc21cccbd91207b92a62c43a8380ea47f33afa31"
+          },
+          {
+            "id": "CHA-0026",
+            "ppi": 968.38,
+            "mode": "photograph",
+            "source_sha256": "28648edb91979e6daf1a59943fe8c1d2642de34d4403c5ccf0ddb0e2dd91d19a"
+          },
+          {
+            "id": "CHA-0046",
+            "ppi": 970.53,
+            "mode": "photograph",
+            "source_sha256": "be64cdd3464a2189acd9c939b6bbcd97d9b6c38dd2159cce749b8259c6e8d598"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 8,
+      "asset_ids": [
+        "CHA-0037",
+        "CHA-0038",
+        "CHA-0047",
+        "CHA-0026",
+        "CHA-0046"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7031,
+        "saliency_center": [
+          0.548,
+          0.5303
+        ],
+        "contrast": 43.972,
+        "detail": 6.467,
+        "dominant_saturation": 28.0
+      }
+    },
+    {
+      "page": 31,
+      "brand": "Chavil",
+      "strategy": "layered-foreground-background",
+      "render_score": {
+        "rank": 46.976,
+        "image_metrics": {
+          "white_fraction": 0.5064,
+          "saliency_center": [
+            0.526,
+            0.4623
+          ],
+          "contrast": 46.422,
+          "detail": 7.155,
+          "dominant_saturation": 41.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "06-dried"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0095",
+            "ppi": 821.22,
+            "mode": "photograph",
+            "source_sha256": "6ee1ff203c2c595f3c79724f51a6f6c6ca500fc0f7212ea4704b66146ca9116b"
+          },
+          {
+            "id": "CHA-0110",
+            "ppi": 875.08,
+            "mode": "photograph",
+            "source_sha256": "b37631404abc326b06bc657442fc32195239ba482625d61f1eeca1a649589166"
+          },
+          {
+            "id": "CHA-0111",
+            "ppi": 868.92,
+            "mode": "photograph",
+            "source_sha256": "eb119621913ad7bfa7a49750003ffc91dc6f9b1a3ce162e96ec2bf3b9a946aa0"
+          },
+          {
+            "id": "CHA-0048",
+            "ppi": 872.44,
+            "mode": "photograph",
+            "source_sha256": "baf30f3de7d1f121b5a10ebabb1d2ab74980eae18a350058686573312da86b53"
+          },
+          {
+            "id": "CHA-0087",
+            "ppi": 877.72,
+            "mode": "photograph",
+            "source_sha256": "78e5f3456b3e43617d1bfcea2cd7e62ad1baa0c77d9084abfcbe1121c8c26206"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 9,
+      "asset_ids": [
+        "CHA-0095",
+        "CHA-0110",
+        "CHA-0111",
+        "CHA-0048",
+        "CHA-0087"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7333,
+        "saliency_center": [
+          0.5114,
+          0.5369
+        ],
+        "contrast": 39.385,
+        "detail": 6.651,
+        "dominant_saturation": 20.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 10
+}
