@@ -1,24 +1,24 @@
 {
-  "key": "63069d14d757451218709510aac3c7735fa72b874343a2a7ebcdd9f1a248e88c",
+  "key": "2bf2822a57b263c967886295d7f14223b9891524833ed073c2422491ffcd5b49",
   "spread": "034-035",
-  "rgb_sha256": "db1bce4adcb670003d06ece7f9095368e73ca719effd96ae8dcdd265adb0f800",
-  "cmyk_sha256": "42b5b6d5c3dc8a9ffed5ff12d9e3354275a1841929ae94d181099bb8345b50f1",
+  "rgb_sha256": "a62408094da70f277d6a38ebe67fe14e7d41b4955062524848187dd38d20211b",
+  "cmyk_sha256": "23ff58a47615980aa26f4f53a447cc3c9cf6a9928703aa0dd0e3b7576b3a23ce",
   "layout": [
     {
       "page": 34,
       "brand": "ISTAK",
       "strategy": "comparative-family-tiers",
       "render_score": {
-        "rank": 46.037,
+        "rank": 45.979,
         "image_metrics": {
-          "white_fraction": 0.4946,
+          "white_fraction": 0.4254,
           "saliency_center": [
-            0.5154,
-            0.4358
+            0.5074,
+            0.5124
           ],
-          "contrast": 70.127,
-          "detail": 11.819,
-          "dominant_saturation": 60.0
+          "contrast": 69.196,
+          "detail": 11.179,
+          "dominant_saturation": 59.0
         },
         "findings": [],
         "rubric_status": "requires independent review",
@@ -41,7 +41,7 @@
         "native": [
           {
             "id": "IST-0201",
-            "ppi": 313.58,
+            "ppi": 310.0,
             "mode": "photograph",
             "source_sha256": "0c950a47fde34b407bc394dc66f9a6399fe5097ef3ffb645ee3dcc6288fcd8f3"
           },
@@ -99,14 +99,14 @@
         "IST-0199"
       ],
       "exported_page_metrics": {
-        "white_fraction": 0.7127,
+        "white_fraction": 0.7015,
         "saliency_center": [
-          0.5382,
-          0.5224
+          0.5327,
+          0.5673
         ],
-        "contrast": 56.952,
-        "detail": 9.73,
-        "dominant_saturation": 33.0
+        "contrast": 56.781,
+        "detail": 9.349,
+        "dominant_saturation": 25.0
       }
     },
     {
@@ -114,16 +114,16 @@
       "brand": "ISTAK",
       "strategy": "comparative-family-tiers",
       "render_score": {
-        "rank": 47.085,
+        "rank": 47.396,
         "image_metrics": {
-          "white_fraction": 0.5413,
+          "white_fraction": 0.4328,
           "saliency_center": [
-            0.4997,
-            0.4445
+            0.502,
+            0.4712
           ],
-          "contrast": 50.774,
-          "detail": 9.006,
-          "dominant_saturation": 61.0
+          "contrast": 49.869,
+          "detail": 8.603,
+          "dominant_saturation": 60.0
         },
         "findings": [],
         "rubric_status": "requires independent review",
@@ -146,49 +146,49 @@
         "native": [
           {
             "id": "IST-0210",
-            "ppi": 404.91,
+            "ppi": 398.93,
             "mode": "photograph",
             "source_sha256": "919a1b8d2e20368a94a6d49f3698f4e911d424a8bdc63480ca45aba0ee8497fb"
           },
           {
             "id": "IST-0213",
-            "ppi": 409.39,
+            "ppi": 401.42,
             "mode": "photograph",
             "source_sha256": "97399ff78d1f19e215ff62e8955f3e5124e0618342dbe1d54abf7d7123fde17d"
           },
           {
             "id": "IST-0211",
-            "ppi": 406.9,
+            "ppi": 400.92,
             "mode": "photograph",
             "source_sha256": "6c47f65296bfa4fb6da82a39805cfa87ca36fa72071728c9a54bc3030fa219bf"
           },
           {
             "id": "IST-0208",
-            "ppi": 409.39,
+            "ppi": 403.91,
             "mode": "photograph",
             "source_sha256": "e4f16594eeb688372e8501e1d782f7c2f6796a0b09a99133a34e42b0d7608263"
           },
           {
             "id": "IST-0212",
-            "ppi": 440.45,
+            "ppi": 434.5,
             "mode": "photograph",
             "source_sha256": "c927b4679f07899fcb72a7f40b36037234b5c92d580f516e8d80e75e8d1a2824"
           },
           {
             "id": "IST-0202",
-            "ppi": 445.85,
+            "ppi": 439.37,
             "mode": "photograph",
             "source_sha256": "6788d44da97ea873c5ecc07c14e70b115eb3fd4fdb628391568553151a9fec12"
           },
           {
             "id": "IST-0204",
-            "ppi": 444.77,
+            "ppi": 438.29,
             "mode": "photograph",
             "source_sha256": "2c80967d61d77c98dd35ef26622a000ec6f646529a07f4c643ade2c24eb39975"
           },
           {
             "id": "IST-0206",
-            "ppi": 440.45,
+            "ppi": 434.5,
             "mode": "photograph",
             "source_sha256": "5f539c46349485ab88ab504e14e8492a7cebcc349ceca6442f65296ca85a5465"
           }
@@ -211,14 +211,14 @@
         "IST-0206"
       ],
       "exported_page_metrics": {
-        "white_fraction": 0.7306,
+        "white_fraction": 0.7061,
         "saliency_center": [
-          0.4916,
-          0.5303
+          0.4943,
+          0.5461
         ],
-        "contrast": 42.373,
-        "detail": 8.43,
-        "dominant_saturation": 48.0
+        "contrast": 42.535,
+        "detail": 8.117,
+        "dominant_saturation": 50.0
       }
     }
   ],
