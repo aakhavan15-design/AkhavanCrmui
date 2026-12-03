@@ -1,0 +1,26 @@
+{
+  "category": "beverage",
+  "fixture": "solo",
+  "denoise": false,
+  "samples": 20,
+  "device": "auto",
+  "resolution": [
+    950,
+    1390
+  ],
+  "camera": {
+    "position": [
+      0,
+      -5.7,
+      2.18
+    ],
+    "target": [
+      0,
+      0,
+      1.08
+    ],
+    "lens": 55
+  },
+  "variant": 0,
+  "transparent": true
+}

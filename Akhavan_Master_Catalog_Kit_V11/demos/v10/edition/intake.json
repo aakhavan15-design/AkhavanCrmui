@@ -1,0 +1,187 @@
+{
+  "errors": [],
+  "warnings": [
+    "Row 1 (BEV-STUDIO-01): supplier logo not provided",
+    "Row 2 (BEV-STUDIO-02): supplier logo not provided",
+    "Row 3 (COF-STUDIO-01): supplier logo not provided",
+    "Row 4 (COF-STUDIO-02): supplier logo not provided",
+    "Row 5 (LEG-STUDIO-01): supplier logo not provided",
+    "Row 6 (LEG-STUDIO-02): supplier logo not provided",
+    "Row 7 (SPI-STUDIO-01): supplier logo not provided",
+    "Row 8 (SPI-STUDIO-02): supplier logo not provided",
+    "Row 9 (DET-STUDIO-01): supplier logo not provided",
+    "Row 10 (DET-STUDIO-02): supplier logo not provided"
+  ],
+  "assets": [
+    {
+      "id": "BEV-STUDIO-01",
+      "contrast_luma_stddev": 70.47,
+      "source_sha256": "3426222de7bba813700fa269b2d4f82eaf4aa82f3bbcd1537c0482b4199c2196",
+      "asset_sha256": "3426222de7bba813700fa269b2d4f82eaf4aa82f3bbcd1537c0482b4199c2196",
+      "pixel_size": [
+        300,
+        807
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        25.4,
+        68.33
+      ]
+    },
+    {
+      "id": "BEV-STUDIO-02",
+      "contrast_luma_stddev": 73.64,
+      "source_sha256": "c79e04e33f8bc45f844a560e84eb1dfccd3fe0e9cbdf4548e133d44c8b3b8028",
+      "asset_sha256": "c79e04e33f8bc45f844a560e84eb1dfccd3fe0e9cbdf4548e133d44c8b3b8028",
+      "pixel_size": [
+        268,
+        674
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        22.69,
+        57.07
+      ]
+    },
+    {
+      "id": "COF-STUDIO-01",
+      "contrast_luma_stddev": 51.24,
+      "source_sha256": "b063f298456e1108db518f16550e627bf22a608ce94ebd23ac79cf41fe5ca713",
+      "asset_sha256": "b063f298456e1108db518f16550e627bf22a608ce94ebd23ac79cf41fe5ca713",
+      "pixel_size": [
+        346,
+        765
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        29.29,
+        64.77
+      ]
+    },
+    {
+      "id": "COF-STUDIO-02",
+      "contrast_luma_stddev": 45.6,
+      "source_sha256": "c7c2626d11836ab96bd329ab023025c9315e43110effd8a9ae0d723789488ec5",
+      "asset_sha256": "c7c2626d11836ab96bd329ab023025c9315e43110effd8a9ae0d723789488ec5",
+      "pixel_size": [
+        306,
+        632
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        25.91,
+        53.51
+      ]
+    },
+    {
+      "id": "LEG-STUDIO-01",
+      "contrast_luma_stddev": 45.67,
+      "source_sha256": "db9fd9bd7db9d54aeb81d76ec7fb8b2c2b028e1ab5b35966d6a5220b0faaaa10",
+      "asset_sha256": "db9fd9bd7db9d54aeb81d76ec7fb8b2c2b028e1ab5b35966d6a5220b0faaaa10",
+      "pixel_size": [
+        346,
+        765
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        29.29,
+        64.77
+      ]
+    },
+    {
+      "id": "LEG-STUDIO-02",
+      "contrast_luma_stddev": 43.5,
+      "source_sha256": "09881667f83347cb81e7da4a75d957e3be91aa044d3ed2ae698fa8554a597399",
+      "asset_sha256": "09881667f83347cb81e7da4a75d957e3be91aa044d3ed2ae698fa8554a597399",
+      "pixel_size": [
+        306,
+        632
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        25.91,
+        53.51
+      ]
+    },
+    {
+      "id": "SPI-STUDIO-01",
+      "contrast_luma_stddev": 75.82,
+      "source_sha256": "5b26db89bf290a8f625c63ffa89810d8913a755d4046d7b4bbff0198ddd0ed5f",
+      "asset_sha256": "5b26db89bf290a8f625c63ffa89810d8913a755d4046d7b4bbff0198ddd0ed5f",
+      "pixel_size": [
+        326,
+        808
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        27.6,
+        68.41
+      ]
+    },
+    {
+      "id": "SPI-STUDIO-02",
+      "contrast_luma_stddev": 75.11,
+      "source_sha256": "cd65089698f29cc9e49e3c8fb48cfa1cef62b3dc9e811040067c1095a7f6d3da",
+      "asset_sha256": "cd65089698f29cc9e49e3c8fb48cfa1cef62b3dc9e811040067c1095a7f6d3da",
+      "pixel_size": [
+        292,
+        677
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        24.72,
+        57.32
+      ]
+    },
+    {
+      "id": "DET-STUDIO-01",
+      "contrast_luma_stddev": 68.99,
+      "source_sha256": "79ff0147108c13b7327ec51efc445852e0a790232b8181b0a4f02b45e6f31dde",
+      "asset_sha256": "79ff0147108c13b7327ec51efc445852e0a790232b8181b0a4f02b45e6f31dde",
+      "pixel_size": [
+        296,
+        841
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        25.06,
+        71.2
+      ]
+    },
+    {
+      "id": "DET-STUDIO-02",
+      "contrast_luma_stddev": 69.62,
+      "source_sha256": "797f58aad012e99c37288f7cdb9a6a57a42ae17c74ee1f035466d3b0ba2368f6",
+      "asset_sha256": "797f58aad012e99c37288f7cdb9a6a57a42ae17c74ee1f035466d3b0ba2368f6",
+      "pixel_size": [
+        266,
+        700
+      ],
+      "alpha": true,
+      "icc_embedded": false,
+      "approved": true,
+      "max_print_mm_300ppi": [
+        22.52,
+        59.27
+      ]
+    }
+  ]
+}

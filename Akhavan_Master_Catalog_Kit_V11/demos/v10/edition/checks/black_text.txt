@@ -1,0 +1,2 @@
+Independently parsed PDF page-content text operators.
+Every text-show operation across the ten-page candidate uses explicit DeviceCMYK (0,0,0,1), K100.

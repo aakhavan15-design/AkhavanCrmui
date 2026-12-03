@@ -1,0 +1,24 @@
+Title:           Akhavan synthetic material studies V10
+Creator:         Chromium
+Producer:        Skia/PDF m151
+CreationDate:    Wed Dec  2 20:19:33 2026 UTC
+ModDate:         Wed Dec  2 20:19:33 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           10
+Encrypted:       no
+Page size:       498.898 x 697.323 pts
+Page rot:        0
+MediaBox:            0.00     0.00   498.90   697.32
+CropBox:             0.00     0.00   498.90   697.32
+BleedBox:            0.00     0.00   498.90   697.32
+TrimBox:             8.50     8.50   490.39   688.82
+ArtBox:              0.00     0.00   498.90   697.32
+File size:       8689929 bytes
+Optimized:       no
+PDF version:     1.4

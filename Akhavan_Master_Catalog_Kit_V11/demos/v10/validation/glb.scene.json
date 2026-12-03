@@ -1,0 +1,24 @@
+{
+  "category": "detergent",
+  "resolution": [
+    700,
+    510
+  ],
+  "samples": 24,
+  "device": "auto",
+  "denoise": true,
+  "synthetic": true,
+  "products": [
+    {
+      "id": "SYNTHETIC-DETERGENT",
+      "model": "synthetic_detergent.glb",
+      "approved_model": true,
+      "sha256": "1771dc5d690891b18655265ec66790637da4ca54f4f780712038bbb189d18782",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
