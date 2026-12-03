@@ -1,0 +1,183 @@
+{
+  "key": "23e2f605f32ed4eb1ba46f9576a7622a44a1e5ed0758e94c5045ce545d455417",
+  "spread": "006-007",
+  "rgb_sha256": "ff13519770cfdf825ea24be5cb754678e68e8d1c873b79d8fc901d5518e632f6",
+  "cmyk_sha256": "883cfd8691fd35e80111b43508b89c7207092faf368dfca8d23eb70d398dc0c8",
+  "layout": [
+    {
+      "page": 6,
+      "brand": "Delpazir",
+      "strategy": "pyramid",
+      "render_score": {
+        "rank": 49.6,
+        "image_metrics": {
+          "white_fraction": 0.4217,
+          "saliency_center": [
+            0.4859,
+            0.4797
+          ],
+          "contrast": 48.102,
+          "detail": 10.347,
+          "dominant_saturation": 62.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-cans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0149",
+            "ppi": 661.34,
+            "mode": "photograph",
+            "source_sha256": "f363c1d9d17cb9ca6cc2aa436c8c90d8c4c15d337199aaf2e01dd8671aa8ee35"
+          },
+          {
+            "id": "DEL-0146",
+            "ppi": 701.67,
+            "mode": "photograph",
+            "source_sha256": "592e260688af9a891f230f5f0319ae5d01404d5cc354dde78129ccf47235179e"
+          },
+          {
+            "id": "DEL-0142",
+            "ppi": 701.67,
+            "mode": "photograph",
+            "source_sha256": "010387b71b3ac715b47f0711da5fbea660d7065a2e242317839ad30b35a89f17"
+          },
+          {
+            "id": "DEL-0148",
+            "ppi": 689.34,
+            "mode": "photograph",
+            "source_sha256": "e97b39c6772e4d789706442ca537c10ebb72049d859930b2a54be297997c037a"
+          }
+        ],
+        "ingredients": [
+          "pinto beans",
+          "mushroom"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0149",
+        "DEL-0146",
+        "DEL-0142",
+        "DEL-0148"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6895,
+        "saliency_center": [
+          0.516,
+          0.5506
+        ],
+        "contrast": 41.91,
+        "detail": 8.497,
+        "dominant_saturation": 42.0
+      }
+    },
+    {
+      "page": 7,
+      "brand": "Delpazir",
+      "strategy": "split-editorial",
+      "render_score": {
+        "rank": 69.758,
+        "image_metrics": {
+          "white_fraction": 0.3325,
+          "saliency_center": [
+            0.5046,
+            0.4894
+          ],
+          "contrast": 46.985,
+          "detail": 6.934,
+          "dominant_saturation": 58.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "02-ketchup"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0135",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "adb964fe598a6c087ce18f9c9da06a9fc896ec7fee898fda032fd089983518e7"
+          },
+          {
+            "id": "DEL-0171",
+            "ppi": 368.09,
+            "mode": "photograph",
+            "source_sha256": "9c6b0290816b873c3cd55a113042c636b28323a4e638a24a78ddb8bc441c1951"
+          },
+          {
+            "id": "DEL-0132",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "aedfad1a424c3718ade86c351cb7a089da67b3a521a7d764904a9ae929f28e7a"
+          },
+          {
+            "id": "DEL-0129",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "58e4ad778781827c94866133f4914774cece2ccab50506623005c5dec77d2f28"
+          }
+        ],
+        "ingredients": [
+          "tomato"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0135",
+        "DEL-0171",
+        "DEL-0132",
+        "DEL-0129"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6472,
+        "saliency_center": [
+          0.491,
+          0.5497
+        ],
+        "contrast": 42.157,
+        "detail": 6.516,
+        "dominant_saturation": 53.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 8
+}
