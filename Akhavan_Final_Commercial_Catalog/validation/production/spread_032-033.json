@@ -1,0 +1,221 @@
+{
+  "key": "b97e15b13da932854ad70e12f87168cfd8825f0abed6556173d2806bbca4747f",
+  "spread": "032-033",
+  "rgb_sha256": "7ac248b697dbef2a64373d1439c76a367d8bf90a4c36396757935c08690c0cc0",
+  "cmyk_sha256": "5adc309158552020882cf9bd7ca0a62ede8761fb4c8b2c68f3cb5f67e907b1c5",
+  "layout": [
+    {
+      "page": 32,
+      "brand": "Chavil",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 48.265,
+        "image_metrics": {
+          "white_fraction": 0.2656,
+          "saliency_center": [
+            0.5063,
+            0.4125
+          ],
+          "contrast": 61.916,
+          "detail": 12.046,
+          "dominant_saturation": 175.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "07-soup",
+        "08-saffron"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0079",
+            "ppi": 873.06,
+            "mode": "photograph",
+            "source_sha256": "1c4b40743b4d787763b16bee9756b8dbceebd0a6cba9b4cbba8e21e4401ccfca"
+          },
+          {
+            "id": "CHA-0080",
+            "ppi": 875.55,
+            "mode": "photograph",
+            "source_sha256": "4347e2361ccb54440911b65f54f847374d2961faef48db72fd2da244885380fa"
+          },
+          {
+            "id": "CHA-0081",
+            "ppi": 875.55,
+            "mode": "photograph",
+            "source_sha256": "9caf022b35fa024881ec4ac1874072b7dd00579319e6adfee1b7eefe52b0f65a"
+          },
+          {
+            "id": "CHA-0059",
+            "ppi": 813.8,
+            "mode": "photograph",
+            "source_sha256": "d12fbe92f9ec179063c8d86cadaaa7fb30a294beca06384ee14efce8dbcbd422"
+          },
+          {
+            "id": "CHA-0060",
+            "ppi": 816.21,
+            "mode": "photograph",
+            "source_sha256": "6cac69a9f19634657d4ed64ce6e0ea8231d56fcff093d57e2e79a72568d83e66"
+          },
+          {
+            "id": "CHA-0061",
+            "ppi": 816.21,
+            "mode": "photograph",
+            "source_sha256": "2200116053a8383082a30f237be7009e939006ca8d6e92d718cefc74b0661aeb"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 3,
+      "asset_ids": [
+        "CHA-0079",
+        "CHA-0080",
+        "CHA-0081",
+        "CHA-0059",
+        "CHA-0060",
+        "CHA-0061"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6174,
+        "saliency_center": [
+          0.5309,
+          0.5232
+        ],
+        "contrast": 55.809,
+        "detail": 10.589,
+        "dominant_saturation": 28.0
+      }
+    },
+    {
+      "page": 33,
+      "brand": "ISTAK",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 51.566,
+        "image_metrics": {
+          "white_fraction": 0.5421,
+          "saliency_center": [
+            0.5051,
+            0.4495
+          ],
+          "contrast": 47.861,
+          "detail": 9.548,
+          "dominant_saturation": 61.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-fruit-glass"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "IST-0187",
+            "ppi": 409.89,
+            "mode": "photograph",
+            "source_sha256": "dc6b31b269b77643b741e2b8f1a718cbb1fbae4ca846f4d16a6cca673babb7f9"
+          },
+          {
+            "id": "IST-0193",
+            "ppi": 413.37,
+            "mode": "photograph",
+            "source_sha256": "2631e26383aaaa2bf22e7735d405bba8b786330148fbf1ae0a2314612a2b026f"
+          },
+          {
+            "id": "IST-0190",
+            "ppi": 404.91,
+            "mode": "photograph",
+            "source_sha256": "035da0884746dc1ebc354b748e5aef5767d0121ec36a6407546e69c351dbbefe"
+          },
+          {
+            "id": "IST-0188",
+            "ppi": 421.84,
+            "mode": "photograph",
+            "source_sha256": "2421e645e70cb8375e76c70acef21d6dbddadbb7f884d7b9c593d943e24daf65"
+          },
+          {
+            "id": "IST-0186",
+            "ppi": 451.8,
+            "mode": "photograph",
+            "source_sha256": "cc2c5975958bf400b47963829d0c25406e20b65a54868ee488d35fe681fbf2cf"
+          },
+          {
+            "id": "IST-0189",
+            "ppi": 436.12,
+            "mode": "photograph",
+            "source_sha256": "066a7180feb4122b466825ba170340a34066b6014f0f0809d22e809b92fc0c84"
+          },
+          {
+            "id": "IST-0192",
+            "ppi": 447.47,
+            "mode": "photograph",
+            "source_sha256": "8b4750af5a29da292a47cbc1af87efd9a5d7da927ca52562dd2b72060e202d9e"
+          },
+          {
+            "id": "IST-0191",
+            "ppi": 449.63,
+            "mode": "photograph",
+            "source_sha256": "3247a84ab02e58e0b5e5b083fb5e62de4e5c427f9d1ce09d344f936c634a29bd"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 3,
+      "asset_ids": [
+        "IST-0187",
+        "IST-0193",
+        "IST-0190",
+        "IST-0188",
+        "IST-0186",
+        "IST-0189",
+        "IST-0192",
+        "IST-0191"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.732,
+        "saliency_center": [
+          0.4951,
+          0.5328
+        ],
+        "contrast": 40.266,
+        "detail": 8.752,
+        "dominant_saturation": 41.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 14
+}
