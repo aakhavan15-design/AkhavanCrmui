@@ -1,0 +1,185 @@
+{
+  "key": "d6c6dbf6e5df9b83d8a1ac2c610e62d7b133e2d485eb56d550c853e603d05937",
+  "spread": "014-015",
+  "rgb_sha256": "8d9031921e794a08146c1f6f3a07ca4d832718536604d6997ad6aad9cafd1cb1",
+  "cmyk_sha256": "0d07a0867a401b49376eba2f101b74b529ccdc2fb691f2d2977ea3d5382e2761",
+  "layout": [
+    {
+      "page": 14,
+      "brand": "Delpazir",
+      "strategy": "adaptive-high-density",
+      "render_score": {
+        "rank": 51.816,
+        "image_metrics": {
+          "white_fraction": 0.3115,
+          "saliency_center": [
+            0.546,
+            0.4224
+          ],
+          "contrast": 46.72,
+          "detail": 7.917,
+          "dominant_saturation": 57.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "05-dressings"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0151",
+            "ppi": 518.81,
+            "mode": "photograph",
+            "source_sha256": "5d7e056e7305dfb2c7595978aa010310ceb22bde55a1dafc8c96497d8f2eb74b"
+          },
+          {
+            "id": "DEL-0156",
+            "ppi": 402.3,
+            "mode": "photograph",
+            "source_sha256": "85dd52fb8e5bd1811e914e9eb686c75995734dc731f9762c77ac6c8bad79e8d5"
+          },
+          {
+            "id": "DEL-0138",
+            "ppi": 356.32,
+            "mode": "photograph",
+            "source_sha256": "450ac906b085438a2449a38244fca9e7f9eae734cfefb32b49dc4a6f369a3e3c"
+          },
+          {
+            "id": "DEL-0133",
+            "ppi": 356.32,
+            "mode": "photograph",
+            "source_sha256": "73108feed95eafdce5710c8721f45e2b4017f8b1545bfa5d854ff4ea4fd6180b"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 3,
+      "asset_ids": [
+        "DEL-0151",
+        "DEL-0156",
+        "DEL-0138",
+        "DEL-0133"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.64,
+        "saliency_center": [
+          0.5534,
+          0.516
+        ],
+        "contrast": 42.141,
+        "detail": 6.961,
+        "dominant_saturation": 51.0
+      }
+    },
+    {
+      "page": 15,
+      "brand": "Delpazir",
+      "strategy": "multi-product-group-hero",
+      "render_score": {
+        "rank": 45.878,
+        "image_metrics": {
+          "white_fraction": 0.4545,
+          "saliency_center": [
+            0.5132,
+            0.5094
+          ],
+          "contrast": 47.418,
+          "detail": 6.315,
+          "dominant_saturation": 58.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "06-chili"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "DEL-0155",
+            "ppi": 957.83,
+            "mode": "photograph",
+            "source_sha256": "a256e5304b522d7b7a09f9810024aef2f18fe8a35e29297388075be0d767acda"
+          },
+          {
+            "id": "DEL-0153",
+            "ppi": 1026.99,
+            "mode": "photograph",
+            "source_sha256": "d2af9dc5192cda64681d0b0db76a7fdfc3ac7ab7e5bf60a5ac18bf5fd6683305"
+          },
+          {
+            "id": "DEL-0161",
+            "ppi": 1007.74,
+            "mode": "photograph",
+            "source_sha256": "26522dfdc66fc6f587f7fdff627ac896d4254897105ddf51475be3612ddc7401"
+          },
+          {
+            "id": "DEL-0162",
+            "ppi": 1023.78,
+            "mode": "photograph",
+            "source_sha256": "72fbb336ddcbdec5c72f7e4de87b5963d33b17c381424f9d1f7db773d0facac1"
+          },
+          {
+            "id": "DEL-0160",
+            "ppi": 1016.83,
+            "mode": "photograph",
+            "source_sha256": "b3c4cd1e99c8a015dcc6911ea7a0b6c89f1a92f04abe6886d7551c8bc4d15f65"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "DEL-0155",
+        "DEL-0153",
+        "DEL-0161",
+        "DEL-0162",
+        "DEL-0160"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7151,
+        "saliency_center": [
+          0.5011,
+          0.5598
+        ],
+        "contrast": 40.679,
+        "detail": 5.938,
+        "dominant_saturation": 49.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 9
+}
