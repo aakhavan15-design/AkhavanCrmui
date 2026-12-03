@@ -1,0 +1,263 @@
+{
+  "page": 4,
+  "title": "نوشابه‌های کلاسیک",
+  "supplier": "زمزم",
+  "group": "نوشابه‌های کلاسیک",
+  "products": [
+    "ZAM-13-05",
+    "ZAM-13-01",
+    "ZAM-13-02",
+    "ZAM-13-03",
+    "ZAM-13-04",
+    "ZAM-15-01",
+    "ZAM-15-02",
+    "ZAM-15-03",
+    "ZAM-15-04",
+    "ZAM-15-05",
+    "ZAM-17-01",
+    "ZAM-17-02",
+    "ZAM-17-03",
+    "ZAM-17-04",
+    "ZAM-17-05",
+    "ZAM-19-01",
+    "ZAM-19-02",
+    "ZAM-19-03",
+    "ZAM-19-04",
+    "ZAM-21-01",
+    "ZAM-21-02",
+    "ZAM-21-03",
+    "ZAM-21-04",
+    "ZAM-21-05",
+    "ZAM-21-06"
+  ],
+  "placements": [
+    {
+      "sku": "ZAM-13-05",
+      "name": "کولا",
+      "source_sha256": "e45e331b460350e08817cc18df37d655a73eb58ff673c24a6e60c14d747c6c0f",
+      "source": "13-05 - کولا - بطری پت - 1500.png",
+      "native_ppi": 485,
+      "role": "hero",
+      "stage": "burgundy"
+    },
+    {
+      "sku": "ZAM-13-01",
+      "name": "کولا",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "13-01 - کولا - قوطی - 320.png",
+      "source_sha256": "f133b1d67e8826b3bc2c59729d74d7dec37efae0aa7d36c93340527d11a5f5ea",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-13-02",
+      "name": "کولا",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "13-02 - کولا - قوطی - 250.png",
+      "source_sha256": "c3a6b8a42526e15dedbe52eab9a75711774c22405c4787ddf5da7639322edabd",
+      "native_ppi": 603,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-13-03",
+      "name": "کولا",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "13-03 - کولا - بطری پت - 300.png",
+      "source_sha256": "b2f423d8083e71e818141a7cbe1824aa287372cca1f8a40b7fc43ee04e30dc78",
+      "native_ppi": 781,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-13-04",
+      "name": "کولا",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "13-04 - کولا - بطری شیشه‌ای - 250.png",
+      "source_sha256": "961b5c5cd238e0fdaf460e1b78ed0dd42d9e964bd185d03f041a7c38966d270c",
+      "native_ppi": 938,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-15-01",
+      "name": "پرتقالی",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "15-01 - پرتقالی - قوطی - 320.png",
+      "source_sha256": "99775f63a41bb459369ec9ef5f03587cac0a557ea61b5fc38acbd1b27fbf34ae",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-15-02",
+      "name": "پرتقالی",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "15-02 - پرتقالی - قوطی - 250.png",
+      "source_sha256": "b3fdd9e1ade09681a6cc05e7600e014e57b1f688f239eacee124f52103c89031",
+      "native_ppi": 603,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-15-03",
+      "name": "پرتقالی",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "15-03 - پرتقالی - بطری پت - 300.png",
+      "source_sha256": "3f70cb8b2d40009564562681a66f305cc0777afb5b85164cab83b8210d96e51e",
+      "native_ppi": 781,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-15-04",
+      "name": "پرتقالی",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "15-04 - پرتقالی - بطری شیشه‌ای - 250.png",
+      "source_sha256": "d4342e7c208da51c1ecf356608775caa7ba614c6fb344e587280ef6da349bcba",
+      "native_ppi": 938,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-15-05",
+      "name": "پرتقالی",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "15-05 - پرتقالی - بطری پت - 1500.png",
+      "source_sha256": "8220d440c36e3095fcec624196ba510221e2c2d00e103400a4fedc931737f83f",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-17-01",
+      "name": "لیمویی",
+      "detail": "قوطی · ۳۲۰ میلی‌لیتر",
+      "source": "17-01 - لیمویی - قوطی - 320.png",
+      "source_sha256": "f60d45aca974a2003729bd230e30ca8207592ae3387e69396e5ddbf5e9f8f40c",
+      "native_ppi": 517,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-17-02",
+      "name": "لیمویی",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "17-02 - لیمویی - قوطی - 250.png",
+      "source_sha256": "6b80aee0bc4b7cec0ba4466d38f76d355a448bbc1c82cd0ff0f78a242c08912b",
+      "native_ppi": 603,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-17-03",
+      "name": "لیمویی",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "17-03 - لیمویی - بطری پت - 300.png",
+      "source_sha256": "c6d64aefe0114075801bf0ff39cfd229bcff287028b48b17b5e779d578424a69",
+      "native_ppi": 779,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-17-04",
+      "name": "لیمویی",
+      "detail": "شیشه‌ای · ۲۵۰ میلی‌لیتر",
+      "source": "17-04 - لیمویی - بطری شیشه‌ای - 250.png",
+      "source_sha256": "3be314d780b851e8803714cfcaeee9d2470f5272fbbccadc752bea6422417866",
+      "native_ppi": 938,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-17-05",
+      "name": "لیمویی",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "17-05 - لیمویی - بطری پت - 1500.png",
+      "source_sha256": "03acb10a73100d65587aab9443967da682ad32b36c050351631e4351ae0b461b",
+      "native_ppi": 1322,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-19-01",
+      "name": "زیرو پرتقالی",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "19-01 - پرتقالی - قوطی - 250.png",
+      "source_sha256": "9c29922442eb76fb419dad0672928b53935dff01b5e8b3a8370816f37e8aa1e1",
+      "native_ppi": 822,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-19-02",
+      "name": "زیرو کولا",
+      "detail": "قوطی · ۲۵۰ میلی‌لیتر",
+      "source": "19-02 - کولا - قوطی - 250.png",
+      "source_sha256": "0ff8dddfb26687c963329b62da123c6f3415ec97af56f063b9850e16a11552da",
+      "native_ppi": 823,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-19-03",
+      "name": "زیرو پرتقالی",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "19-03 - پرتقالی - بطری پت - 1500.png",
+      "source_sha256": "6ad9c5b7454ee3583dd700133bd0d06e4365663c8702abb8dfc4a414585329af",
+      "native_ppi": 1325,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-19-04",
+      "name": "زیرو کولا",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "19-04 - کولا - بطری پت - 1500.png",
+      "source_sha256": "d89df8cbd694931540b83497b89e43683aa5d065e827034399fdc6767124fda7",
+      "native_ppi": 1321,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-01",
+      "name": "ارس لیمویی",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "21-01 - لیمویی - بطری پت - 300.png",
+      "source_sha256": "98108850935a6441e0283e65fd92fb23c7f5ce435479c7896de55c770b555f53",
+      "native_ppi": 781,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-02",
+      "name": "ارس پرتقالی",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "21-02 - پرتقالی - بطری پت - 300.png",
+      "source_sha256": "3863b54bc19c7f31a9125e8e1f757939b5dec3ddcab4b3b0fc80ac4426bb7cbb",
+      "native_ppi": 781,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-03",
+      "name": "ارس کولا",
+      "detail": "پت · ۳۰۰ میلی‌لیتر",
+      "source": "21-03 - کولا - بطری پت - 300.png",
+      "source_sha256": "f85ad55473b82664bf7e64a79738b4c4036ab521fb60643b40c9bd8f13471871",
+      "native_ppi": 781,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-04",
+      "name": "ارس لیمویی",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "21-04 - لیمویی - بطری پت - 1500.png",
+      "source_sha256": "8879a41ad3f4515a59813f7bd611e1ab59e31057bdfa434726473d076f7bec23",
+      "native_ppi": 1317,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-05",
+      "name": "ارس پرتقالی",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "21-05 - پرتقالی - بطری پت - 1500.png",
+      "source_sha256": "e05fbcaf30a696cc65f076de1390795c4b5903113f65432612626faa20bac6f7",
+      "native_ppi": 1320,
+      "role": "range"
+    },
+    {
+      "sku": "ZAM-21-06",
+      "name": "ارس کولا",
+      "detail": "پت · ۱۵۰۰ میلی‌لیتر",
+      "source": "21-06 - کولا - بطری پت - 1500.png",
+      "source_sha256": "c648d37148e5c271ee5c2127cbb104b9cddae31e1555ab631ac62b73e2132421",
+      "native_ppi": 1320,
+      "role": "range"
+    }
+  ],
+  "source_archive": "Aksha.zip and owner-approved supplementary archives",
+  "master": "layout.svg; embedded artwork and editable Persian text; install the reference kit Vazirmatn UI fonts",
+  "minimum_native_product_ppi": 485
+}
