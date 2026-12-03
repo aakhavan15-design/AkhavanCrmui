@@ -2,7 +2,7 @@
   "opening_status": "rendered, visually inspected, CMYK structurally screened",
   "print_release": "requires complete edition and printer approval",
   "product_pages_planned": 48,
-  "product_pages_screened": 32,
+  "product_pages_screened": 34,
   "pages": [
     {
       "page": 4,
@@ -419,7 +419,7 @@
         "IST-0219",
         "IST-0214"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 37,
@@ -434,7 +434,7 @@
         "IST-0223",
         "IST-0226"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 38,
