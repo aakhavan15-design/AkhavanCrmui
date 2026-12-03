@@ -1,0 +1,192 @@
+{
+  "key": "fa5a42d1d546a94ad80cad44292d98fdb84524cbeebd27d4c3a8a9134eeb4d1c",
+  "spread": "042-043",
+  "rgb_sha256": "0b1ed5e4a28a15d02bd6c877a368f71119f44574113efc40263db8bf71b64661",
+  "cmyk_sha256": "05bb5609247b84d913ace3078728767a43d8918d4d6b350040ef0ef9c3be43f1",
+  "layout": [
+    {
+      "page": 42,
+      "brand": "Hype",
+      "strategy": "adaptive-high-density",
+      "render_score": {
+        "rank": 48.187,
+        "image_metrics": {
+          "white_fraction": 0.3066,
+          "saliency_center": [
+            0.5164,
+            0.39
+          ],
+          "contrast": 52.964,
+          "detail": 10.796,
+          "dominant_saturation": 47.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-energy"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "HYP-0184",
+            "ppi": 488.18,
+            "mode": "photograph",
+            "source_sha256": "15f9116325f17f4455e897256b106a8ae383a246fee51ce88dc4c1a015cec47d"
+          },
+          {
+            "id": "HYP-0181",
+            "ppi": 510.61,
+            "mode": "photograph",
+            "source_sha256": "187375dac7fe09741f1d431de41d19f9a1c5dc53a04c7e72294059e4f1ee2fc8"
+          },
+          {
+            "id": "HYP-0185",
+            "ppi": 529.33,
+            "mode": "photograph",
+            "source_sha256": "1389d2b6aee0d46494e5951b0925109ef62b80f7179f1b17b04d93c371b8ee79"
+          },
+          {
+            "id": "HYP-0178",
+            "ppi": 484.38,
+            "mode": "photograph",
+            "source_sha256": "cd07ba6431980204db515dd2e283cb38c63618d2736f488c509d5ff918e5cf69"
+          },
+          {
+            "id": "HYP-0180",
+            "ppi": 501.53,
+            "mode": "photograph",
+            "source_sha256": "d9f5f419def57fb9479e2fb0289c197710e8fbe3f6ff2c6cb5617a560e770e2d"
+          },
+          {
+            "id": "HYP-0179",
+            "ppi": 484.38,
+            "mode": "photograph",
+            "source_sha256": "524e874315887f4464965c027aab33c4c75b775a43a2867f688932be3b056de2"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 5,
+      "asset_ids": [
+        "HYP-0184",
+        "HYP-0181",
+        "HYP-0185",
+        "HYP-0178",
+        "HYP-0180",
+        "HYP-0179"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6388,
+        "saliency_center": [
+          0.5398,
+          0.503
+        ],
+        "contrast": 45.894,
+        "detail": 8.846,
+        "dominant_saturation": 43.0
+      }
+    },
+    {
+      "page": 43,
+      "brand": "Black Royal",
+      "strategy": "radial",
+      "render_score": {
+        "rank": 67.692,
+        "image_metrics": {
+          "white_fraction": 0.4878,
+          "saliency_center": [
+            0.5021,
+            0.4827
+          ],
+          "contrast": 46.044,
+          "detail": 3.691,
+          "dominant_saturation": 44.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-energy"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0227",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "e707b3ba90c3413cca66c21af4bb818d85cc8d0d56988685396243d93395920c"
+          },
+          {
+            "id": "KAD-0243",
+            "ppi": 330.91,
+            "mode": "photograph",
+            "source_sha256": "1287c1c84009fd55096506e980139eff634f52d372dbdb74aa86c5b638c522d9"
+          },
+          {
+            "id": "KAD-0232",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "e27910e2ee2bab1e6c765a0a466252f34676e7d1c15150bf6cba26a83592625d"
+          },
+          {
+            "id": "KAD-0247",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "1a78b0ec17a2b65d8608149a6a7e8c89ad67a026e7f63a8d0ea78afd751317b1"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 9,
+      "asset_ids": [
+        "KAD-0227",
+        "KAD-0243",
+        "KAD-0232",
+        "KAD-0247"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7157,
+        "saliency_center": [
+          0.4971,
+          0.5221
+        ],
+        "contrast": 39.52,
+        "detail": 4.902,
+        "dominant_saturation": 30.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 10
+}
