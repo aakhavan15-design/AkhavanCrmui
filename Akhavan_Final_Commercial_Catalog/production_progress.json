@@ -1,6 +1,6 @@
 {
   "opening_status": "rendered, visually inspected, CMYK structurally screened",
-  "print_release": "requires complete edition and printer approval",
+  "print_release": "CMYK candidate verified; printer profile approval, contract proof and independent PDF/X validation pending",
   "product_pages_planned": 48,
   "product_pages_screened": 48,
   "pages": [
@@ -596,5 +596,12 @@
       ],
       "status": "PASSED_STRUCTURAL_PREFLIGHT"
     }
-  ]
+  ],
+  "total_pages": 52,
+  "archive_records": 262,
+  "visible_product_records": 256,
+  "source_identity_or_variant_questions": 28,
+  "assembly_status": "combined press, mobile and RTL spreads complete",
+  "independent_rip_peak_tac": 298.04,
+  "individual_cmyk_pages_verified": 52
 }

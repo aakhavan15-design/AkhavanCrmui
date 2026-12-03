@@ -1,0 +1,476 @@
+{
+  "ppi": 300,
+  "pixels_scanned": 314161848,
+  "pages": [
+    {
+      "page": 1,
+      "max_tac": 298.04,
+      "mean_tac": 18.11,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 2,
+      "max_tac": 176.47,
+      "mean_tac": 3.03,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 3,
+      "max_tac": 176.47,
+      "mean_tac": 4.31,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 4,
+      "max_tac": 298.04,
+      "mean_tac": 25.8,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 5,
+      "max_tac": 297.25,
+      "mean_tac": 23.08,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 6,
+      "max_tac": 298.04,
+      "mean_tac": 28.04,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 7,
+      "max_tac": 298.04,
+      "mean_tac": 27.82,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 8,
+      "max_tac": 298.04,
+      "mean_tac": 29.6,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 9,
+      "max_tac": 298.04,
+      "mean_tac": 20.2,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 10,
+      "max_tac": 298.04,
+      "mean_tac": 20.82,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 11,
+      "max_tac": 298.04,
+      "mean_tac": 19.6,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 12,
+      "max_tac": 298.04,
+      "mean_tac": 33.1,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 13,
+      "max_tac": 298.04,
+      "mean_tac": 23.68,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 14,
+      "max_tac": 298.04,
+      "mean_tac": 26.9,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 15,
+      "max_tac": 298.04,
+      "mean_tac": 23.49,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 16,
+      "max_tac": 298.04,
+      "mean_tac": 24.59,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 17,
+      "max_tac": 298.04,
+      "mean_tac": 24.54,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 18,
+      "max_tac": 294.12,
+      "mean_tac": 24.57,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 19,
+      "max_tac": 296.47,
+      "mean_tac": 24.95,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 20,
+      "max_tac": 296.86,
+      "mean_tac": 32.04,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 21,
+      "max_tac": 298.04,
+      "mean_tac": 35.72,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 22,
+      "max_tac": 298.04,
+      "mean_tac": 34.38,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 23,
+      "max_tac": 298.04,
+      "mean_tac": 41.02,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 24,
+      "max_tac": 298.04,
+      "mean_tac": 38.04,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 25,
+      "max_tac": 298.04,
+      "mean_tac": 27.69,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 26,
+      "max_tac": 298.04,
+      "mean_tac": 43.99,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 27,
+      "max_tac": 298.04,
+      "mean_tac": 36.57,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 28,
+      "max_tac": 298.04,
+      "mean_tac": 34.45,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 29,
+      "max_tac": 298.04,
+      "mean_tac": 22.36,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 30,
+      "max_tac": 298.04,
+      "mean_tac": 26.21,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 31,
+      "max_tac": 298.04,
+      "mean_tac": 22.08,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 32,
+      "max_tac": 298.04,
+      "mean_tac": 39.15,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 33,
+      "max_tac": 291.37,
+      "mean_tac": 23.98,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 34,
+      "max_tac": 290.2,
+      "mean_tac": 32.96,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 35,
+      "max_tac": 288.63,
+      "mean_tac": 24.92,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 36,
+      "max_tac": 289.02,
+      "mean_tac": 25.17,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 37,
+      "max_tac": 298.04,
+      "mean_tac": 27.79,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 38,
+      "max_tac": 298.04,
+      "mean_tac": 20.1,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 39,
+      "max_tac": 298.04,
+      "mean_tac": 21.57,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 40,
+      "max_tac": 297.65,
+      "mean_tac": 25.21,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 41,
+      "max_tac": 298.04,
+      "mean_tac": 25.33,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 42,
+      "max_tac": 298.04,
+      "mean_tac": 29.97,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 43,
+      "max_tac": 298.04,
+      "mean_tac": 21.71,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 44,
+      "max_tac": 298.04,
+      "mean_tac": 18.87,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 45,
+      "max_tac": 298.04,
+      "mean_tac": 18.07,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 46,
+      "max_tac": 298.04,
+      "mean_tac": 17.77,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 47,
+      "max_tac": 298.04,
+      "mean_tac": 17.72,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 48,
+      "max_tac": 298.04,
+      "mean_tac": 19.6,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 49,
+      "max_tac": 298.04,
+      "mean_tac": 24.25,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 50,
+      "max_tac": 298.04,
+      "mean_tac": 32.96,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 51,
+      "max_tac": 288.24,
+      "mean_tac": 18.7,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    },
+    {
+      "page": 52,
+      "max_tac": 176.47,
+      "mean_tac": 3.01,
+      "pct_over_300": 0.0,
+      "samples": 6041574,
+      "limit": 300,
+      "status": "OK"
+    }
+  ],
+  "peak_tac": 298.04,
+  "passed": true
+}

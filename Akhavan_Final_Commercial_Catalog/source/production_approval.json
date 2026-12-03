@@ -1,0 +1,9 @@
+{
+  "approved_assortment": "Aksha.zip",
+  "archive_records": 262,
+  "approved_page_count": 52,
+  "print_format": "double-sided portrait RTL vertical spiral",
+  "reading_order": {"front_cover": 1, "corporate_right": 2, "corporate_left": 3, "assortment_first": 4, "back_cover": 52},
+  "source": "User approval in the production conversation",
+  "printer_specific_pdfx_and_profile": "pending"
+}

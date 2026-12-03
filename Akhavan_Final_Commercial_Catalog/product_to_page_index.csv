@@ -1,0 +1,263 @@
+﻿archive_id,canonical_id,disposition,page,supplier,brand,caption_fa,flavor,weight,volume,format_fa,identity_review,source_file
+ANT-0001,ANT-0001,product,38,Antares,Antares,انرژی‌زا فول تورین,,,,بطری,,images/Antares/Antares/469008-1.png
+ANT-0002,ANT-0002,product,39,Antares,Antares,نوشیدنی طالبی,طالبی,,,بطری درپیچ‌دار,,images/Antares/Antares/469016-1.png
+ANT-0003,ANT-0003,product,39,Antares,Antares,نوشیدنی با تصویر نارگیل,,,,بطری درپیچ‌دار,Verify the complete fruit flavor wording,images/Antares/Antares/469017-1.png
+ANT-0004,ANT-0004,product,40,Antares,Antares,نوشیدنی پرتقال,پرتقال,,,بطری درپیچ‌دار,,images/Antares/Antares/469018-1.png
+ANT-0005,ANT-0005,product,38,Antares,Antares,نوشیدنی استوایی,,,,بطری درپیچ‌دار,Confirm exact tropical flavor wording,images/Antares/Antares/469019-1.png
+ANT-0006,ANT-0006,product,40,Antares,Antares,نوشیدنی طعم‌دار,,,,بطری درپیچ‌دار,Confirm blue bottle variant name and volume,images/Antares/Antares/469020-1.png
+ANT-0007,,brand_artwork,,,,,,,,,,images/Antares/Antares/pdf_062.png
+ANT-0008,ANT-0008,product,41,Antares,Antares,تخم شربتی با لیمو,لیمو,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_063.png
+ANT-0009,ANT-0009,product,41,Antares,Antares,تخم شربتی با انار,انار,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_064.png
+ANT-0010,ANT-0010,product,41,Antares,Antares,تخم شربتی با انبه,انبه,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_065.png
+ANT-0011,ANT-0011,product,40,Antares,Antares,تخم شربتی با آلبالو,آلبالو,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_066.png
+ANT-0012,ANT-0012,product,41,Antares,Antares,تخم شربتی با تصویر انبه,,,,بطری شیشه‌ای,Confirm the second fruit in this seed drink,images/Antares/Antares/pdf_067.png
+ANT-0013,ANT-0013,product,41,Antares,Antares,تخم شربتی با بلوبری,بلوبری,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_068.png
+ANT-0014,ANT-0014,product,41,Antares,Antares,تخم شربتی با سیب,سیب,,,بطری شیشه‌ای,,images/Antares/Antares/pdf_069.png
+ANT-0015,ANT-0015,product,38,Antares,Antares,انرژی‌زا فول تورین,,,,قوطی,,images/Antares/Antares/pdf_070.png
+ANT-0016,ANT-0016,product,38,Antares,Antares,نوشیدنی استوایی,,,,بطری در سفید,Confirm exact tropical flavor wording,images/Antares/Antares/pdf_071.png
+ANT-0017,ANT-0017,product,38,Antares,Antares,نوشیدنی انبه,انبه,,,بطری در سفید,,images/Antares/Antares/pdf_072.png
+ANT-0018,ANT-0018,product,40,Antares,Antares,نوشیدنی طعم‌دار,,,,بطری در سفید,Confirm blue bottle variant name and volume,images/Antares/Antares/pdf_073.png
+ANT-0019,ANT-0019,product,40,Antares,Antares,نوشیدنی پرتقال,پرتقال,,,بطری در سفید,,images/Antares/Antares/pdf_074.png
+ANT-0020,ANT-0020,product,39,Antares,Antares,نوشیدنی طالبی,طالبی,,,بطری در سفید,,images/Antares/Antares/pdf_075.png
+ANT-0021,ANT-0021,product,39,Antares,Antares,نوشیدنی با تصویر نارگیل,,,,بطری در سفید,Verify the complete fruit flavor wording,images/Antares/Antares/pdf_076.png
+CHA-0022,CHA-0022,product,20,Chavil,Chavil,آرد جو دوسر,,350 g,,,,images/Chavil/Chavil/آرد_جو_دوسر_350گرم.jpg
+CHA-0023,CHA-0023,product,21,Chavil,Chavil,آرد ذرت,,350 g,,,,images/Chavil/Chavil/آرد_ذرت_350گرم.jpg
+CHA-0024,CHA-0024,product,21,Chavil,Chavil,آرد نخودچی,,350 g,,,,images/Chavil/Chavil/آرد_نخودچی_350گرم.jpg
+CHA-0025,CHA-0025,product,21,Chavil,Chavil,آرد گندم نول,,350 g,,,,images/Chavil/Chavil/آرد_گندم_نول_350گرم.jpg
+CHA-0026,CHA-0026,product,30,Chavil,Chavil,آلو سیاه,,150 g,,,,images/Chavil/Chavil/آلو_سیاه_150گرم.jpg
+CHA-0027,CHA-0027,product,22,Chavil,Chavil,ادویه ماهی و میگو,,,,ظرف پت,,images/Chavil/Chavil/ادویه_ماهی_و_میگو_پت.jpg
+CHA-0028,CHA-0028,product,22,Chavil,Chavil,ادویه کاری,,,,سلفون,,images/Chavil/Chavil/ادویه_کاری_سلفون.jpg
+CHA-0029,CHA-0029,product,22,Chavil,Chavil,ادویه کاری,,,,ظرف پت,Unmarked cap image. Confirm weight versus the 200 g and 500 g jars.,images/Chavil/Chavil/ادویه_کاری_پت.jpg
+CHA-0030,CHA-0030,product,22,Chavil,Chavil,ادویه کاری,,200 g,,ظرف پت,,images/Chavil/Chavil/ادویه_کاری_پت_200گرم.jpg
+CHA-0031,CHA-0031,product,22,Chavil,Chavil,ادویه کاری,,500 g,,ظرف پت,,images/Chavil/Chavil/ادویه_کاری_پت_500گرم.jpg
+CHA-0032,CHA-0032,product,21,Chavil,Chavil,بلغور جو,,450 g,,,,images/Chavil/Chavil/بلغور_جو_450گرم.jpg
+CHA-0033,CHA-0033,product,21,Chavil,Chavil,بلغور جو دوسر,,450 g,,,,images/Chavil/Chavil/بلغور_جو_دوسر_450گرم.jpg
+CHA-0034,CHA-0034,product,21,Chavil,Chavil,بلغور گندم,,450 g,,,,images/Chavil/Chavil/بلغور_گندم_450گرم.jpg
+CHA-0035,CHA-0035,product,28,Chavil,Chavil,بیکینگ پودر,,,,سلفون,,images/Chavil/Chavil/بیکینگ_پودر_سلفون.jpg
+CHA-0036,CHA-0036,product,28,Chavil,Chavil,بیکینگ پودر,,,,ظرف پت,,images/Chavil/Chavil/بیکینگ_پودر_پت.jpg
+CHA-0037,CHA-0037,product,30,Chavil,Chavil,تخمه آفتابگردان لیمویی بو داده,,100 g,,,,images/Chavil/Chavil/تخمه_آفتابگردان_لیمویی_بو_داده_100گرم.jpg
+CHA-0038,CHA-0038,product,30,Chavil,Chavil,تخمه آفتابگردان نمکی بو داده,,100 g,,,,images/Chavil/Chavil/تخمه_آفتابگردان_نمکی_بو_داده_100گرم.jpg
+CHA-0039,CHA-0039,product,21,Chavil,Chavil,جو دوسر پرک شده,,450 g,,,,images/Chavil/Chavil/جو_دوسر_پرک_شده_450گرم.jpg
+CHA-0040,CHA-0040,product,21,Chavil,Chavil,جو دوسر پوست کنده,,450 g,,,,images/Chavil/Chavil/جو_دوسر_پوست_کنده_450گرم.jpg
+CHA-0041,CHA-0041,product,22,Chavil,Chavil,جو پرک شده,,450 g,,,,images/Chavil/Chavil/جو_پرک_شده_450گرم.jpg
+CHA-0042,CHA-0042,product,22,Chavil,Chavil,جو پوست کنده,,450 g,,,,images/Chavil/Chavil/جو_پوست_کنده_450گرم.jpg
+CHA-0043,CHA-0043,product,28,Chavil,Chavil,جوش شیرین,,,,سلفون,,images/Chavil/Chavil/جوش_شیرین_سلفون.jpg
+CHA-0044,CHA-0044,product,28,Chavil,Chavil,جوش شیرین,,,,ظرف پت,,images/Chavil/Chavil/جوش_شیرین_پت.jpg
+CHA-0045,CHA-0045,product,28,Chavil,Chavil,جوهر لیمو,,150 g,,ظرف,,images/Chavil/Chavil/جوهر_لیمو_ظرفی_150گرم.jpg
+CHA-0046,CHA-0046,product,30,Chavil,Chavil,حلال مغز بادام درختی,,50 g,,,,images/Chavil/Chavil/حلال_مغز_بادام_درختی_50گرم.jpg
+CHA-0047,CHA-0047,product,30,Chavil,Chavil,حلال مغز بادام زمینی,,100 g,,,,images/Chavil/Chavil/حلال_مغز_بادام_زمینی_100گرم.jpg
+CHA-0048,CHA-0048,product,31,Chavil,Chavil,خاکشیر,,100 g,,ظرف,,images/Chavil/Chavil/خاکشیر_ظرفی_100گرم.jpg
+CHA-0049,CHA-0049,product,28,Chavil,Chavil,خمیر مایه,,,,سلفون,,images/Chavil/Chavil/خمیر_مایه_سلفون.jpg
+CHA-0050,CHA-0050,product,28,Chavil,Chavil,خمیر مایه,,150 g,,ظرف,,images/Chavil/Chavil/خمیر_مایه_ظرفی_150گرم.jpg
+CHA-0051,CHA-0051,product,23,Chavil,Chavil,دارچین,,200 g,,ظرف پت,,images/Chavil/Chavil/دارچین_پت_200گرم.jpg
+CHA-0052,CHA-0052,product,17,Chavil,Chavil,دال عدس,,400 g,,,,images/Chavil/Chavil/دال_عدس_400گرم.jpg
+CHA-0053,CHA-0053,product,17,Chavil,Chavil,دال عدس,,900 g,,,,images/Chavil/Chavil/دال_عدس_900گرم.jpg
+CHA-0054,CHA-0054,product,22,Chavil,Chavil,ذرت دانه,,200 g,,,,images/Chavil/Chavil/ذرت_دانه_200گرم.jpg
+CHA-0055,CHA-0055,product,23,Chavil,Chavil,زردچوبه,,200 g,,ظرف پت,,images/Chavil/Chavil/زردچوبه_پت_200گرم.jpg
+CHA-0056,CHA-0056,product,23,Chavil,Chavil,زردچوبه,,500 g,,ظرف پت,,images/Chavil/Chavil/زردچوبه_پت_500گرم.jpg
+CHA-0057,CHA-0057,product,23,Chavil,Chavil,زردچوبه,,80 g,,ظرف پت,,images/Chavil/Chavil/زردچوبه_پت_80گرم.jpg
+CHA-0058,CHA-0058,product,24,Chavil,Chavil,زرشک,,70 g,,,,images/Chavil/Chavil/زرشک_70گرم.jpg
+CHA-0059,CHA-0059,product,32,Chavil,Chavil,زعفران چویل پک نمایشی بنفش زعفران,,,,,,images/Chavil/Chavil/زعفران_چویل_پک_نمایشی_بنفش_زعفران.jpg
+CHA-0060,CHA-0060,product,32,Chavil,Chavil,زعفران چویل پک نمایشی قرمز زعفران,,,,,,images/Chavil/Chavil/زعفران_چویل_پک_نمایشی_قرمز_زعفران.jpg
+CHA-0061,CHA-0061,product,32,Chavil,Chavil,زعفران چویل پک نمایشی مشکی زعفران,,,,,,images/Chavil/Chavil/زعفران_چویل_پک_نمایشی_مشکی_زعفران.jpg
+CHA-0062,CHA-0062,product,24,Chavil,Chavil,زنجبیل,,,,ظرف پت,,images/Chavil/Chavil/زنجبیل_پت.jpg
+CHA-0063,CHA-0063,product,24,Chavil,Chavil,زیره سبز,,,,سلفون,,images/Chavil/Chavil/زیره_سبز_سلفون.jpg
+CHA-0064,CHA-0064,product,24,Chavil,Chavil,زیره سبز,,100 g,,ظرف,,images/Chavil/Chavil/زیره_سبز_ظرفی_100گرم.jpg
+CHA-0065,CHA-0065,product,24,Chavil,Chavil,زیره سیاه,,,,سلفون,,images/Chavil/Chavil/زیره_سیاه_سلفون.jpg
+CHA-0066,CHA-0066,product,24,Chavil,Chavil,زیره سیاه,,100 g,,ظرف,,images/Chavil/Chavil/زیره_سیاه_ظرفی_100گرم.jpg
+CHA-0067,CHA-0067,product,26,Chavil,Chavil,سبزی آش,,,,,,images/Chavil/Chavil/سبزی_آش.jpg
+CHA-0068,CHA-0068,product,26,Chavil,Chavil,سبزی تره,,,,,,images/Chavil/Chavil/سبزی_تره.jpg
+CHA-0069,CHA-0069,product,27,Chavil,Chavil,سبزی جعفری,,,,,,images/Chavil/Chavil/سبزی_جعفری.jpg
+CHA-0070,CHA-0070,product,27,Chavil,Chavil,سبزی ریحان,,,,,,images/Chavil/Chavil/سبزی_ریحان.jpg
+CHA-0071,CHA-0071,product,27,Chavil,Chavil,سبزی سوپ,,,,,,images/Chavil/Chavil/سبزی_سوپ.jpg
+CHA-0072,CHA-0072,product,27,Chavil,Chavil,سبزی شوید,,,,,,images/Chavil/Chavil/سبزی_شوید.jpg
+CHA-0073,CHA-0073,product,27,Chavil,Chavil,سبزی قرمه,,,,,,images/Chavil/Chavil/سبزی_قرمه.jpg
+CHA-0074,CHA-0074,product,27,Chavil,Chavil,سبزی ماهی,,,,,,images/Chavil/Chavil/سبزی_ماهی.jpg
+CHA-0075,CHA-0075,product,27,Chavil,Chavil,سبزی نعنا,,,,,,images/Chavil/Chavil/سبزی_نعنا.jpg
+CHA-0076,CHA-0076,product,27,Chavil,Chavil,سبزی گشنیز,,,,,,images/Chavil/Chavil/سبزی_گشنیز.jpg
+CHA-0077,CHA-0077,product,25,Chavil,Chavil,سماق قرمز,,,,سلفون,,images/Chavil/Chavil/سماق_قرمز_سلفون.jpg
+CHA-0078,CHA-0078,product,24,Chavil,Chavil,سماق,,,,ظرف پت,,images/Chavil/Chavil/سماق_پت.jpg
+CHA-0079,CHA-0079,product,32,Chavil,Chavil,سوپ نیمه آماده جو با قارچ,,,,,,images/Chavil/Chavil/سوپ_نیمه_آماده_جو_با_قارچ.jpg
+CHA-0080,CHA-0080,product,32,Chavil,Chavil,سوپ نیمه آماده سبزیجات,,,,,,images/Chavil/Chavil/سوپ_نیمه_آماده_سبزیجات.jpg
+CHA-0081,CHA-0081,product,32,Chavil,Chavil,سوپ ورمیشل,,,,,,images/Chavil/Chavil/سوپ_ورمیشل.jpg
+CHA-0082,CHA-0082,product,17,Chavil,Chavil,سویا,,300 g,,,,images/Chavil/Chavil/سویا_300گرم.jpg
+CHA-0083,CHA-0083,product,17,Chavil,Chavil,عدس درشت,,400 g,,,,images/Chavil/Chavil/عدس_درشت_400گرم.jpg
+CHA-0084,CHA-0084,product,17,Chavil,Chavil,عدس درشت,,900 g,,,,images/Chavil/Chavil/عدس_درشت_900گرم.jpg
+CHA-0085,CHA-0085,product,18,Chavil,Chavil,عدس ریز,,400 g,,,,images/Chavil/Chavil/عدس_ریز_400گرم.jpg
+CHA-0086,CHA-0086,product,18,Chavil,Chavil,عدس ریز,,900 g,,,,images/Chavil/Chavil/عدس_ریز_900گرم.jpg
+CHA-0087,CHA-0087,product,31,Chavil,Chavil,غنچه گل محمدی,,20 g,,ظرف,,images/Chavil/Chavil/غنچه_گل_محمدی_ظرفی_20گرم.jpg
+CHA-0088,CHA-0088,product,25,Chavil,Chavil,فلفل سیاه,,,,ظرف پت,,images/Chavil/Chavil/فلفل_سیاه_پت.jpg
+CHA-0089,CHA-0089,product,25,Chavil,Chavil,فلفل قرمز,,,,ظرف پت,"Unmarked cap image. Confirm weight versus the 80 g, 200 g and 500 g jars.",images/Chavil/Chavil/فلفل_قرمز_پت.jpg
+CHA-0090,CHA-0090,product,25,Chavil,Chavil,فلفل قرمز,,200 g,,ظرف پت,,images/Chavil/Chavil/فلفل_قرمز_پت_200گرم.jpg
+CHA-0091,CHA-0091,product,25,Chavil,Chavil,فلفل قرمز,,500 g,,ظرف پت,,images/Chavil/Chavil/فلفل_قرمز_پت_500گرم.jpg
+CHA-0092,CHA-0092,product,25,Chavil,Chavil,فلفل قرمز,,80 g,,ظرف پت,,images/Chavil/Chavil/فلفل_قرمز_پت_80گرم.jpg
+CHA-0093,CHA-0093,product,29,Chavil,Chavil,قند شکسته شده پخته,,400 g,,,,images/Chavil/Chavil/قند_شکسته_شده_پخته_400گرم.jpg
+CHA-0094,CHA-0094,product,29,Chavil,Chavil,قند شکسته شده پخته,,700 g,,,,images/Chavil/Chavil/قند_شکسته_شده_پخته_700گرم.jpg
+CHA-0095,CHA-0095,product,31,Chavil,Chavil,قیسی,,150 g,,,,images/Chavil/Chavil/قیسی_150گرم.jpg
+CHA-0096,CHA-0096,product,18,Chavil,Chavil,لوبیا سفید,,400 g,,,,images/Chavil/Chavil/لوبیا_سفید_400گرم.jpg
+CHA-0097,CHA-0097,product,18,Chavil,Chavil,لوبیا سفید,,900 g,,,,images/Chavil/Chavil/لوبیا_سفید_900گرم.jpg
+CHA-0098,CHA-0098,product,19,Chavil,Chavil,لوبیا قرمز,,400 g,,,,images/Chavil/Chavil/لوبیا_قرمز_400گرم.jpg
+CHA-0099,CHA-0099,product,19,Chavil,Chavil,لوبیا قرمز,,900 g,,,,images/Chavil/Chavil/لوبیا_قرمز_900گرم.jpg
+CHA-0100,CHA-0100,product,19,Chavil,Chavil,لوبیا چشم بلبلی,,400 g,,,,images/Chavil/Chavil/لوبیا_چشم_بلبلی_400گرم.jpg
+CHA-0101,CHA-0101,product,19,Chavil,Chavil,لوبیا چشم بلبلی,,900 g,,,,images/Chavil/Chavil/لوبیا_چشم_بلبلی_900گرم.jpg
+CHA-0102,CHA-0102,product,19,Chavil,Chavil,لوبیا چیتی,,400 g,,,,images/Chavil/Chavil/لوبیا_چیتی_400گرم.jpg
+CHA-0103,CHA-0103,product,19,Chavil,Chavil,لوبیا چیتی,,900 g,,,,images/Chavil/Chavil/لوبیا_چیتی_900گرم.jpg
+CHA-0104,CHA-0104,product,20,Chavil,Chavil,لپه آذرشهری,,400 g,,,,images/Chavil/Chavil/لپه_آذرشهری_400گرم.jpg
+CHA-0105,CHA-0105,product,20,Chavil,Chavil,لپه آذرشهری,,900 g,,,,images/Chavil/Chavil/لپه_آذرشهری_900گرم.jpg
+CHA-0106,CHA-0106,product,25,Chavil,Chavil,لیمو عمانی سفید,,,,بسته,,images/Chavil/Chavil/لیمو_عمانی_سفید_بسته.jpg
+CHA-0107,CHA-0107,product,25,Chavil,Chavil,لیمو عمانی سیاه,,,,بسته,,images/Chavil/Chavil/لیمو_عمانی_سیاه_بسته.jpg
+CHA-0108,CHA-0108,product,20,Chavil,Chavil,ماش,,400 g,,,,images/Chavil/Chavil/ماش_400گرم.jpg
+CHA-0109,CHA-0109,product,20,Chavil,Chavil,ماش,,900 g,,,,images/Chavil/Chavil/ماش_900گرم.jpg
+CHA-0110,CHA-0110,product,31,Chavil,Chavil,مغز گردو,,100 g,,,,images/Chavil/Chavil/مغز_گردو_100گرم.jpg
+CHA-0111,CHA-0111,product,31,Chavil,Chavil,موسیر پرک,,100 g,,ظرف,,images/Chavil/Chavil/موسیر_پرک_ظرفی_100گرم.jpg
+CHA-0112,CHA-0112,product,20,Chavil,Chavil,نخود درشت,,400 g,,,,images/Chavil/Chavil/نخود_درشت_400گرم.jpg
+CHA-0113,CHA-0113,product,20,Chavil,Chavil,نخود درشت,,900 g,,,,images/Chavil/Chavil/نخود_درشت_900گرم.jpg
+CHA-0114,CHA-0114,product,29,Chavil,Chavil,نشاسته گرانول,,,,ظرف پت,,images/Chavil/Chavil/نشاسته_گرانول_پت.jpg
+CHA-0115,CHA-0115,product,29,Chavil,Chavil,نمک تصفیه شده,,500 g,,ظرف پت,,images/Chavil/Chavil/نمک_تصفیه_شده_پت_500گرم.jpg
+CHA-0116,CHA-0116,product,26,Chavil,Chavil,هفت ادویه,,,,ظرف پت,Unmarked cap image. Confirm weight versus the 200 g and 500 g jars.,images/Chavil/Chavil/هفت_ادویه_پت.jpg
+CHA-0117,CHA-0117,product,26,Chavil,Chavil,هفت ادویه,,200 g,,ظرف پت,,images/Chavil/Chavil/هفت_ادویه_پت_200گرم.jpg
+CHA-0118,CHA-0118,product,26,Chavil,Chavil,هفت ادویه,,500 g,,ظرف پت,,images/Chavil/Chavil/هفت_ادویه_پت_500گرم.jpg
+CHA-0119,CHA-0119,product,26,Chavil,Chavil,هل سبز,,,,سلفون,,images/Chavil/Chavil/هل_سبز_سلفون.jpg
+CHA-0120,CHA-0120,product,29,Chavil,Chavil,وانیل شکری,,,,سلفون,,images/Chavil/Chavil/وانیل_شکری_سلفون.jpg
+CHA-0121,CHA-0121,product,29,Chavil,Chavil,وانیل شکری,,,,ظرف پت,,images/Chavil/Chavil/وانیل_شکری_پت.jpg
+CHA-0122,CHA-0122,product,26,Chavil,Chavil,پودر آویشن,,,,سلفون,,images/Chavil/Chavil/پودر_آویشن_سلفون.jpg
+CHA-0123,CHA-0123,product,26,Chavil,Chavil,پودر آویشن,,,,ظرف پت,,images/Chavil/Chavil/پودر_آویشن_پت.jpg
+CHA-0124,CHA-0124,product,29,Chavil,Chavil,پودر بیکینگ وانیلی,,,,ظرف پت,,images/Chavil/Chavil/پودر_بیکینگ_وانیلی_پت.jpg
+CHA-0125,CHA-0125,product,23,Chavil,Chavil,پودر دارچین,,,,سلفون,,images/Chavil/Chavil/پودر_دارچین_سلفون.jpg
+CHA-0126,CHA-0126,product,23,Chavil,Chavil,پودر دارچین,,,,ظرف پت,,images/Chavil/Chavil/پودر_دارچین_پت.jpg
+CHA-0127,CHA-0127,product,23,Chavil,Chavil,پودر زردچوبه,,,,سلفون,,images/Chavil/Chavil/پودر_زردچوبه_سلفون.jpg
+CHA-0128,CHA-0128,product,24,Chavil,Chavil,پودر زنجبیل,,,,سلفون,,images/Chavil/Chavil/پودر_زنجبیل_سلفون.jpg
+DEL-0129,DEL-0129,product,7,Delpazir,Delpazir,سس کچاپ تک نفره (استیک),,,,استیک,,images/Delpazir/Delpazir/01 - سس کچاپ تک نفره (استیک).png
+DEL-0130,DEL-0130,product,9,Delpazir,Delpazir,سس مایونز تک نفره (استیک),,,,استیک,,images/Delpazir/Delpazir/02 - سس مایونز تک نفره (استیک).png
+DEL-0131,DEL-0131,product,13,Delpazir,Delpazir,سس فرانسوی تک نفره (استیک),,,,استیک,,images/Delpazir/Delpazir/03 - سس فرانسوی تک نفره (استیک).png
+DEL-0132,DEL-0132,product,7,Delpazir,Delpazir,سس کچاپ تند تک نفره (استیک),,,,استیک,,images/Delpazir/Delpazir/04 - سس کچاپ تند تک نفره (استیک).png
+DEL-0133,DEL-0133,product,14,Delpazir,Delpazir,سس هزار جزیره تک نفره (ساشه),,,,ساشه,,images/Delpazir/Delpazir/05 - سس هزار جزیره تک نفره (ساشه).png
+DEL-0134,DEL-0134,product,11,Delpazir,Delpazir,سس خردل ملایم تک نفره (ساشه),,,,ساشه,,images/Delpazir/Delpazir/06 - سس خردل ملایم تک نفره (ساشه).png
+DEL-0135,DEL-0135,product,7,Delpazir,Delpazir,سس کچاپ گالن,,,,ظرف عمده,,images/Delpazir/Delpazir/07 - سس کچاپ گالن.png
+DEL-0136,DEL-0136,product,10,Delpazir,Delpazir,سس مایونز گالن,,,,ظرف عمده,,images/Delpazir/Delpazir/08 - سس مایونز گالن.png
+DEL-0137,DEL-0137,product,13,Delpazir,Delpazir,سس فرانسوی گالن,,,,ظرف عمده,,images/Delpazir/Delpazir/09 - سس فرانسوی گالن.png
+DEL-0138,DEL-0138,product,14,Delpazir,Delpazir,سس هزار جزیره گالن,,,,ظرف عمده,,images/Delpazir/Delpazir/10 - سس هزار جزیره گالن.png
+DEL-0139,DEL-0139,product,11,Delpazir,Delpazir,سس خردل گالن,,,,ظرف عمده,,images/Delpazir/Delpazir/11 - سس خردل گالن.png
+DEL-0140,DEL-0140,product,16,Delpazir,Delpazir,رب گوجه فرنگی,,70 g,,ساشه,,images/Delpazir/Delpazir/12 - رب گوجه فرنگی 70 گرمی.png
+DEL-0141,DEL-0141,product,5,Delpazir,Delpazir,کنسرو لوبیا چیتی,,,,قوطی,,images/Delpazir/Delpazir/13 - کنسرو لوبیا چیتی.png
+DEL-0142,DEL-0142,product,6,Delpazir,Delpazir,کنسرو لوبیا چیتی با قارچ,,,,قوطی,,images/Delpazir/Delpazir/14 - کنسرو لوبیا چیتی با قارچ.png
+DEL-0143,DEL-0143,product,5,Delpazir,Delpazir,کنسرو سس ماکارونی با قارچ و سویا,,,,قوطی,,images/Delpazir/Delpazir/15 - کنسرو سس ماکارونی با قارچ و سویا.png
+DEL-0144,DEL-0144,product,5,Delpazir,Delpazir,کنسرو عدسی,,,,قوطی,,images/Delpazir/Delpazir/16 - کنسرو عدسی.png
+DEL-0145,DEL-0145,product,4,Delpazir,Delpazir,کنسرو ذرت شیرین,,,,قوطی,,images/Delpazir/Delpazir/17 - کنسرو ذرت شیرین.png
+DEL-0146,DEL-0146,product,6,Delpazir,Delpazir,کنسرو نخود فرنگی,,,,قوطی,,images/Delpazir/Delpazir/18 - کنسرو نخود فرنگی.png
+DEL-0147,DEL-0147,product,4,Delpazir,Delpazir,کنسرو خوراک بادمجان,,,,قوطی,,images/Delpazir/Delpazir/19 - کنسرو خوراک بادمجان.png
+DEL-0148,DEL-0148,product,6,Delpazir,Delpazir,کنسرو مخلوط سبزیجات,,,,قوطی,,images/Delpazir/Delpazir/20 - کنسرو مخلوط سبزیجات.png
+DEL-0149,DEL-0149,product,6,Delpazir,Delpazir,کنسرو نخود طلایی,,,,قوطی,,images/Delpazir/Delpazir/21 n- کنسرو نخود طلایی.png
+DEL-0150,DEL-0150,product,4,Delpazir,Delpazir,قارچ ورقه ای,,,,قوطی,,images/Delpazir/Delpazir/22 n- قارچ ورقه ای.png
+DEL-0151,DEL-0151,product,14,Delpazir,Delpazir,سس هزار جزیره,,,,بطری,,images/Delpazir/Delpazir/24 im- سس هزار جزیره.png
+DEL-0152,DEL-0152,product,13,Delpazir,Delpazir,سس فرانسوی,,,,بطری,,images/Delpazir/Delpazir/25 im- سس فرانسوی.png
+DEL-0153,DEL-0153,product,15,Delpazir,Delpazir,سس چیلی,,,,بطری,,images/Delpazir/Delpazir/26 - سس چیلی.png
+DEL-0154,DEL-0154,product,12,Delpazir,Delpazir,سس رنچ,,,,بطری,,images/Delpazir/Delpazir/27 - سس رنچ.png
+DEL-0155,DEL-0155,product,15,Delpazir,Delpazir,سس سیر,,,,بطری,,images/Delpazir/Delpazir/28 - سس سیر.png
+DEL-0156,DEL-0156,product,14,Delpazir,Delpazir,سس ماست,,,,بطری,,images/Delpazir/Delpazir/29 - سس ماست - 1.png
+DEL-0157,DEL-0156,same_bytes,14,,,,,,,,,images/Delpazir/Delpazir/29 - سس ماست - 2.png
+DEL-0158,DEL-0158,product,12,Delpazir,Delpazir,سس ایتالیایی,,,,بطری,,images/Delpazir/Delpazir/30 - سس ایتالیایی.png
+DEL-0159,DEL-0159,product,12,Delpazir,Delpazir,سس بالزامیک,,,,بطری,,images/Delpazir/Delpazir/31 - سس بالزامیک.png
+DEL-0160,DEL-0160,product,15,Delpazir,Delpazir,سس چیلی تای,,,,بطری,,images/Delpazir/Delpazir/32 - سس چیلی تای.png
+DEL-0161,DEL-0161,product,15,Delpazir,Delpazir,سس چیلی سیر,,,,بطری,,images/Delpazir/Delpazir/33 - سس چیلی سیر.png
+DEL-0162,DEL-0162,product,15,Delpazir,Delpazir,سس سیر سیاه,,,,بطری,,images/Delpazir/Delpazir/34 - سس سیر سیاه.png
+DEL-0163,DEL-0163,product,9,Delpazir,Delpazir,سس مایونز,,454 g,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/36 - سس مایونز 454 گرمی.png
+DEL-0164,DEL-0164,product,9,Delpazir,Delpazir,سس مایونز,,284 g,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/37 - سس مایونز 284 گرمی.png
+DEL-0165,DEL-0165,product,9,Delpazir,Delpazir,سس مایونز,,964 g,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/38 - سس مایونز 964  گرمی.png
+DEL-0166,DEL-0166,product,9,Delpazir,Delpazir,سس مایونز,,1247 g,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/39 - سس مايونز 1247 گرمي.png
+DEL-0167,DEL-0167,product,9,Delpazir,Delpazir,سس مایونز,,1870 g,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/40 - سس مايونز 1870 گرمي.png
+DEL-0168,DEL-0168,product,10,Delpazir,Delpazir,مایونز موشکی,,400 g,,بطری,,images/Delpazir/Delpazir/41 - مایونز موشکی 400 گرمی.png
+DEL-0169,DEL-0169,product,10,Delpazir,Delpazir,مایودلز,,,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/43 - مایودلز.png
+DEL-0170,DEL-0170,product,8,Delpazir,Delpazir,سس کچاپ موشکی,,454 g,,بطری,,images/Delpazir/Delpazir/45 - سس کچاپ موشکی 454 گرمی.png
+DEL-0171,DEL-0171,product,7,Delpazir,Delpazir,سس کچاپ تند موشکی,,454 g,,بطری,,images/Delpazir/Delpazir/46 - سس کچاپ تند موشکی 454 گرمی.png
+DEL-0172,DEL-0172,product,8,Delpazir,Delpazir,سس کچاپ موشکی,,709 g,,بطری,,images/Delpazir/Delpazir/50 - سس کچاپ موشکی 709 گرمی.png
+DEL-0173,DEL-0173,product,8,Delpazir,Delpazir,کچاپ کتابی معمولی,,510 g,,بطری,,images/Delpazir/Delpazir/51 - کچاپ کتابی 510 گرمی معمولی.png
+DEL-0174,DEL-0174,product,8,Delpazir,Delpazir,کچاپ کتابی معمولی,,709 g,,بطری,,images/Delpazir/Delpazir/53 - کچاپ کتابی 709 گرمی  معمولی.png
+DEL-0175,DEL-0175,product,8,Delpazir,Delpazir,سس کچاپ موشکی,,510 g,,بطری,,images/Delpazir/Delpazir/54 - سس کچاپ موشکی 510 گرمی.png
+DEL-0176,DEL-0176,product,11,Delpazir,Delpazir,سس خردل ملایم,,,,بطری,,images/Delpazir/Delpazir/57 - سس خردل ملایم.png
+DEL-0177,DEL-0177,product,16,Delpazir,Delpazir,سس الویه,,,,ظرف درپیچ‌دار,,images/Delpazir/Delpazir/58 - سس الویه.png
+HYP-0178,HYP-0178,product,42,Hype,Hype,انرژی‌زا ام‌اف‌پی,,,,قوطی، نوار نارنجی,Confirm whether orange-top and green-top MFP are separate sales SKUs,images/Hype/Hype/IMG_5547.WEBP
+HYP-0179,HYP-0179,product,42,Hype,Hype,انرژی‌زا موهیتو,,,,قوطی,Confirm label flavor and volume,images/Hype/Hype/IMG_5548.JPG
+HYP-0180,HYP-0180,product,42,Hype,Hype,انرژی‌زا ای‌ای‌ای,,,,قوطی,"Confirm formula name, volume, and case quantity",images/Hype/Hype/IMG_5549.JPG
+HYP-0181,HYP-0181,product,42,Hype,Hype,انرژی‌زا ام‌اف‌پی,,,,قوطی، نوار آبی,Confirm the blue-band can variant name and volume,images/Hype/Hype/IMG_5550.WEBP
+HYP-0182,HYP-0184,alternate_view,42,,,,,,,,,images/Hype/Hype/IMG_5552.WEBP
+HYP-0183,,brand_artwork,,,,,,,,,,images/Hype/Hype/pdf_286.png
+HYP-0184,HYP-0184,product,42,Hype,Hype,انرژی‌زا ام‌اف‌پی,,,,قوطی، نوار سبز,,images/Hype/Hype/pdf_288.png
+HYP-0185,HYP-0185,product,42,Hype,Hype,انرژی‌زا ام‌اف‌پی,,,,بطری,Bottle volume and exact formula unavailable,images/Hype/Hype/pdf_293.png
+IST-0186,IST-0186,product,33,ISTAK,ISTAK,سیب,سیب,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Apple.png
+IST-0187,IST-0187,product,33,ISTAK,ISTAK,آلبالو,آلبالو,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Cherry.png
+IST-0188,IST-0188,product,33,ISTAK,ISTAK,انگور,انگور,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Grape.png
+IST-0189,IST-0189,product,33,ISTAK,ISTAK,لیموناد,لیموناد,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Lemonade.png
+IST-0190,IST-0190,product,33,ISTAK,ISTAK,انبه و پشن‌فروت,انبه و پشن‌فروت,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Mango-Passionfruit.png
+IST-0191,IST-0191,product,33,ISTAK,ISTAK,پرتقال,پرتقال,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Orange.png
+IST-0192,IST-0192,product,33,ISTAK,ISTAK,هلو,هلو,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Peach.png
+IST-0193,IST-0193,product,33,ISTAK,ISTAK,آناناس,آناناس,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Carbonated-Drink_Glass-Bottle_Pineapple.png
+IST-0194,,brand_artwork,,,,,,,,,,images/ISTAK/ISTAK/ISTAK_Logo-Badge.png
+IST-0195,IST-0195,product,34,ISTAK,ISTAK,سیب,سیب,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Apple.png
+IST-0196,IST-0196,product,34,ISTAK,ISTAK,لیمو و نعناع,لیمو و نعناع,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Lemon-Mint.png
+IST-0197,IST-0197,product,34,ISTAK,ISTAK,لیمو,لیمو,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Lemon.png
+IST-0198,IST-0198,product,34,ISTAK,ISTAK,مالت ساده,مالت ساده,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Malt-Plain.png
+IST-0199,IST-0199,product,34,ISTAK,ISTAK,هلو,هلو,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Peach.png
+IST-0200,IST-0200,product,34,ISTAK,ISTAK,انار,انار,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Pomegranate.png
+IST-0201,IST-0201,product,34,ISTAK,ISTAK,استوایی,استوایی,,,قوطی,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Can_Tropical.png
+IST-0202,IST-0202,product,35,ISTAK,ISTAK,سیب,سیب,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Apple.png
+IST-0203,IST-0203,product,36,ISTAK,ISTAK,نارگیل,نارگیل,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Coconut.png
+IST-0204,IST-0204,product,35,ISTAK,ISTAK,قهوه,قهوه,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Coffee.png
+IST-0205,IST-0205,product,36,ISTAK,ISTAK,لیمو و نعناع,لیمو و نعناع,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Lemon-Mint.png
+IST-0206,IST-0206,product,35,ISTAK,ISTAK,لیمو,لیمو,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Lemon.png
+IST-0207,IST-0207,product,36,ISTAK,ISTAK,مالت ساده,مالت ساده,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Malt-Plain.png
+IST-0208,IST-0208,product,35,ISTAK,ISTAK,انبه,انبه,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Mango.png
+IST-0209,IST-0209,product,36,ISTAK,ISTAK,هلو,هلو,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Peach.png
+IST-0210,IST-0210,product,35,ISTAK,ISTAK,آناناس,آناناس,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Pineapple.png
+IST-0211,IST-0211,product,35,ISTAK,ISTAK,انار,انار,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Pomegranate.png
+IST-0212,IST-0212,product,35,ISTAK,ISTAK,توت‌فرنگی,توت‌فرنگی,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Strawberry.png
+IST-0213,IST-0213,product,35,ISTAK,ISTAK,استوایی,استوایی,,,بطری شیشه‌ای,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_Glass-Bottle_Tropical.png
+IST-0214,IST-0214,product,36,ISTAK,ISTAK,سیب,سیب,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Apple.png
+IST-0215,IST-0215,product,37,ISTAK,ISTAK,لیمو,لیمو,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Lemon.png
+IST-0216,IST-0216,product,37,ISTAK,ISTAK,مالت ساده,مالت ساده,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Malt-Plain.png
+IST-0217,IST-0217,product,37,ISTAK,ISTAK,هلو,هلو,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Peach.png
+IST-0218,IST-0218,product,36,ISTAK,ISTAK,آناناس,آناناس,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Pineapple.png
+IST-0219,IST-0219,product,36,ISTAK,ISTAK,انار,انار,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Pomegranate.png
+IST-0220,IST-0220,product,36,ISTAK,ISTAK,استوایی,استوایی,,,بطری پت,,images/ISTAK/ISTAK/ISTAK_Malt-Beverage_PET_Tropical.png
+IST-0221,,assortment_image,,,,,,,,,,images/ISTAK/ISTAK/ISTAK_Product-Range_Group-Shot.png
+IST-0222,IST-0222,product,37,ISTAK,ISTAK,نوشیدنی سیب,سیب,,,بطری,,images/ISTAK/ISTAK/pdf_057.png
+IST-0223,IST-0223,product,37,ISTAK,ISTAK,نوشیدنی هلو,هلو,,,بطری,,images/ISTAK/ISTAK/pdf_058.png
+IST-0224,IST-0224,product,37,ISTAK,ISTAK,نوشیدنی آلبالو,آلبالو,,,بطری,,images/ISTAK/ISTAK/pdf_059.png
+IST-0225,IST-0225,product,37,ISTAK,ISTAK,نوشیدنی انبه,انبه,,,بطری,,images/ISTAK/ISTAK/pdf_060.png
+IST-0226,IST-0226,product,37,ISTAK,ISTAK,نوشیدنی پرتقال,پرتقال,,,بطری,,images/ISTAK/ISTAK/pdf_061.png
+KAD-0227,KAD-0227,product,43,Kadbanooye Shargh,Black Royal,نوشابه انرژی‌زا,,,500 mL,قوطی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/01 - نوشابه انرژی زا 500 میلی بلک رویال.jpg
+KAD-0228,KAD-0228,product,47,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی آلوئه ورا,آلوئه ورا,,,بطری,Aloe package appears in three different sizes. Confirm exact label brand and net volumes,images/Kadbanooye_Shargh/Kadbanooye_Shargh/01 - نوشیدنی آلوئه ورا.jpg
+KAD-0229,KAD-0229,product,48,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای پرتقال,پرتقال,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/01 - نوشیدنی میوه ای پرتقال.jpg
+KAD-0230,KAD-0230,product,49,Kadbanooye Shargh,Miscaf,کافی‌میکس کلاسیک ۳ در ۱,,,,۵۰ عددی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/01 - کافی میکس 3در1 میسکاف (50 عددی).jpg
+KAD-0231,KAD-0231,product,51,Kadbanooye Shargh,Good Bye,کاپوچینو,,,,جعبه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/01 - کاپوچینو گودبای.jpg
+KAD-0232,KAD-0232,product,43,Kadbanooye Shargh,Black Royal,نوشابه انرژی‌زا,,,250 mL,قوطی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/02 - نوشابه انرژی زا 250 میلی بلک رویال.jpg
+KAD-0233,KAD-0233,product,47,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی آلوئه ورا,آلوئه ورا,,,بطری,Aloe package appears in three different sizes. Confirm exact label brand and net volumes,images/Kadbanooye_Shargh/Kadbanooye_Shargh/02 - نوشیدنی آلوئه ورا.jpg
+KAD-0234,KAD-0234,product,48,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای پرتقال و هویج,پرتقال و هویج,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/02 - نوشیدنی میوه ای پرتقال و هویج.jpg
+KAD-0235,KAD-0235,product,49,Kadbanooye Shargh,Miscaf,کافی‌میکس کلاسیک ۳ در ۱,,,,۲۰ عددی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/02 - کافی میکس 3در1 میسکاف (20 عددی).jpg
+KAD-0236,KAD-0236,product,47,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی آلوئه ورا,آلوئه ورا,,,بطری,Aloe package appears in three different sizes. Confirm exact label brand and net volumes,images/Kadbanooye_Shargh/Kadbanooye_Shargh/03 - نوشیدنی آلوئه ورا.jpg
+KAD-0237,KAD-0237,product,48,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای انبه,انبه,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/03 - نوشیدنی میوه ای انبه.jpg
+KAD-0238,KAD-0238,product,44,Kadbanooye Shargh,Black Royal,نوشیدنی ویتامین سی,,,,بطری شیشه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/03 - نوشیدنی ویتامین سی بلک رویال.jpg
+KAD-0239,KAD-0239,product,50,Kadbanooye Shargh,Miscaf,هات چاکلت,,,,جعبه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/03 - هات چاکلت میسکاف.jpg
+KAD-0240,KAD-0240,product,48,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای هلو,هلو,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/04 - نوشیدنی میوه ای هلو.jpg
+KAD-0241,KAD-0241,product,44,Kadbanooye Shargh,Black Royal,نوشیدنی ویتامین سی,,,,بطری شیشه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/04 - نوشیدنی ویتامین سی بلک رویال.jpg
+KAD-0242,KAD-0242,product,49,Kadbanooye Shargh,Miscaf,کاپوچینو,,,,جعبه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/04 - کاپوچینو میسکاف.jpg
+KAD-0243,KAD-0243,product,43,Kadbanooye Shargh,Black Royal,نوشابه انرژی‌زا,,,1 L,بطری,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/05 - نوشابه انرژی زا 1 لیتری بلک رویال.jpg
+KAD-0244,KAD-0244,product,48,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای انار,انار,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/05 - نوشیدنی میوه ای انار.jpg
+KAD-0245,KAD-0245,product,50,Kadbanooye Shargh,Miscaf,چای ماسالا,,,,جعبه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/05 - چای ماسالا میسکاف.jpg
+KAD-0246,KAD-0246,product,50,Kadbanooye Shargh,Miscaf,قهوه گلد,,,,پاکتی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/06 - قهوه گلد میسکاف.jpg
+KAD-0247,KAD-0247,product,43,Kadbanooye Shargh,Black Royal,نوشابه انرژی‌زا,,,500 mL,بطری,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/06 - نوشابه انرژی زا 500 میلی بلک رویال.jpg
+KAD-0248,KAD-0248,product,47,Kadbanooye Shargh,Kadbanooye Shargh,نوشیدنی میوه ای آلبالو,آلبالو,,,بطری,Small front mark requires brand transcription; product and flavor verified from supplied filename,images/Kadbanooye_Shargh/Kadbanooye_Shargh/06 - نوشیدنی میوه ای آلبالو.jpg
+KAD-0249,KAD-0249,product,50,Kadbanooye Shargh,Miscaf,قهوه اسپرسو فوری,,,,پاکتی,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/07 - اسپرسو میسکاف.jpg
+KAD-0250,KAD-0250,product,44,Kadbanooye Shargh,Black Royal,نوشیدنی ویتامین سی,,,,بطری زرد,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/07 - نوشیدنی ویتامین سی بلک رویال.jpg
+KAD-0251,KAD-0251,product,49,Kadbanooye Shargh,Miscaf,کافی‌میکس کلاسیک ۳ در ۱,,,,پاکتی,Confirm carton or pouch count and its relationship to the labeled Classic formats,images/Kadbanooye_Shargh/Kadbanooye_Shargh/08 - کافی میکس 3در1 میسکاف.jpg
+KAD-0252,KAD-0252,product,50,Kadbanooye Shargh,Miscaf,هات چاکلت,,,,پاکتی,Confirm pouch count and its relationship to the horizontal Hot Chocolate pack,images/Kadbanooye_Shargh/Kadbanooye_Shargh/09 - هات چاکلت میسکاف.jpg
+KAD-0253,KAD-0253,product,49,Kadbanooye Shargh,Miscaf,کاپوچینو,,,,پاکتی,Confirm pouch count and its relationship to the horizontal Cappuccino pack,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10 - کاپوچینو میسکاف.jpg
+KAD-0254,KAD-0254,product,46,Kadbanooye Shargh,Royal,سودا گازدار,,,,بطری,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10102267-1 2.png
+KAD-0255,KAD-0255,product,45,Kadbanooye Shargh,Royal,رویال پانچ,,,,بطری شیشه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10102270-1 2.png
+KAD-0256,KAD-0256,product,45,Kadbanooye Shargh,Royal,انگور شیراز,,,,بطری شیشه‌ای,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10102271-1 2.png
+KAD-0257,KAD-0257,product,45,Kadbanooye Shargh,Royal,رویال پانچ,,,,بطری پت,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10102272-1 2.png
+KAD-0258,KAD-0258,product,45,Kadbanooye Shargh,Royal,انگور شیراز,,,,بطری پت,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/10102273-1 2.png
+KAD-0259,KAD-0259,product,50,Kadbanooye Shargh,Miscaf,چای ماسالا,,,,پاکتی,Confirm pouch count and its relationship to the horizontal Masala pack,images/Kadbanooye_Shargh/Kadbanooye_Shargh/11 - چای ماسالا میسکاف.jpg
+KAD-0260,KAD-0260,product,46,Kadbanooye Shargh,Royal,نوشیدنی گازدار لیموناد,,,,بطری,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/412053-1 2.png
+KAD-0261,KAD-0261,product,46,Kadbanooye Shargh,Royal,سودا گازدار,,,,بطری شیاردار,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/pdf_097.png
+KAD-0262,KAD-0262,product,46,Kadbanooye Shargh,Royal,نوشیدنی گازدار قهوه,,,,بطری شیاردار,,images/Kadbanooye_Shargh/Kadbanooye_Shargh/pdf_098.png
