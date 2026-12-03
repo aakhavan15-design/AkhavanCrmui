@@ -14,13 +14,25 @@
         "preview.jpg": "dbf62d49cb69f098601f342848eef654f25ccca47a8e86ed5613e049f970327e"
       },
       "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
+      "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record.",
+      "verified_remote_commit": "9c01d0fdf5078bf24e7be19c5baf63a0f49a2698"
+    },
+    "2": {
+      "folder": "01_Introduction/P02",
+      "products": [],
+      "outputs": {
+        "layout.svg": "fd1a2cd0e7f08852c5a2ea483bd3dcdfc0a5549635371b7354ff9d1d17b0b5c1",
+        "page.jpg": "f58282ad9858890ebfa02dfe8d930b50fbdc44d587dd0b5df60e22094e6d1068",
+        "page.pdf": "28f909104dadfefebdff25e9a471857752f28e5f02d182b5628c857a48fbc314",
+        "preview.jpg": "d7ea5e47a369fd71a3e0532ec82ae59da6e9fa0c8616472da1b55151e3497d89"
+      },
+      "quality": "PDF dimensions, bleed, preview, and source artwork checked. Press approval pending.",
       "remote_verification": "Resolve the commit introducing this page on the production branch. Verify output hashes against this record."
     }
   },
-  "most_recent_page": 1,
+  "most_recent_page": 2,
   "in_design": [],
   "remaining_pages": [
-    2,
     3,
     4,
     5,
@@ -64,12 +76,12 @@
     43,
     44
   ],
-  "current_supplier": "00_Cover",
-  "previous_verified_head": "6ca317622eedf7ee0a13533bc6e7681483b8d6b4",
+  "current_supplier": "01_Introduction",
+  "previous_verified_head": "9c01d0fdf5078bf24e7be19c5baf63a0f49a2698",
   "commit_push_status": "Atomic page checkpoint; authoritative only when this file is read on the named remote branch.",
-  "next_step": "Design and verify page 2",
+  "next_step": "Design and verify page 3",
   "resources_pending": [
     "Independent PDF/X and printer clearance",
-    "Public-use status of additional separately recovered supplier archives pending confirmation"
+    "Owner approved public publication of designed pages using supplementary supplier images"
   ]
 }
