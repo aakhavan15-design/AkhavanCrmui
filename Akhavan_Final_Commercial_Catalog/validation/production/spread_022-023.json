@@ -1,0 +1,228 @@
+{
+  "key": "180a0d877dadc5773e994e9accbdd4a2fd02d6d8d42d9eb25f3e3d863569fd73",
+  "spread": "022-023",
+  "rgb_sha256": "50eb7accefd6cbc919bf0ba8e85e1ef0b3b7656e595be03e487eb6f5c569d265",
+  "cmyk_sha256": "5e13e16bd3490a8261c713d123d4736cf77df54feab7da6f212f59210075a5a3",
+  "layout": [
+    {
+      "page": 22,
+      "brand": "Chavil",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 58.659,
+        "image_metrics": {
+          "white_fraction": 0.3694,
+          "saliency_center": [
+            0.4838,
+            0.5286
+          ],
+          "contrast": 58.874,
+          "detail": 11.592,
+          "dominant_saturation": 119.2
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "02-grains",
+        "03-spices"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0041",
+            "ppi": 1138.92,
+            "mode": "photograph",
+            "source_sha256": "2f43895f731da08c7f3756bf382885d52a42f68ef287ae9352fa5df7a36793f4"
+          },
+          {
+            "id": "CHA-0042",
+            "ppi": 1133.91,
+            "mode": "photograph",
+            "source_sha256": "cae40d7b8d163e60856320ffadcd47fd590eb8505159322a6cfb5a380e26be0b"
+          },
+          {
+            "id": "CHA-0054",
+            "ppi": 1133.07,
+            "mode": "photograph",
+            "source_sha256": "f7b8d7edcb35a03e06f7b4c2051c4c7a9acc054c01169025aeab776c488dc341"
+          },
+          {
+            "id": "CHA-0027",
+            "ppi": 875.05,
+            "mode": "photograph",
+            "source_sha256": "390b5e8e0586766ec7737b0a8516b117c27a75d191c87b0749c1b0dd504021fe"
+          },
+          {
+            "id": "CHA-0028",
+            "ppi": 1066.17,
+            "mode": "photograph",
+            "source_sha256": "6c1924f63db6ddc8743f32e5d27bc744cc8e3f4cbf434695f46622f64bc3784c"
+          },
+          {
+            "id": "CHA-0029",
+            "ppi": 949.53,
+            "mode": "photograph",
+            "source_sha256": "16866e3c3488e674238b82c2be214650570959807cc5a3984be713ea110ec52a"
+          },
+          {
+            "id": "CHA-0030",
+            "ppi": 945.2,
+            "mode": "photograph",
+            "source_sha256": "0cdfcc95236a8c0fac126eb6a627de88cba8204be60e8db9774fd3f05e0e9417"
+          },
+          {
+            "id": "CHA-0031",
+            "ppi": 945.2,
+            "mode": "photograph",
+            "source_sha256": "e199f6f2a00cd365506e41ad856cb45861b40342cfb616289d9772daddae4874"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 2,
+      "asset_ids": [
+        "CHA-0041",
+        "CHA-0042",
+        "CHA-0054",
+        "CHA-0027",
+        "CHA-0028",
+        "CHA-0029",
+        "CHA-0030",
+        "CHA-0031"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6754,
+        "saliency_center": [
+          0.5121,
+          0.5832
+        ],
+        "contrast": 51.242,
+        "detail": 10.139,
+        "dominant_saturation": 27.0
+      }
+    },
+    {
+      "page": 23,
+      "brand": "Chavil",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 59.341,
+        "image_metrics": {
+          "white_fraction": 0.3279,
+          "saliency_center": [
+            0.4623,
+            0.4643
+          ],
+          "contrast": 63.775,
+          "detail": 13.822,
+          "dominant_saturation": 178.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "03-spices"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0125",
+            "ppi": 875.55,
+            "mode": "photograph",
+            "source_sha256": "7724dae962ef9653bd114abc0956d2270d2c272fac7053ff2fc875e252b55f10"
+          },
+          {
+            "id": "CHA-0126",
+            "ppi": 874.06,
+            "mode": "photograph",
+            "source_sha256": "915a60c577eefc6ea82a0dce441ef6c586a778dae36e48cf0f3d382d050838d6"
+          },
+          {
+            "id": "CHA-0051",
+            "ppi": 875.05,
+            "mode": "photograph",
+            "source_sha256": "231a8bc51f00c3d2b2c8e497ba262486c3a42bef3afd84084dcd8bbafde79a19"
+          },
+          {
+            "id": "CHA-0127",
+            "ppi": 1058.65,
+            "mode": "photograph",
+            "source_sha256": "24fabd77db52801b909ae5ae8b5f782819e1db726f417c4b2ca6515c81142352"
+          },
+          {
+            "id": "CHA-0055",
+            "ppi": 948.99,
+            "mode": "photograph",
+            "source_sha256": "6364d94ec184db33c174dbac93366f7c7f775218fe97f989e96ea5f987776b05"
+          },
+          {
+            "id": "CHA-0056",
+            "ppi": 949.53,
+            "mode": "photograph",
+            "source_sha256": "f3a97fa82895ae657b63d85415682327e42b084f72388efaf71f4e4b6151e7be"
+          },
+          {
+            "id": "CHA-0057",
+            "ppi": 947.91,
+            "mode": "photograph",
+            "source_sha256": "c065cc92be4462c3a2192bb50320745432c9abad2bf0c6038246a274a875a550"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 4,
+      "asset_ids": [
+        "CHA-0125",
+        "CHA-0126",
+        "CHA-0051",
+        "CHA-0127",
+        "CHA-0055",
+        "CHA-0056",
+        "CHA-0057"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6568,
+        "saliency_center": [
+          0.4614,
+          0.5527
+        ],
+        "contrast": 56.327,
+        "detail": 11.156,
+        "dominant_saturation": 65.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 15
+}

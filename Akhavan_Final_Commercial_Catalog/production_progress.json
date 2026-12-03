@@ -2,7 +2,7 @@
   "opening_status": "rendered, visually inspected, CMYK structurally screened",
   "print_release": "requires complete edition and printer approval",
   "product_pages_planned": 48,
-  "product_pages_screened": 18,
+  "product_pages_screened": 20,
   "pages": [
     {
       "page": 4,
@@ -221,7 +221,7 @@
         "CHA-0030",
         "CHA-0031"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 23,
@@ -235,7 +235,7 @@
         "CHA-0057",
         "CHA-0127"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 24,
