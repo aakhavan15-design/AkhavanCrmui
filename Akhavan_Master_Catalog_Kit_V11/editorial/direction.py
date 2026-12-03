@@ -29,9 +29,9 @@ class Direction:
     heroes: tuple
     materials: tuple
     typography: str = "Persian-led hierarchy, bilingual captions, K100 text"
-    depth: str = "Grounded foreground against localized washes"
+    depth: str = "Shared contact surfaces and layered photographic set pieces"
     shadow: str = "Restrained directional contact"
-    continuity: str = "Shared hue and separated safe edges"
+    continuity: str = "Shared surface, light direction and binding-safe subjects"
     substrate: str = "white"
 
     def record(self):

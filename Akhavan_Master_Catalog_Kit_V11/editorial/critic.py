@@ -33,7 +33,7 @@ def estimate(image, candidate, proof, strategy_memory):
     if m["white_fraction"]>.79:
         findings.append("Very sparse tonal coverage. Explore larger staging context or improved native photos.")
     if m["contrast"]<17:
-        findings.append("Weak visual contrast. Compare a stronger localized field or a higher-contrast source.")
+        findings.append("Weak visual contrast. Compare directional light and material separation in the source photography.")
     if abs(x-.5)>.22:
         findings.append("Visual mass is pushed to one side. Test the alternate reading direction.")
     return {"rank":round(result,3),"image_metrics":m,"findings":findings,

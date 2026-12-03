@@ -1,10 +1,9 @@
-"""Plan, render, reconcile and progressively publish the commercial assortment."""
+"""Render an isolated historical assortment preview."""
 import argparse
 import html
 import json
 import math
 import os
-import subprocess
 import sys
 import tempfile
 from functools import lru_cache
@@ -29,7 +28,6 @@ from preflight import inspect
 from source.record_classification import BRANDS,FAMILIES
 import dense_layout
 
-BRANCH="akhavan-final-commercial-catalog"
 MM=72/25.4
 Q=html.escape
 CSS=book.CSS+"""
@@ -105,7 +103,7 @@ def read_edition(manifest):
     return spec,items
 
 
-def route_brand(group,capacity):
+def route_brand(group,capacity,dense=False):
     variants=defaultdict(list)
     for p in group:
         variants[p["family"],p["product_type"]].append(p)
@@ -122,8 +120,8 @@ def route_brand(group,capacity):
             if len(part)>capacity:
                 break
             native=minimum_height(part)
-            if not (dense_layout.candidates(part,141.5,native) or
-                    solver.candidates(part,direction.plan(part),budget=1,width=141.5,min_mm=native)):
+            if not (solver.candidates(part,direction.plan(part),budget=1,width=141.5,min_mm=native) or
+                    (dense and dense_layout.candidates(part,141.5,native))):
                 continue
             n,p,tail=visit(stop+1)
             families=len({x["family"] for x in part})
@@ -135,7 +133,7 @@ def route_brand(group,capacity):
     return visit(0)[2]
 
 
-def plan_pages(items,restore=()):
+def plan_pages(items,restore=(),dense=False):
     priority=("Delpazir","Chavil","ISTAK","Antares","Hype","Black Royal","Royal","Kadbanooye Shargh","Miscaf","Good Bye")
     lookup={p["id"]:p for p in items}
     pages=[tuple(lookup[sku] for sku in row["items"]) for row in restore]
@@ -148,7 +146,7 @@ def plan_pages(items,restore=()):
         if not by.get(brand):
             continue
         capacity=8 if brand in {"Chavil","Delpazir","ISTAK"} else 6
-        batches=route_brand(by[brand],capacity)
+        batches=route_brand(by[brand],capacity,dense)
         if not batches:
             raise ValueError(f"{brand}: no validated page partition")
         pages.extend(batches)
@@ -165,13 +163,14 @@ def plan_pages(items,restore=()):
     return pages,sections
 
 
-def candidates(group,brief,props,side,no,budget,memory):
+def candidates(group,brief,props,side,no,budget,memory,allow_dense=False):
     native=minimum_height(group)
     try:
         balanced=book.choose(group,brief,props,side,19+no*231,budget,141.5,tuple(memory[-8:]),native)
     except ValueError:
         balanced=[]
-    for dense in dense_layout.candidates(group,141.5,native,side=="right")[:3]:
+    dense_options=dense_layout.candidates(group,141.5,native,side=="right") if allow_dense else []
+    for dense in dense_options[:3]:
         preview,info=staging.stage(dense,group,brief,props,side,92)
         balanced.append((dense,critic.estimate(preview,dense,info,tuple(memory[-8:]))))
     if not balanced:
@@ -189,25 +188,13 @@ def review_spread(rgb,page_numbers,path):
         out.save(path,garbage=4,deflate=True)
 
 
-def publish(paths,message):
-    relative=[str(p.relative_to(REPO)) for p in paths]
-    subprocess.run(["git","-C",str(REPO),"add","--",*relative],check=True)
-    result=subprocess.run(["git","-C",str(REPO),"diff","--cached","--quiet"])
-    if result.returncode==1:
-        subprocess.run(["git","-C",str(REPO),"-c","commit.gpgsign=false","commit","-m",message],check=True)
-    subprocess.run(["git","-C",str(REPO),"-c","credential.helper=","-c",
-                    "credential.helper=!gh auth git-credential","push","--porcelain",
-                    "origin",f"HEAD:refs/heads/{BRANCH}"],check=True,
-                   env={**os.environ,"GIT_TERMINAL_PROMPT":"0"})
-
-
 def report_progress(sequence,record_dir):
     records={}
     for file in record_dir.glob("spread_*.json"):
         data=json.loads(file.read_text())
         for part in data["layout"]:
             records[part["page"]]=data["structural_preflight"]
-    target=HERE/"production_progress.json"
+    target=record_dir.parent/"production_progress.json"
     write_json(target,{"opening_status":"rendered, visually inspected, CMYK structurally screened",
                       "print_release":"requires complete edition and printer approval",
                       "product_pages_planned":len(sequence),"product_pages_screened":len(records),
@@ -215,27 +202,29 @@ def report_progress(sequence,record_dir):
     return target
 
 
-def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
+def run(manifest,work,chromium,budget,limit,refresh=(),allow_dense=False):
     spec,items=read_edition(manifest)
     current=HERE/"source/assortment_page_plan.json"
     existing=HERE/"validation/production"
     done_ids={page["page"] for result in existing.glob("spread_*.json")
               for page in json.loads(result.read_text())["layout"]}
     restore=[row for row in json.loads(current.read_text())["pages"] if row["page"] in done_ids] if current.exists() else []
-    pages,sections=plan_pages(items,restore)
+    pages,sections=plan_pages(items,restore,allow_dense)
     sequence=[{"page":i+4,"brand":group[0]["brand"],"items":[p["id"] for p in group]} for i,group in enumerate(pages)]
-    plan=HERE/"source/assortment_page_plan.json"
+    work.mkdir(parents=True,exist_ok=True)
+    plan=work/"assortment_page_plan.json"
     write_json(plan,{"pages":sequence,"sections":sections,"rtl_first_spread":[2,3],
                      "product_pages_start":4,"last_page":len(pages)+4})
     props=assets.asset_library(Path(spec["props"]))
     work.mkdir(parents=True,exist_ok=True)
     drawings=work/"plates"
     drawings.mkdir(exist_ok=True)
-    spreads=HERE/"proofs"/"spreads"
+    spreads=work/"spreads"
     spreads.mkdir(exist_ok=True)
-    record_dir=HERE/"validation"/"production"
+    record_dir=work/"validation"
     record_dir.mkdir(exist_ok=True)
     logos={k:cache_image(KIT/"assets"/f"ak_{k}_br.png",drawings,False) for k in ("fa","en","mark")}
+    (work/"pages").mkdir(exist_ok=True)
     memory=[]
     for start in range(0,len(pages),2):
         chunk=pages[start:start+2]
@@ -250,7 +239,7 @@ def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
             continue
         rgb=work/f"spread_{block}_RGB.pdf"
         cmyk=work/f"spread_{block}_CMYK.pdf"
-        tag=assets.cache_id([[p["digest"] for p in group] for group in chunk]+[sequence[start:start+2],budget])
+        tag=assets.cache_id([[p["digest"] for p in group] for group in chunk]+[sequence[start:start+2],budget,allow_dense,"white-staging-v1"])
         if checkpoint.is_file() and rgb.is_file() and cmyk.is_file():
             observed=json.loads(checkpoint.read_text())
             if observed.get("key")==tag and observed["rgb_sha256"]==inventory.hash_file(rgb):
@@ -262,7 +251,7 @@ def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
         for group,no in zip(chunk,nums):
             brief=direction.plan(group)
             side="right" if no%2==0 else "left"
-            ranked=candidates(group,brief,props,side,no,budget,memory)
+            ranked=candidates(group,brief,props,side,no,budget,memory,allow_dense)
             results.append((group,no,side,brief,ranked))
         if len(results)==2:
             def pairing(a,b):
@@ -302,7 +291,7 @@ def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
             raise ValueError(f"Spread {block} failed: {lint['errors']}")
         produced=[]
         for i,no in enumerate(nums):
-            file=HERE/"pages"/f"{no:03d}_assortment_CMYK.pdf"
+            file=work/"pages"/f"{no:03d}_assortment_CMYK.pdf"
             with pikepdf.open(cmyk) as single:
                 for j in reversed(range(len(single.pages))):
                     if j!=i:
@@ -315,12 +304,8 @@ def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
         write_json(checkpoint,{"key":tag,"spread":block,"rgb_sha256":inventory.hash_file(rgb),
                    "cmyk_sha256":inventory.hash_file(cmyk),"layout":records,"structural_preflight":lint["status"],
                    "verified_products":sum(len(r["asset_ids"]) for r in records)})
-        progress=report_progress(sequence,record_dir)
+        report_progress(sequence,record_dir)
         print("Completed spread",block,"with",sum(len(p) for p in chunk),"product records",flush=True)
-        if should_publish:
-            publish([*produced,checkpoint,plan,progress,Path(__file__),HERE/"source/archive_reconciliation.json",
-                     HERE/"validation/archive_intake_summary.json",HERE/"source/record_classification.py",
-                     HERE/"reconcile.py",HERE/"dense_layout.py"],f"Deliver Akhavan commercial spread {block}")
 
 
 if __name__=="__main__":
@@ -329,8 +314,11 @@ if __name__=="__main__":
     p.add_argument("work",type=Path)
     p.add_argument("--chromium")
     p.add_argument("--budget",type=int,default=6)
-    p.add_argument("--publish",action="store_true")
     p.add_argument("--limit",type=int)
     p.add_argument("--refresh",nargs="+",type=int,default=[])
+    p.add_argument("--legacy-preview",action="store_true",help="Reproduce historical assortment planning, for review only")
+    p.add_argument("--allow-dense",action="store_true",help="Opt into dense candidates in legacy review mode")
     a=p.parse_args()
-    run(a.manifest.resolve(),a.work.resolve(),a.chromium,a.budget,a.publish,a.limit,a.refresh)
+    if not a.legacy_preview:
+        p.error("For active production use the canonical creative workflow. Legacy planning is preview-only.")
+    run(a.manifest.resolve(),a.work.resolve(),a.chromium,a.budget,a.limit,a.refresh,a.allow_dense)
