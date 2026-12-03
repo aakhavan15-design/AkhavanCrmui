@@ -2,7 +2,7 @@
   "opening_status": "rendered, visually inspected, CMYK structurally screened",
   "print_release": "requires complete edition and printer approval",
   "product_pages_planned": 48,
-  "product_pages_screened": 42,
+  "product_pages_screened": 44,
   "pages": [
     {
       "page": 4,
@@ -538,7 +538,7 @@
         "KAD-0262",
         "KAD-0260"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 47,
@@ -549,7 +549,7 @@
         "KAD-0236",
         "KAD-0248"
       ],
-      "status": "pending"
+      "status": "PASSED_STRUCTURAL_PREFLIGHT"
     },
     {
       "page": 48,

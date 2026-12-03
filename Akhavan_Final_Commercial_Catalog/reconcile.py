@@ -44,13 +44,12 @@ def production(root,compiled,previous):
             method="V11 reviewed asset retained"
         else:
             path=compiled/"mattes"/f"{code}.png"
-            if p["brand"]!="ISTAK":
-                # Supplier-created fruit staging stays intact. Only trim connected studio whites.
-                info=white_matte(original,path,single_opaque_pouch=p["brand"]=="Chavil" and p["family"]=="01-beans")
-                if info:
-                    selected=path
-                    p.update(label_box=info["label_box"],candidate_crop=info["candidate_crop"])
-                    method=info["method"]
+            # Trim connected studio whites without separating original fruit from its product.
+            info=white_matte(original,path,single_opaque_pouch=p["brand"]=="Chavil" and p["family"]=="01-beans")
+            if info:
+                selected=path
+                p.update(label_box=info["label_box"],candidate_crop=info["candidate_crop"])
+                method=info["method"]
         p.update(image=str(selected),source=str(original),source_sha256=source_hash,approved_sha256=inventory.hash_file(selected),
                  reviewer="Aksha source assortment approved in production response; asset staged from original")
         records.append({**record,"disposition":"product","canonical_id":code,"brand":p["brand"],"supplier":p["supplier"],

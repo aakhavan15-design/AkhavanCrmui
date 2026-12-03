@@ -1,0 +1,178 @@
+{
+  "key": "636e20205dc05cabf488c96d595b13bbe0dec69fd85c77b7d4a9e34babcae03d",
+  "spread": "046-047",
+  "rgb_sha256": "a8ecb147018e624a7960152ea97f5d04abcf77fa84113cb401659d27a2ff4a40",
+  "cmyk_sha256": "5b349d227966dff2f2d871eede711faa276d301a455066f6130d010057388494",
+  "layout": [
+    {
+      "page": 46,
+      "brand": "Royal",
+      "strategy": "comparative-family-tiers",
+      "render_score": {
+        "rank": 60.197,
+        "image_metrics": {
+          "white_fraction": 0.5486,
+          "saliency_center": [
+            0.5085,
+            0.5129
+          ],
+          "contrast": 45.324,
+          "detail": 4.448,
+          "dominant_saturation": 55.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-sparkling"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0254",
+            "ppi": 896.97,
+            "mode": "photograph",
+            "source_sha256": "12dac5dfb62eef61dc04f1f3ada9e879ff253ebd134d8f132a50f2e806802128"
+          },
+          {
+            "id": "KAD-0261",
+            "ppi": 509.99,
+            "mode": "photograph",
+            "source_sha256": "feb7f8499adae04b155240a0312843e5fb79c34954478153f421de2990c723a8"
+          },
+          {
+            "id": "KAD-0262",
+            "ppi": 529.08,
+            "mode": "photograph",
+            "source_sha256": "a565297da8345fee71601d7a15000871a5c6b7f6f1c3c77d3e1c3497c72ade37"
+          },
+          {
+            "id": "KAD-0260",
+            "ppi": 927.91,
+            "mode": "photograph",
+            "source_sha256": "41a93ecb2b3b0598bd4ebcd79b5bd208ae049ef6b1fe8b7849a4b69b0852c318"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 8,
+      "asset_ids": [
+        "KAD-0254",
+        "KAD-0261",
+        "KAD-0262",
+        "KAD-0260"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7563,
+        "saliency_center": [
+          0.5372,
+          0.5472
+        ],
+        "contrast": 37.327,
+        "detail": 5.293,
+        "dominant_saturation": 2.0
+      }
+    },
+    {
+      "page": 47,
+      "brand": "Kadbanooye Shargh",
+      "strategy": "freeform-constraint-editorial",
+      "render_score": {
+        "rank": 65.706,
+        "image_metrics": {
+          "white_fraction": 0.4989,
+          "saliency_center": [
+            0.4498,
+            0.5179
+          ],
+          "contrast": 31.643,
+          "detail": 2.896,
+          "dominant_saturation": 58.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-still"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "KAD-0228",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "b60451cd30526d8a09ae4b439d157b099f7b1712a40f1a6544e1ba111b3b3250"
+          },
+          {
+            "id": "KAD-0233",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "7832e61dc75de7722758efba589acb21d29af3c963135134179664b840225f93"
+          },
+          {
+            "id": "KAD-0248",
+            "ppi": 340.48,
+            "mode": "photograph",
+            "source_sha256": "b3736484420e00abe668338a06d7a6c656890f21cfa63ddf0251c52463a47c9f"
+          },
+          {
+            "id": "KAD-0236",
+            "ppi": 310.0,
+            "mode": "photograph",
+            "source_sha256": "83ebe1b43ac0f4f0805ae288c97fd84bf396c67ef5cbdf06c512f0e95240581e"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 9,
+      "asset_ids": [
+        "KAD-0228",
+        "KAD-0233",
+        "KAD-0248",
+        "KAD-0236"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.7242,
+        "saliency_center": [
+          0.4767,
+          0.5396
+        ],
+        "contrast": 30.155,
+        "detail": 4.12,
+        "dominant_saturation": 49.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 8
+}

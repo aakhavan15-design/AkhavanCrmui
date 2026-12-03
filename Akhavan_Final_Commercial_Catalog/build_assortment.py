@@ -215,7 +215,7 @@ def report_progress(sequence,record_dir):
     return target
 
 
-def run(manifest,work,chromium,budget,should_publish,limit):
+def run(manifest,work,chromium,budget,should_publish,limit,refresh=()):
     spec,items=read_edition(manifest)
     current=HERE/"source/assortment_page_plan.json"
     existing=HERE/"validation/production"
@@ -244,6 +244,10 @@ def run(manifest,work,chromium,budget,should_publish,limit):
         checkpoint=record_dir/f"spread_{block}.json"
         if limit is not None and start//2>=limit:
             break
+        if refresh and set(nums).isdisjoint(refresh):
+            if checkpoint.is_file():
+                memory.extend(r["strategy"] for r in json.loads(checkpoint.read_text())["layout"])
+            continue
         rgb=work/f"spread_{block}_RGB.pdf"
         cmyk=work/f"spread_{block}_CMYK.pdf"
         tag=assets.cache_id([[p["digest"] for p in group] for group in chunk]+[sequence[start:start+2],budget])
@@ -327,5 +331,6 @@ if __name__=="__main__":
     p.add_argument("--budget",type=int,default=6)
     p.add_argument("--publish",action="store_true")
     p.add_argument("--limit",type=int)
+    p.add_argument("--refresh",nargs="+",type=int,default=[])
     a=p.parse_args()
-    run(a.manifest.resolve(),a.work.resolve(),a.chromium,a.budget,a.publish,a.limit)
+    run(a.manifest.resolve(),a.work.resolve(),a.chromium,a.budget,a.publish,a.limit,a.refresh)
