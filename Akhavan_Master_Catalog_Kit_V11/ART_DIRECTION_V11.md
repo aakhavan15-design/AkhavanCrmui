@@ -2,7 +2,7 @@
 
 Use white as the page substrate and preserve both original Akhavan marks. In bilingual spreads the Persian title and logo anchor the right-hand reading edge. The English identity uses a smaller scale. Form, label and charge colors stay tied to the source photograph.
 
-The strategy search combines restrained tonal fields, authentic pack silhouettes, verified ingredients and asymmetric breathing room. A local field should follow the product flow and leave safe margin for the next relationship. A prop can cross the edge of a field when it fits without covering either a product or required text. Its pixels come from a separately approved image, with its own alpha and ground shadow. Avoid scenery when a photographed tabletop and the original camera angle are incompatible.
+Use a white page substrate and deliberately stage approved ingredients, textured physical surfaces and authentic product silhouettes. Work with the source camera angle and directional light. Keep ingredient edges organic and allow overlap only where the packaging identity, typography and binder clearance stay safe. Follow [CATALOG_RULES.md](CATALOG_RULES.md) and the [creative designer guide](CREATIVE_DESIGNER_GUIDE.md).
 
 - **Canned pantry.** Use warm neutral light so the different labels identify beans, corn, peas and mushrooms. Match each ingredient only to its actual pack.
 - **Ketchup.** Use pale red and white against authentic red product photos. Keep comparable cap formats and weights in standard groups. Use recognizable tomato props.

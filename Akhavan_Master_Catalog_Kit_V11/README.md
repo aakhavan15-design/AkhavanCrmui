@@ -38,3 +38,7 @@ The generated booklet, matched-source comparison, proofs, graph, test results an
 - [Print production](PRINT_PRODUCTION_GUIDE.md)
 - [Handoff](HANDOFF.md)
 - [Known limitations](KNOWN_LIMITATIONS.md)
+
+## Active graphic production
+
+Use the [canonical owner rules](CATALOG_RULES.md), [creative designer guide](CREATIVE_DESIGNER_GUIDE.md) and [technical art-direction proofs](creative/proofs/README.md) for new work. The freeform scene renderer is the active editorial workflow. The original automated benchmark commands retain their use for regression.

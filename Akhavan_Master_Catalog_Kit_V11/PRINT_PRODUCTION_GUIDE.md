@@ -7,3 +7,9 @@ Use a white 170 × 240 mm trim page with 3 mm bleed on each edge. Default safe i
 - `v11.py build MANIFEST OUTPUT --cmyk` creates a review candidate for approved sources. Commercial editions need a documented printer-profile approval. The included benchmark uses explicit proof-only mode.
 - Test the candidate with Ghostscript using `python -m scripts.rip_check`. Review the press colors with an approved contract proof. Obtain independent PDF/X preflight in the variant specified by the printer. The kit makes no PDF/X declaration.
 - Keep the approved RGB proof and checkpoint. `--resume --cmyk` checks the stored proof hash and re-separates it without re-rendering when all source and configuration hashes match.
+
+For the active editable scene and edition pipeline, see the [Creative Designer Guide](CREATIVE_DESIGNER_GUIDE.md). Independently recheck a CMYK candidate on a machine with Ghostscript:
+
+```sh
+python -m scripts.rip_check creative/proofs/outputs/AKHAVAN_CREATIVE_PROOFS_CMYK_CANDIDATE.pdf output/rip-check.json
+```

@@ -1,5 +1,7 @@
 # Handoff
 
+For the active branch workflow, follow the [creative designer guide](CREATIVE_DESIGNER_GUIDE.md) and [owner rules](CATALOG_RULES.md). The original handoff below covers historical benchmark reproducibility.
+
 1. Start from `README.md`. The original V10 branch and zip remain intact. V11 lives in its sibling directory on the production work branch.
 2. Use `benchmarks/selection.json` and the checked source reconciliation manifest to reproduce only the documented benchmark records. Keep Aksha.zip and the original images outside Git.
 3. `v11.py build ... --mode preview|standard|final` changes the candidate budget. Use `--spread 2` for an isolated pair. Use a fresh output directory for a full revision or `--resume` for an unchanged checkpoint.

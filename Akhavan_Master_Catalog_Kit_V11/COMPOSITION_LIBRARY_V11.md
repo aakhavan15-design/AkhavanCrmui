@@ -2,7 +2,9 @@
 
 Each grammar positions products and captions in millimeters through constraints. Seeds vary position without exceeding the native-resolution, binding, collision and caption limits. The atlas records one actual raster candidate per entry. Overlap and floating styles give staged flow; package silhouettes are kept visible in the reviewed photo path.
 
-| Strategy | Product count | Spatial grammar | Local field |
+The tags below are retained for legacy candidate evidence. The background generator was removed. Use freeform authoring in the [creative designer guide](CREATIVE_DESIGNER_GUIDE.md) for production.
+
+| Strategy | Product count | Spatial grammar | Historical staging tag |
 |---|---:|---|---|
 | Asymmetric Editorial | 2–8 | staggered editorial bands | sweep |
 | Large Hero With Variants | 2–4 | hero side | side |

@@ -27,6 +27,9 @@ def design_request(products, brief=""):
             "category":p.get("semantic_category"), "verified_ingredients":list(p["ingredients"])
             if p.get("ingredient_evidence") else [],
             "approved_material":p.get("material"),
+            "verified_dimensions_mm":{axis:p[f"{axis}_mm"] for axis in ("width","height","depth")
+                                      if p.get("dimension_evidence") and p.get(f"{axis}_mm")},
+            "dimension_evidence":p.get("dimension_evidence"),
             "studio_starting_points":PROFILES.get(p.get("semantic_category"),PROFILES["paperboard"]),
             "native_max_mm_at_300ppi":[round(n*25.4/300,2) for n in p["source_size"]],
             "source_sha256":p["source_sha256"],

@@ -18,3 +18,16 @@
 | RGB/CMYK proof and TAC verification | Implemented and verified on real products | `post_cmyk.py`, `preflight.py`, `scripts/rip_check.py`; benchmark and independent RIP export. | ECI 300% output intent, K100 small text, embedded fonts, native PPI and correct trim/bleed. Printer profile approval and contract proof required. |
 | PDF/X declaration and final commercial release | Requires human approval | `PRINT_PRODUCTION_GUIDE.md`, `Print_Preflight_Report.pdf`. | No independent PDF/X conformance claim, no supplier or art direction sign-off. |
 | Checkpoint and portability | Implemented but partially validated | `editorial/book.py`, `benchmarks/package.py`; repeat with `--resume`. | Linux tested with locked dependencies. Windows/GPU execution and cross-machine byte-identical PDF rendering remain unverified. |
+
+## Canonical creative production upgrade
+
+| Capability | Evidence and status |
+|---|---|
+| White substrate and photography | Removed layout palette washes. Transparent set pieces, shared light, alpha masks, ingredient identity, silhouette-derived directional/contact shadows and untouched product RGB tested on nine approved real stock files. [Visual proofs](creative/proofs/README.md) |
+| Individual, group, full-page, half-page, mini, asymmetric, ingredient, and spread editorial production | Seven hero formats and freeform placement demonstrated on five pages. Editable scene, layered SVG, separate print-resolution images and original source references exported. [Scene schema](creative/schemas/scene.schema.json) |
+| RTL and commercial policy | Section budgets, exact SKU coverage, page/span, ingredient relevance, group order, protected labels, PPI, fit checks and hero checks run before approval. Smoke edition assembled with the original opening/back packet. Applying the complete owner section plan to the commercial assortment is outside the proof scope. [Owner rules](CATALOG_RULES.md) |
+| Pack dimensions | Measured relationships can be verified by supplied dimensional evidence. Chavil photos were demonstrated with explicitly unmeasured conservative ratios. Supplier measurements remain needed for exact proportional certification. |
+| Material treatment | Original photo color, material and inherent reflections retained. New Cycles physical set textures and area lights verified on limestone. Existing authored GLB workflow retained. No approved real product geometry was supplied for a new physical reflection/refraction proof in this upgrade. |
+| External art direction and providers | Scene JSON and producer/consumer artwork exchange verified with generated ingredient props. No automatically configured Claude, Gemini, ChatGPT, or other remote design provider is claimed. [Designer guide](CREATIVE_DESIGNER_GUIDE.md) |
+| Artistic review | Pixel-based diagnostics and objective geometry, label, alpha, color and coverage gates populate a proof-hash-bound human or multimodal review. Owner artistic sign-off is pending. |
+| Offset candidate | 170 × 240 mm plus 3 mm bleed, embedded FOGRA39, K100 type, binding checks, and independent 300 PPI TAC scan validated on the five proof pages. Native minimum 315.55 PPI. TAC peak 298.04%. Printer contract proof and independent PDF/X remain pending. [Report](creative/proofs/outputs/print-validation.json) |

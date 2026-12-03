@@ -13,3 +13,5 @@ Pages 2 and 3 form the RTL corporate introduction. The official company profile 
 - [Final preflight](validation/FINAL_PRINT_PREFLIGHT_REPORT.pdf), [asset manifest](validation/FINAL_PRODUCTION_ASSET_MANIFEST.json), and [production progress](PRODUCTION_PROGRESS.md) record validation and outstanding approvals.
 
 Page order is front cover, corporate introduction on pages 2–3, assortment on pages 4–51, and back cover. Right-hand spread pages are even numbered. Submit the production file in that order for double-sided RTL spiral binding. The file is unimposed and subject to the printer’s profile approval, contract proof and independent PDF/X validation.
+
+For the active graphic production workflow and newly reviewed capabilities see the [canonical V11 guide](../Akhavan_Master_Catalog_Kit_V11/CREATIVE_DESIGNER_GUIDE.md). This directory holds the previously published edition. Subsequent owner section allocations apply to new production.

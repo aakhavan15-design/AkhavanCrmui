@@ -17,5 +17,6 @@ Group supplier > family > product type > size/flavor. Keep all SKU variants visi
 ## Print
 170x240 mm portrait, 3 mm bleed, 10 mm safe area from trim, configurable additional binding margin. White page, no price, Persian primary logo and discreet English mark. Vazirmatn UI Medium/Bold/Black supplied by operator. Effective 300 ppi minimum; no upscaling to conceal poor sources. FOGRA39, K-only small text, TAC <=300%, printer-approved PDF/X-4 or PDF/X-1a. Final visual and certified print preflight required.
 
-## Binding layout rules (override all earlier density guidance)
-The Whitex reference layout_whitex.jpeg is a grouping/layout reference ONLY, not a lighting or color target. Each family occupies 2–4 consecutive pages, beginning on a spread boundary where possible. Keep variants of the same product (e.g. 400 g and 900 g) on the same page. Never split a product type across pages merely to fill space. No unrelated family interleaving. Hero optional: omit when assortment needs space; use a group hero or a localized hero when space permits. Do not reserve a whole page for a hero by default. A sparse family may use a hero or generous whitespace. If 4 pages cannot accommodate readable products, flag for human review, never silently shrink or split. The planner is a proposal, not final visual approval. Old Antares samples are prohibited.
+## Binding layout rules
+
+Use [CATALOG_RULES.md](CATALOG_RULES.md) for all section page allocations and hero requirements. The Whitex reference is useful for related variants and page organization. Keep related packs visible together, especially 400 g and 900 g sizes, and report conflicts with readability or the allocated page count. Use [the creative workflow](CREATIVE_DESIGNER_GUIDE.md) for actual production.
