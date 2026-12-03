@@ -7,6 +7,7 @@ import os
 import subprocess
 import sys
 import tempfile
+from functools import lru_cache
 from collections import defaultdict
 from pathlib import Path
 
@@ -26,6 +27,7 @@ from editorial import assets,book,critic,direction,intelligence,solver,staging
 from post_cmyk import process
 from preflight import inspect
 from source.record_classification import BRANDS,FAMILIES
+import dense_layout
 
 BRANCH="akhavan-final-commercial-catalog"
 MM=72/25.4
@@ -103,34 +105,78 @@ def read_edition(manifest):
     return spec,items
 
 
-def plan_pages(items):
+def route_brand(group,capacity):
+    variants=defaultdict(list)
+    for p in group:
+        variants[p["family"],p["product_type"]].append(p)
+    blocks=[b for _,b in sorted(variants.items())]
+
+    @lru_cache(maxsize=None)
+    def visit(start):
+        if start==len(blocks):
+            return 0,0,()
+        best=(float("inf"),float("inf"),())
+        part=[]
+        for stop in range(start,len(blocks)):
+            part.extend(blocks[stop])
+            if len(part)>capacity:
+                break
+            native=minimum_height(part)
+            if not (dense_layout.candidates(part,141.5,native) or
+                    solver.candidates(part,direction.plan(part),budget=1,width=141.5,min_mm=native)):
+                continue
+            n,p,tail=visit(stop+1)
+            families=len({x["family"] for x in part})
+            # Minimize pages first, then minimize unrelated families sharing a page.
+            rank=(n+1,p+4*(families-1)+1/(len(part)+1),(tuple(part),*tail))
+            if rank[:2]<best[:2]:
+                best=rank
+        return best
+    return visit(0)[2]
+
+
+def plan_pages(items,restore=()):
     priority=("Delpazir","Chavil","ISTAK","Antares","Hype","Black Royal","Royal","Kadbanooye Shargh","Miscaf","Good Bye")
+    lookup={p["id"]:p for p in items}
+    pages=[tuple(lookup[sku] for sku in row["items"]) for row in restore]
+    placed={p["id"] for page in pages for p in page}
     by=defaultdict(list)
     for p in items:
-        by[p["brand"]].append(p)
-    pages=[]
-    sections=[]
+        if p["id"] not in placed:
+            by[p["brand"]].append(p)
     for brand in [*priority,*sorted(set(by)-set(priority))]:
         if not by.get(brand):
             continue
-        group=by[brand]
-        # Try the V11 high-density ceiling first, then let native geometry dictate pagination.
-        capacity=8 if brand in {'Chavil','Delpazir','ISTAK'} else 6
-        for count in range(max(1,math.ceil(len(group)/capacity)),len(group)+1):
-            batches=solver.partition(group,count,capacity)
-            if not batches:
-                continue
-            if all(solver.candidates(part,direction.plan(part),budget=1,width=141.5,
-                                    min_mm=minimum_height(part)) for part in batches):
-                sections.append({"brand":brand,"start":len(pages)+4,"pages":len(batches),"products":len(group)})
-                pages.extend(batches)
-                break
-        else:
+        capacity=8 if brand in {"Chavil","Delpazir","ISTAK"} else 6
+        batches=route_brand(by[brand],capacity)
+        if not batches:
             raise ValueError(f"{brand}: no validated page partition")
-    placed=[p["id"] for page in pages for p in page]
-    if sorted(placed)!=sorted(p["id"] for p in items):
+        pages.extend(batches)
+    flat=[p["id"] for group in pages for p in group]
+    if sorted(flat)!=sorted(p["id"] for p in items):
         raise ValueError("Planning omitted a stock record")
+    sections=[]
+    for i,group in enumerate(pages,4):
+        brand=group[0]["brand"]
+        if not sections or sections[-1]["brand"]!=brand:
+            sections.append({"brand":brand,"start":i,"pages":0,"products":0})
+        sections[-1]["pages"]+=1
+        sections[-1]["products"]+=len(group)
     return pages,sections
+
+
+def candidates(group,brief,props,side,no,budget,memory):
+    native=minimum_height(group)
+    try:
+        balanced=book.choose(group,brief,props,side,19+no*231,budget,141.5,tuple(memory[-8:]),native)
+    except ValueError:
+        balanced=[]
+    for dense in dense_layout.candidates(group,141.5,native,side=="right")[:3]:
+        preview,info=staging.stage(dense,group,brief,props,side,92)
+        balanced.append((dense,critic.estimate(preview,dense,info,tuple(memory[-8:]))))
+    if not balanced:
+        raise ValueError(f"Page {no}: no safe visual layout at native resolution")
+    return sorted(balanced,key=lambda entry:entry[1]["rank"],reverse=True)
 
 
 def review_spread(rgb,page_numbers,path):
@@ -157,7 +203,12 @@ def publish(paths,message):
 
 def run(manifest,work,chromium,budget,should_publish,limit):
     spec,items=read_edition(manifest)
-    pages,sections=plan_pages(items)
+    current=HERE/"source/assortment_page_plan.json"
+    existing=HERE/"validation/production"
+    done_ids={page["page"] for result in existing.glob("spread_*.json")
+              for page in json.loads(result.read_text())["layout"]}
+    restore=[row for row in json.loads(current.read_text())["pages"] if row["page"] in done_ids] if current.exists() else []
+    pages,sections=plan_pages(items,restore)
     sequence=[{"page":i+4,"brand":group[0]["brand"],"items":[p["id"] for p in group]} for i,group in enumerate(pages)]
     plan=HERE/"source/assortment_page_plan.json"
     write_json(plan,{"pages":sequence,"sections":sections,"rtl_first_spread":[2,3],
@@ -193,7 +244,7 @@ def run(manifest,work,chromium,budget,should_publish,limit):
         for group,no in zip(chunk,nums):
             brief=direction.plan(group)
             side="right" if no%2==0 else "left"
-            ranked=book.choose(group,brief,props,side,19+no*231,budget,141.5,tuple(memory[-8:]),minimum_height(group))
+            ranked=candidates(group,brief,props,side,no,budget,memory)
             results.append((group,no,side,brief,ranked))
         if len(results)==2:
             def pairing(a,b):
@@ -250,7 +301,7 @@ def run(manifest,work,chromium,budget,should_publish,limit):
         if should_publish:
             publish([*produced,checkpoint,plan,Path(__file__),HERE/"source/archive_reconciliation.json",
                      HERE/"validation/archive_intake_summary.json",HERE/"source/record_classification.py",
-                     HERE/"reconcile.py"],f"Deliver Akhavan commercial spread {block}")
+                     HERE/"reconcile.py",HERE/"dense_layout.py"],f"Deliver Akhavan commercial spread {block}")
 
 
 if __name__=="__main__":

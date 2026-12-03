@@ -1,0 +1,195 @@
+{
+  "key": "27f84ec4b605aaaa87bc0c1322325636635041b88f89a270883638df5f4d8235",
+  "spread": "018-019",
+  "rgb_sha256": "97942d958b2da60095ca9fcd8070fcd5d56f7ee57e283bcf928b07571337e504",
+  "cmyk_sha256": "de1f03343d6928356041710fab7ac5e68ad7e570c20d7fce4c293263a57cadf9",
+  "layout": [
+    {
+      "page": 18,
+      "brand": "Chavil",
+      "strategy": "asymmetric-editorial",
+      "render_score": {
+        "rank": 54.807,
+        "image_metrics": {
+          "white_fraction": 0.3963,
+          "saliency_center": [
+            0.4926,
+            0.445
+          ],
+          "contrast": 46.033,
+          "detail": 9.008,
+          "dominant_saturation": 30.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-beans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0096",
+            "ppi": 881.45,
+            "mode": "photograph",
+            "source_sha256": "9188fcc58015a79aa3ed6f8eaa9f5db6b50c285b44614f40adbcb2671e27677e"
+          },
+          {
+            "id": "CHA-0097",
+            "ppi": 937.71,
+            "mode": "photograph",
+            "source_sha256": "b02b86a435b1581e5d0352da7c2224a00d40e299dabc51a6b113ec81840c8a10"
+          },
+          {
+            "id": "CHA-0086",
+            "ppi": 939.85,
+            "mode": "photograph",
+            "source_sha256": "1f8c8a4cbdc738a5d0972490c1017e65aeb0c13fa25f6b2c5dd065d30a000641"
+          },
+          {
+            "id": "CHA-0085",
+            "ppi": 939.85,
+            "mode": "photograph",
+            "source_sha256": "b429d6bc17d891920d40ce1b691cb9ced2dec76f907a3cdb3c928c65f90377b2"
+          }
+        ],
+        "ingredients": [],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "CHA-0096",
+        "CHA-0097",
+        "CHA-0086",
+        "CHA-0085"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6784,
+        "saliency_center": [
+          0.5216,
+          0.5229
+        ],
+        "contrast": 39.986,
+        "detail": 7.22,
+        "dominant_saturation": 28.0
+      }
+    },
+    {
+      "page": 19,
+      "brand": "Chavil",
+      "strategy": "radial",
+      "render_score": {
+        "rank": 53.202,
+        "image_metrics": {
+          "white_fraction": 0.4128,
+          "saliency_center": [
+            0.5707,
+            0.4995
+          ],
+          "contrast": 46.616,
+          "detail": 8.107,
+          "dominant_saturation": 30.0
+        },
+        "findings": [],
+        "rubric_status": "requires independent review",
+        "rubric": {
+          "composition": 20,
+          "grouping": 15,
+          "authenticity": 15,
+          "realism": 15,
+          "ingredients": 10,
+          "identity": 10,
+          "continuity": 5,
+          "typography": 5,
+          "diversity": 5
+        }
+      },
+      "families": [
+        "01-beans"
+      ],
+      "artwork": {
+        "native": [
+          {
+            "id": "CHA-0102",
+            "ppi": 1478.73,
+            "mode": "photograph",
+            "source_sha256": "8cba9ec2391f455046b810bf883f73b21c69b68892c64b6b230ff5360f340678"
+          },
+          {
+            "id": "CHA-0103",
+            "ppi": 1573.11,
+            "mode": "photograph",
+            "source_sha256": "d6d800c213a35c0fa4fa04a9c428367bab427582dc50cba5876030a2e30e7ebd"
+          },
+          {
+            "id": "CHA-0099",
+            "ppi": 1575.8,
+            "mode": "photograph",
+            "source_sha256": "83813389383a3773cc13374dc5470d957e0668833fd90081711e430b7fb25456"
+          },
+          {
+            "id": "CHA-0098",
+            "ppi": 1573.11,
+            "mode": "photograph",
+            "source_sha256": "f19a3f6c468684d0bb4892c42e6762efb92a630da1a42c57075b9c3498e13dc5"
+          },
+          {
+            "id": "CHA-0100",
+            "ppi": 1576.7,
+            "mode": "photograph",
+            "source_sha256": "0a3bf841e757571d89c59a776d509f30ab509a02a32108a7ec56b08146abe5a5"
+          },
+          {
+            "id": "CHA-0101",
+            "ppi": 1576.7,
+            "mode": "photograph",
+            "source_sha256": "338a983396f5cc3b7ad8577fe40e92f65277410e206d9ce181b7b44ba3d0449a"
+          }
+        ],
+        "ingredients": [
+          "red kidney beans",
+          "pinto beans"
+        ],
+        "field_range": [
+          0.0,
+          1.0
+        ]
+      },
+      "candidates": 6,
+      "asset_ids": [
+        "CHA-0102",
+        "CHA-0103",
+        "CHA-0099",
+        "CHA-0098",
+        "CHA-0100",
+        "CHA-0101"
+      ],
+      "exported_page_metrics": {
+        "white_fraction": 0.6867,
+        "saliency_center": [
+          0.5359,
+          0.5562
+        ],
+        "contrast": 40.611,
+        "detail": 7.062,
+        "dominant_saturation": 28.0
+      }
+    }
+  ],
+  "structural_preflight": "PASSED_STRUCTURAL_PREFLIGHT",
+  "verified_products": 10
+}
