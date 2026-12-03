@@ -9,6 +9,7 @@ from pathlib import Path
 import cv2
 import fitz
 import numpy as np
+import pikepdf
 
 HERE = Path(__file__).resolve().parent
 KIT = HERE.parent / "Akhavan_Master_Catalog_Kit_V11"
@@ -155,12 +156,12 @@ def decode_qr(pdf,page_no):
 
 
 def split(pdf,output,names):
-    with fitz.open(pdf) as doc:
-        for i,name in enumerate(names):
-            current=fitz.open()
-            current.insert_pdf(doc,from_page=i,to_page=i)
-            current.save(output/name,garbage=4,deflate=True)
-            current.close()
+    for i,name in enumerate(names):
+        with pikepdf.open(pdf) as current:
+            for j in reversed(range(len(current.pages))):
+                if j!=i:
+                    del current.pages[j]
+            current.save(output/name)
 
 
 def run(manifest, output, chromium):
