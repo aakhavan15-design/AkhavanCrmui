@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "title": "MISCAF / قهوه فوری",
+  "brief": "Small authentic photos are placed below their native 300 PPI limits. A low stone surface and coffee aroma cue frame a compact, three-layer mini hero.",
+  "pages": [
+    {
+      "number": 8,
+      "section": "miscaf-good-bye",
+      "reading_order": [
+        "KAD-0246",
+        "KAD-0249"
+      ]
+    }
+  ],
+  "light": {
+    "description": "Large angled softbox from upper left; retained supplier photograph lighting",
+    "cast": [
+      0.37,
+      0.13
+    ],
+    "softness": 1.05,
+    "strength": 0.83
+  },
+  "layers": [
+    {
+      "id": "persian-brand",
+      "kind": "brand",
+      "asset": "ak_fa_br",
+      "anchor": [
+        136,
+        24
+      ],
+      "height_mm": 7,
+      "depth": 90
+    },
+    {
+      "id": "coffee-stone",
+      "kind": "surface",
+      "asset": "espresso",
+      "anchor": [
+        90,
+        156
+      ],
+      "height_mm": 26,
+      "depth": -4,
+      "ground_mm": 143
+    },
+    {
+      "id": "KAD-0246",
+      "kind": "product",
+      "asset": "KAD-0246",
+      "anchor": [
+        95,
+        142
+      ],
+      "height_mm": 32,
+      "depth": 1,
+      "support": "coffee-stone"
+    },
+    {
+      "id": "KAD-0249",
+      "kind": "product",
+      "asset": "KAD-0249",
+      "anchor": [
+        125,
+        144
+      ],
+      "height_mm": 31,
+      "depth": 2,
+      "support": "coffee-stone"
+    },
+    {
+      "id": "coffee-beans",
+      "kind": "ingredient",
+      "asset": "coffee",
+      "anchor": [
+        74,
+        146
+      ],
+      "height_mm": 17,
+      "depth": 5,
+      "target": "KAD-0246"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "coffee-mini",
+      "format": "mini",
+      "members": [
+        "KAD-0246",
+        "KAD-0249",
+        "coffee-stone",
+        "coffee-beans"
+      ],
+      "intent": "Keep native detail sharp; main products and coffee textures intersect at the base."
+    }
+  ],
+  "text": [
+    {
+      "id": "category-coffee",
+      "value": "قهوه فوری",
+      "box": [
+        25,
+        55,
+        118,
+        20
+      ],
+      "size_pt": 31,
+      "weight": 900,
+      "dir": "rtl"
+    },
+    {
+      "id": "deck-coffee",
+      "value": "میسکاف · قهوه گلد و اسپرسو",
+      "box": [
+        25,
+        77,
+        118,
+        9
+      ],
+      "size_pt": 10,
+      "weight": 500,
+      "dir": "rtl"
+    },
+    {
+      "id": "KAD-0246-name",
+      "value": "قهوه گلد",
+      "box": [
+        74,
+        168,
+        34,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "KAD-0246-stock",
+      "value": "KAD-0246",
+      "box": [
+        74,
+        176.5,
+        34,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "KAD-0246"
+    },
+    {
+      "id": "KAD-0249-name",
+      "value": "اسپرسو فوری",
+      "box": [
+        110,
+        168,
+        37,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "KAD-0249-stock",
+      "value": "KAD-0249",
+      "box": [
+        110,
+        176.5,
+        37,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "KAD-0249"
+    },
+    {
+      "id": "division-coffee",
+      "value": "MISCAF  /  AKHAVAN",
+      "box": [
+        22,
+        221,
+        90,
+        6
+      ],
+      "size_pt": 8,
+      "weight": 700,
+      "dir": "ltr"
+    },
+    {
+      "id": "page-coffee",
+      "value": "۰۸",
+      "box": [
+        123,
+        220.5,
+        20,
+        7
+      ],
+      "size_pt": 9,
+      "weight": 700,
+      "dir": "rtl"
+    }
+  ],
+  "scale": []
+}

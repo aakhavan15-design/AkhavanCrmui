@@ -1,0 +1,114 @@
+{
+  "assets": [
+    {
+      "id": "peach",
+      "kind": "ingredient",
+      "image": "peach.png",
+      "sha256": "c88673c300336edee75928858d3202835b2c1565acf18d741000c2900617321d",
+      "reviewed": true,
+      "source": "New ingredient-only generated image; alpha and identity visually screened",
+      "rights": "Akhavan technical proof artwork; ingredient illustration only",
+      "ingredient": "peach",
+      "categories": [
+        "beverage"
+      ]
+    },
+    {
+      "id": "cinnamon",
+      "kind": "ingredient",
+      "image": "cinnamon.png",
+      "sha256": "0007295b402651ead064d1ae80275865af0017c2668279ce3906393d4b75fd0a",
+      "reviewed": true,
+      "source": "New ingredient-only generated image; alpha and identity visually screened",
+      "rights": "Akhavan technical proof artwork; ingredient illustration only",
+      "ingredient": "cinnamon",
+      "categories": [
+        "spice"
+      ]
+    },
+    {
+      "id": "limestone",
+      "kind": "surface",
+      "image": "limestone.png",
+      "sha256": "206c4064287c9b880247f214fc7a72ebfa4193b01af0ae3bb5564ea04973d1fb",
+      "reviewed": true,
+      "source": "Blender Cycles photographed-style set geometry and procedural limestone material, studio softboxes",
+      "rights": "Original Akhavan set asset; source scene is included"
+    },
+    {
+      "id": "limestone-spread",
+      "kind": "surface",
+      "image": "limestone-spread.png",
+      "sha256": "deffbdd51116dc8211913f005eab6168c5ed66baf39a13c596d9b92f08a677d3",
+      "reviewed": true,
+      "source": "Blender Cycles photographed-style set geometry and procedural limestone material, studio softboxes",
+      "rights": "Original Akhavan set asset; source scene is included"
+    },
+    {
+      "id": "chickpea",
+      "kind": "ingredient",
+      "image": "../../benchmarks/props/chickpea.png",
+      "sha256": "89cd112d8877855a3cb613c8feb1cc67fa382a9bfdd8882cfd829bdd11bb9f25",
+      "reviewed": true,
+      "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+      "rights": "Generated V11 editorial prop; illustration only",
+      "ingredient": "chickpea",
+      "categories": [
+        "legume"
+      ]
+    },
+    {
+      "id": "red-kidney-beans",
+      "kind": "ingredient",
+      "image": "../../benchmarks/props/red-kidney-beans.png",
+      "sha256": "34037424b53d0afb12e2286eb04ded73bdf271f4f8e1708869a29e83eb0748a7",
+      "reviewed": true,
+      "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+      "rights": "Generated V11 editorial prop; illustration only",
+      "ingredient": "red kidney beans",
+      "categories": [
+        "legume"
+      ]
+    },
+    {
+      "id": "coffee",
+      "kind": "ingredient",
+      "image": "../../benchmarks/props/coffee.png",
+      "sha256": "8d163a4b079f64530fdbc6f10ae1077edd9cf33b765e6cb97890d329ffda2fd0",
+      "reviewed": true,
+      "source": "Generated ingredient-only image with supplied alpha; crop and visual inspection",
+      "rights": "Generated V11 editorial prop; illustration only",
+      "ingredient": "coffee",
+      "categories": [
+        "coffee"
+      ]
+    },
+    {
+      "id": "ak_fa_br",
+      "kind": "brand",
+      "image": "../../assets/ak_fa_br.png",
+      "sha256": "e806415089bc37a7250bdeb048b2a8bdcf0fc69555bbcc4a57e2f1b8f8b48a38",
+      "reviewed": true,
+      "source": "Canonical approved AKHAVAN brand asset",
+      "rights": "Owner-provided identity for catalog use"
+    },
+    {
+      "id": "ak_en_br",
+      "kind": "brand",
+      "image": "../../assets/ak_en_br.png",
+      "sha256": "baeaafc081e3f7d5e707d2409c22835e6e8cea85c078b1ca04428add68656e93",
+      "reviewed": true,
+      "source": "Canonical approved AKHAVAN brand asset",
+      "rights": "Owner-provided identity for catalog use"
+    },
+    {
+      "id": "espresso",
+      "kind": "surface",
+      "image": "espresso.png",
+      "sha256": "f927457ebeeedcd1f8bad1bc9a4a72f544cc3fa56804e7175382a0d78b75c4bc",
+      "reviewed": true,
+      "source": "Blender Cycles warm studio side light on textured limestone set geometry",
+      "rights": "Original Akhavan set asset; source scene is included"
+    }
+  ]
+}

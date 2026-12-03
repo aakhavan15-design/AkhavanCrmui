@@ -1,0 +1,81 @@
+{
+  "set_only": true,
+  "transparent": true,
+  "device": "cpu",
+  "ambient": 0.32,
+  "samples": 28,
+  "denoise": true,
+  "resolution": [
+    1640,
+    820
+  ],
+  "lights": [
+    {
+      "name": "Large softbox",
+      "position": [
+        -3.5,
+        -4,
+        5.5
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "watts": 950,
+      "size": 4.5,
+      "height": 3.0
+    },
+    {
+      "name": "Fill",
+      "position": [
+        4,
+        -2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "watts": 215,
+      "size": 3.3,
+      "height": 3.3
+    }
+  ],
+  "camera": {
+    "position": [
+      3.2,
+      -11,
+      5.1
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "orthographic_scale": 6.2
+  },
+  "platforms": [
+    {
+      "position": [
+        0,
+        0,
+        -0.12
+      ],
+      "dimensions": [
+        4.9,
+        1.53,
+        0.28
+      ],
+      "texture": "limestone",
+      "color": [
+        0.57,
+        0.48,
+        0.36
+      ],
+      "roughness": 0.68,
+      "bevel": 0.1
+    }
+  ]
+}

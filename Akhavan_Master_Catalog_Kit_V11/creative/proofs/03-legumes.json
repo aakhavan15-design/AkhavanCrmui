@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "title": "CHAVIL / حبوبات",
+  "brief": "Continuous limestone set across an RTL opening. The punch area stays clear of products and text. Arrange each 400 g and 900 g family together.",
+  "pages": [
+    {
+      "number": 6,
+      "section": "chavil-legumes",
+      "reading_order": [
+        "CHA-0113",
+        "CHA-0112"
+      ]
+    },
+    {
+      "number": 7,
+      "section": "chavil-legumes",
+      "reading_order": [
+        "CHA-0099",
+        "CHA-0098"
+      ]
+    }
+  ],
+  "light": {
+    "description": "Large angled softbox from upper left; retained supplier photograph lighting",
+    "cast": [
+      0.37,
+      0.13
+    ],
+    "softness": 1.05,
+    "strength": 0.83
+  },
+  "layers": [
+    {
+      "id": "mark-chickpea",
+      "kind": "brand",
+      "asset": "ak_fa_br",
+      "anchor": [
+        306,
+        24
+      ],
+      "height_mm": 7,
+      "depth": 90
+    },
+    {
+      "id": "mark-beans",
+      "kind": "brand",
+      "asset": "ak_fa_br",
+      "anchor": [
+        133,
+        24
+      ],
+      "height_mm": 7,
+      "depth": 90
+    },
+    {
+      "id": "shared-stone",
+      "kind": "surface",
+      "asset": "limestone-spread",
+      "anchor": [
+        169,
+        187
+      ],
+      "height_mm": 27,
+      "depth": -5,
+      "ground_mm": 174
+    },
+    {
+      "id": "CHA-0113",
+      "kind": "product",
+      "asset": "CHA-0113",
+      "anchor": [
+        279,
+        174
+      ],
+      "height_mm": 105,
+      "depth": 1,
+      "support": "shared-stone"
+    },
+    {
+      "id": "CHA-0112",
+      "kind": "product",
+      "asset": "CHA-0112",
+      "anchor": [
+        220,
+        174
+      ],
+      "height_mm": 84,
+      "depth": 2,
+      "support": "shared-stone"
+    },
+    {
+      "id": "CHA-0099",
+      "kind": "product",
+      "asset": "CHA-0099",
+      "anchor": [
+        110,
+        174
+      ],
+      "height_mm": 105,
+      "depth": 1,
+      "support": "shared-stone"
+    },
+    {
+      "id": "CHA-0098",
+      "kind": "product",
+      "asset": "CHA-0098",
+      "anchor": [
+        44,
+        174
+      ],
+      "height_mm": 84,
+      "depth": 2,
+      "support": "shared-stone"
+    },
+    {
+      "id": "kidney-foreground",
+      "kind": "ingredient",
+      "asset": "red-kidney-beans",
+      "anchor": [
+        87,
+        178
+      ],
+      "height_mm": 14,
+      "depth": 4,
+      "target": "CHA-0099"
+    },
+    {
+      "id": "chickpea-foreground",
+      "kind": "ingredient",
+      "asset": "chickpea",
+      "anchor": [
+        250,
+        179
+      ],
+      "height_mm": 12,
+      "depth": 4,
+      "target": "CHA-0113"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "legume-opening",
+      "format": "spread",
+      "members": [
+        "CHA-0112",
+        "CHA-0113",
+        "CHA-0098",
+        "CHA-0099",
+        "shared-stone",
+        "kidney-foreground",
+        "chickpea-foreground"
+      ],
+      "intent": "Mirrored rhythm, one physical set and two adjacent variants on each leaf."
+    }
+  ],
+  "text": [
+    {
+      "id": "category-chickpea",
+      "value": "نخود درشت",
+      "box": [
+        195,
+        31,
+        118,
+        20
+      ],
+      "size_pt": 31,
+      "weight": 900,
+      "dir": "rtl"
+    },
+    {
+      "id": "deck-chickpea",
+      "value": "حبوبات · چویل",
+      "box": [
+        195,
+        52,
+        118,
+        9
+      ],
+      "size_pt": 10,
+      "weight": 500,
+      "dir": "rtl"
+    },
+    {
+      "id": "category-beans",
+      "value": "لوبیا قرمز",
+      "box": [
+        22,
+        31,
+        118,
+        20
+      ],
+      "size_pt": 31,
+      "weight": 900,
+      "dir": "rtl"
+    },
+    {
+      "id": "deck-beans",
+      "value": "حبوبات · چویل",
+      "box": [
+        22,
+        52,
+        118,
+        9
+      ],
+      "size_pt": 10,
+      "weight": 500,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0112-name",
+      "value": "نخود درشت · ۴۰۰ گرم",
+      "box": [
+        194,
+        194,
+        44,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0112-stock",
+      "value": "CHA-0112",
+      "box": [
+        194,
+        202.5,
+        44,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0112"
+    },
+    {
+      "id": "CHA-0113-name",
+      "value": "نخود درشت · ۹۰۰ گرم",
+      "box": [
+        264,
+        194,
+        54,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0113-stock",
+      "value": "CHA-0113",
+      "box": [
+        264,
+        202.5,
+        54,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0113"
+    },
+    {
+      "id": "CHA-0098-name",
+      "value": "لوبیا قرمز · ۴۰۰ گرم",
+      "box": [
+        19,
+        194,
+        49,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0098-stock",
+      "value": "CHA-0098",
+      "box": [
+        19,
+        202.5,
+        49,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0098"
+    },
+    {
+      "id": "CHA-0099-name",
+      "value": "لوبیا قرمز · ۹۰۰ گرم",
+      "box": [
+        94,
+        194,
+        54,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0099-stock",
+      "value": "CHA-0099",
+      "box": [
+        94,
+        202.5,
+        54,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0099"
+    },
+    {
+      "id": "division-chickpea",
+      "value": "CHAVIL  /  AKHAVAN",
+      "box": [
+        192,
+        221,
+        90,
+        6
+      ],
+      "size_pt": 8,
+      "weight": 700,
+      "dir": "ltr"
+    },
+    {
+      "id": "page-chickpea",
+      "value": "۰۶",
+      "box": [
+        293,
+        220.5,
+        20,
+        7
+      ],
+      "size_pt": 9,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "division-beans",
+      "value": "CHAVIL  /  AKHAVAN",
+      "box": [
+        19,
+        221,
+        90,
+        6
+      ],
+      "size_pt": 8,
+      "weight": 700,
+      "dir": "ltr"
+    },
+    {
+      "id": "page-beans",
+      "value": "۰۷",
+      "box": [
+        120,
+        220.5,
+        20,
+        7
+      ],
+      "size_pt": 9,
+      "weight": 700,
+      "dir": "rtl"
+    }
+  ],
+  "scale": [
+    {
+      "products": [
+        "CHA-0112",
+        "CHA-0113"
+      ],
+      "basis": "reviewed-estimate",
+      "note": "400 g shown at 0.80× the height of 900 g based on conservative editorial scaling; supplier package measurements are unavailable."
+    },
+    {
+      "products": [
+        "CHA-0098",
+        "CHA-0099"
+      ],
+      "basis": "reviewed-estimate",
+      "note": "400 g shown at 0.80× the height of 900 g based on conservative editorial scaling; supplier package measurements are unavailable."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "title": "CHAVIL / دارچین",
+  "brief": "Shared limestone shelf and warm side light. Cinnamon sits in the foreground. Show both original selling formats on white.",
+  "pages": [
+    {
+      "number": 5,
+      "section": "spices",
+      "reading_order": [
+        "CHA-0051",
+        "CHA-0125"
+      ]
+    }
+  ],
+  "light": {
+    "description": "Large angled softbox from upper left; retained supplier photograph lighting",
+    "cast": [
+      0.37,
+      0.13
+    ],
+    "softness": 1.05,
+    "strength": 0.83
+  },
+  "layers": [
+    {
+      "id": "persian-brand",
+      "kind": "brand",
+      "asset": "ak_fa_br",
+      "anchor": [
+        132,
+        24
+      ],
+      "height_mm": 7,
+      "depth": 90
+    },
+    {
+      "id": "spice-stone",
+      "kind": "surface",
+      "asset": "limestone",
+      "anchor": [
+        83,
+        203
+      ],
+      "height_mm": 36,
+      "depth": -4,
+      "ground_mm": 182
+    },
+    {
+      "id": "CHA-0125",
+      "kind": "product",
+      "asset": "CHA-0125",
+      "anchor": [
+        45,
+        181
+      ],
+      "height_mm": 76,
+      "depth": 1,
+      "support": "spice-stone"
+    },
+    {
+      "id": "CHA-0051",
+      "kind": "product",
+      "asset": "CHA-0051",
+      "anchor": [
+        108,
+        182
+      ],
+      "height_mm": 124,
+      "depth": 3,
+      "support": "spice-stone"
+    },
+    {
+      "id": "cinnamon-foreground",
+      "kind": "ingredient",
+      "asset": "cinnamon",
+      "anchor": [
+        66,
+        183
+      ],
+      "height_mm": 25,
+      "depth": 5,
+      "target": "CHA-0125",
+      "support": "spice-stone"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "cinnamon-full",
+      "format": "full-page",
+      "members": [
+        "CHA-0051",
+        "CHA-0125",
+        "spice-stone",
+        "cinnamon-foreground"
+      ],
+      "intent": "A full-page, white-substrate studio composition with a dominant jar and a low opposing pouch."
+    },
+    {
+      "id": "cinnamon-group",
+      "format": "group",
+      "members": [
+        "CHA-0051",
+        "CHA-0125",
+        "spice-stone",
+        "cinnamon-foreground"
+      ],
+      "intent": "The two packages share a ground plane and consistent illumination."
+    },
+    {
+      "id": "cinnamon-editorial",
+      "format": "asymmetric",
+      "members": [
+        "CHA-0051",
+        "CHA-0125",
+        "cinnamon-foreground"
+      ],
+      "intent": "A rising diagonal balances the right pack against the lower pouch."
+    }
+  ],
+  "text": [
+    {
+      "id": "category-spice",
+      "value": "دارچین",
+      "box": [
+        19,
+        37,
+        48,
+        20
+      ],
+      "size_pt": 30,
+      "weight": 900,
+      "dir": "rtl"
+    },
+    {
+      "id": "deck-spice",
+      "value": "ادویه چویل",
+      "box": [
+        19,
+        60,
+        48,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 500,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0051-name",
+      "value": "دارچین · ۲۰۰ گرم",
+      "box": [
+        92,
+        206,
+        50,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0051-stock",
+      "value": "CHA-0051",
+      "box": [
+        92,
+        214.5,
+        50,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0051"
+    },
+    {
+      "id": "CHA-0125-name",
+      "value": "پودر دارچین · سلفون",
+      "box": [
+        15,
+        206,
+        66,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "CHA-0125-stock",
+      "value": "CHA-0125",
+      "box": [
+        15,
+        214.5,
+        66,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "CHA-0125"
+    },
+    {
+      "id": "division-spices",
+      "value": "CHAVIL  /  AKHAVAN",
+      "box": [
+        18,
+        221,
+        90,
+        6
+      ],
+      "size_pt": 8,
+      "weight": 700,
+      "dir": "ltr"
+    },
+    {
+      "id": "page-spices",
+      "value": "۰۵",
+      "box": [
+        119,
+        220.5,
+        20,
+        7
+      ],
+      "size_pt": 9,
+      "weight": 700,
+      "dir": "rtl"
+    }
+  ],
+  "scale": [
+    {
+      "products": [
+        "CHA-0051",
+        "CHA-0125"
+      ],
+      "basis": "reviewed-estimate",
+      "note": "Jar and sachet use an editorial relative scale. Supplier pack measurements were unavailable."
+    }
+  ]
+}

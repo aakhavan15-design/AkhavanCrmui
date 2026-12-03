@@ -1,0 +1,385 @@
+{
+  "products": [
+    {
+      "id": "IST-0223",
+      "supplier": "ISTAK",
+      "brand": "ISTAK",
+      "family": "05-juice",
+      "product_type": "05-juice هلو",
+      "category": "beverage",
+      "name_fa": "نوشیدنی هلو",
+      "name_en": "نوشیدنی هلو",
+      "format_fa": "بطری",
+      "weight": null,
+      "volume": null,
+      "flavor": "هلو",
+      "ingredients": [
+        "peach"
+      ],
+      "ingredient_evidence": "Peach named in archive caption and visibly pictured and labeled on the approved ISTAK peach bottle.",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "image": "stock/IST-0223-approved.png",
+      "source": "stock/IST-0223-registered.png",
+      "source_sha256": "5dbffe59cadce4af132453d328f8d5c052692ece8c18d9953d9526918e2b3718",
+      "approved_sha256": "5dbffe59cadce4af132453d328f8d5c052692ece8c18d9953d9526918e2b3718",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        326,
+        984
+      ]
+    },
+    {
+      "id": "CHA-0051",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "03-spices",
+      "product_type": "دارچین",
+      "category": "spice",
+      "name_fa": "دارچین",
+      "name_en": "دارچین",
+      "format_fa": "ظرف پت",
+      "weight": "200 g",
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "cinnamon"
+      ],
+      "ingredient_evidence": "Cinnamon explicitly named in the front pack and source record.",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        597,
+        739,
+        982,
+        1318
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0051-studio.png",
+      "source": "stock/CHA-0051-registered.jpg",
+      "source_sha256": "231a8bc51f00c3d2b2c8e497ba262486c3a42bef3afd84084dcd8bbafde79a19",
+      "approved_sha256": "ad9a823ea4506c76cfc3f9e24883243103a7938bcd12fb512d54a5f6a1567977",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        919,
+        1757
+      ],
+      "base_approved_image": "stock/CHA-0051-approved.png",
+      "base_approved_sha256": "26f4f11c61ff8fcc5a4e95032c0add91b6d4f525d42ae572be9714f6ae9d524a",
+      "contact_mask": "stock/CHA-0051-contact-mask.png",
+      "contact_mask_sha256": "4785ffca3537c7aeb2a95080311b243061f4e29dc9953568a8b6c9cbec5a65b7"
+    },
+    {
+      "id": "CHA-0125",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "03-spices",
+      "product_type": "دارچین",
+      "category": "spice",
+      "name_fa": "پودر دارچین",
+      "name_en": "پودر دارچین",
+      "format_fa": "سلفون",
+      "weight": null,
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "cinnamon"
+      ],
+      "ingredient_evidence": "Cinnamon explicitly named in the front pack and source record.",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        535,
+        738,
+        1065,
+        1317
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0125-studio.png",
+      "source": "stock/CHA-0125-registered.jpg",
+      "source_sha256": "7724dae962ef9653bd114abc0956d2270d2c272fac7053ff2fc875e252b55f10",
+      "approved_sha256": "4bff0ef5a700153e8bb76450680edc41ad4eb0dbe1e6ebbfa0ba643b2dcaa271",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        1266,
+        1758
+      ],
+      "base_approved_image": "stock/CHA-0125-approved.png",
+      "base_approved_sha256": "5eb61a3941becb723f9e2d2849869be98c0338a351e53c1b7502a14299778c65",
+      "contact_mask": "stock/CHA-0125-contact-mask.png",
+      "contact_mask_sha256": "9c035ec2c2d047156359377842f71fe305c0e1738f259f4c2ee9e50fa338e75b"
+    },
+    {
+      "id": "CHA-0112",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "01-beans",
+      "product_type": "نخود درشت",
+      "category": "legume",
+      "name_fa": "نخود درشت",
+      "name_en": "نخود درشت",
+      "format_fa": null,
+      "weight": "400 g",
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "chickpea"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        579,
+        738,
+        1020,
+        1317
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0112-studio.png",
+      "source": "stock/CHA-0112-registered.jpg",
+      "source_sha256": "63dfd580cde32077a5a311524e35b081b305a5cf2d6277a9014ca02e9f255140",
+      "approved_sha256": "f5f120278176a1fd3d98e61c7ead06086b74ddf274b20ec952fd49c621f90dfb",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        1055,
+        1758
+      ],
+      "base_approved_image": "stock/CHA-0112-approved.png",
+      "base_approved_sha256": "48546b0275fc1a6a87d704f3788a4f4a4b958dfaaea47bb0031e35707388cfab",
+      "contact_mask": "stock/CHA-0112-contact-mask.png",
+      "contact_mask_sha256": "e07364a45e8a22d733e6b649d1bf13012156f4c4076ae661480a74af2cecc2a4"
+    },
+    {
+      "id": "CHA-0113",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "01-beans",
+      "product_type": "نخود درشت",
+      "category": "legume",
+      "name_fa": "نخود درشت",
+      "name_en": "نخود درشت",
+      "format_fa": null,
+      "weight": "900 g",
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "chickpea"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        580,
+        738,
+        1020,
+        1317
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0113-studio.png",
+      "source": "stock/CHA-0113-registered.jpg",
+      "source_sha256": "12491ce8d0e271adabe8d9f9dcaf5734a8e0ee2c7c10d4464407c9ab70de5b5e",
+      "approved_sha256": "d96b9b1d586a45e44551eeb080c636b5d687646d4f22736649f1d27a7d968caa",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        1054,
+        1758
+      ],
+      "base_approved_image": "stock/CHA-0113-approved.png",
+      "base_approved_sha256": "58eade3638b21350aba592c1ecd0440dea4f10012f2bc36e3c8e4a9c3bf23566",
+      "contact_mask": "stock/CHA-0113-contact-mask.png",
+      "contact_mask_sha256": "a4dd119d469428e9068ba20d3b01829d0913c914ef2a81b4eea60da3db181fa4"
+    },
+    {
+      "id": "CHA-0098",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "01-beans",
+      "product_type": "لوبیا قرمز",
+      "category": "legume",
+      "name_fa": "لوبیا قرمز",
+      "name_en": "لوبیا قرمز",
+      "format_fa": null,
+      "weight": "400 g",
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "red kidney beans"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        582,
+        742,
+        1020,
+        1319
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0098-studio.png",
+      "source": "stock/CHA-0098-registered.jpg",
+      "source_sha256": "f19a3f6c468684d0bb4892c42e6762efb92a630da1a42c57075b9c3498e13dc5",
+      "approved_sha256": "786de55f5f72f89b28d7716d4581b9fdff6f11e83ad68a3eba4ec06d9065e6cf",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        1048,
+        1753
+      ],
+      "base_approved_image": "stock/CHA-0098-approved.png",
+      "base_approved_sha256": "11617e9bcc7ea9bf1e1c043973c4e05e79b118514bf582bfcb9332b97ba009d7",
+      "contact_mask": "stock/CHA-0098-contact-mask.png",
+      "contact_mask_sha256": "db405f2609d36190b5edc06b5d6a42b77ff5226e083e2dc1d607710423318b90"
+    },
+    {
+      "id": "CHA-0099",
+      "supplier": "Chavil",
+      "brand": "Chavil",
+      "family": "01-beans",
+      "product_type": "لوبیا قرمز",
+      "category": "legume",
+      "name_fa": "لوبیا قرمز",
+      "name_en": "لوبیا قرمز",
+      "format_fa": null,
+      "weight": "900 g",
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "red kidney beans"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        581,
+        740,
+        1020,
+        1318
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        1600,
+        2000
+      ],
+      "image": "stock/CHA-0099-studio.png",
+      "source": "stock/CHA-0099-registered.jpg",
+      "source_sha256": "83813389383a3773cc13374dc5470d957e0668833fd90081711e430b7fb25456",
+      "approved_sha256": "750ba693fc925bb8234eb74008d9e36e31b973da7ebd2f1b5c989000552df371",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        1051,
+        1756
+      ],
+      "base_approved_image": "stock/CHA-0099-approved.png",
+      "base_approved_sha256": "1c5c2be6c141256f505daa799ce402c7c6207e9fe7fa6836793aea6a4ef19f7c",
+      "contact_mask": "stock/CHA-0099-contact-mask.png",
+      "contact_mask_sha256": "b04cf6542ef6fa81744614118027a0362daaa41beec1e462150ca1140072d45c"
+    },
+    {
+      "id": "KAD-0246",
+      "supplier": "Kadbanooye Shargh",
+      "brand": "Miscaf",
+      "family": "02-instant",
+      "product_type": "قهوه گلد",
+      "category": "coffee",
+      "name_fa": "قهوه گلد",
+      "name_en": "Gold coffee",
+      "format_fa": "پاکتی",
+      "weight": null,
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "coffee"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        208,
+        152,
+        355,
+        289
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        567,
+        425
+      ],
+      "image": "stock/KAD-0246-approved.png",
+      "source": "stock/KAD-0246-registered.jpg",
+      "source_sha256": "bfb554a4799938e485f49376d191589fefb35e53fc885782fbf4433a17a0b625",
+      "approved_sha256": "61251ebc761e73e0a02e17612381818bab6e44dae4c555ad8a5b00dbc811808d",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        353,
+        415
+      ]
+    },
+    {
+      "id": "KAD-0249",
+      "supplier": "Kadbanooye Shargh",
+      "brand": "Miscaf",
+      "family": "02-instant",
+      "product_type": "قهوه اسپرسو فوری",
+      "category": "coffee",
+      "name_fa": "قهوه اسپرسو فوری",
+      "name_en": "Instant espresso",
+      "format_fa": "پاکتی",
+      "weight": null,
+      "volume": null,
+      "flavor": null,
+      "ingredients": [
+        "coffee"
+      ],
+      "ingredient_evidence": "Filename and visible product identity",
+      "classification_evidence": "Aksha photograph and supplied filename, reviewed against supplier contact sheets",
+      "identity_review": null,
+      "label_box": [
+        208,
+        153,
+        354,
+        289
+      ],
+      "candidate_crop": [
+        0,
+        0,
+        567,
+        425
+      ],
+      "image": "stock/KAD-0249-approved.png",
+      "source": "stock/KAD-0249-registered.jpg",
+      "source_sha256": "97a5f0ce644423a25c277398b66a2d56cfc4174129e5c7f93332177ba41e29fa",
+      "approved_sha256": "cb2319e80b0b0dad84b8f1257051649ce6697e4e22cc749f444f797b295e0e35",
+      "reviewer": "Aksha source assortment approved in production response; asset staged from original",
+      "native_pixels": [
+        354,
+        414
+      ]
+    }
+  ]
+}

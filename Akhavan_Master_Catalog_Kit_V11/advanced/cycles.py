@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 import bpy
+import _cycles
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -55,6 +56,39 @@ def import_asset(base, item, scene):
     root.rotation_euler.z = math.radians(item.get("rotation", 0))
 
 
+def platform_material(spec, fallback):
+    color = spec.get("color", fallback)
+    material = fixture_scene.material("Studio surface", color, rough=spec.get("roughness", .44))
+    texture = spec.get("texture")
+    if texture is None:
+        return material
+    if texture not in {"limestone", "uncoated-paper", "brushed-metal"}:
+        raise ValueError(f"Unknown physical surface texture: {texture}")
+    node_tree = material.node_tree
+    node = node_tree.nodes.new
+    link = node_tree.links.new
+    shader = node_tree.nodes["Principled BSDF"]
+    coordinates = node("ShaderNodeTexCoord")
+    grain = node("ShaderNodeTexNoise")
+    grain.inputs["Scale"].default_value = 57 if texture == "limestone" else 140
+    grain.inputs["Detail"].default_value = 3
+    link(coordinates.outputs["Object"], grain.inputs["Vector"])
+    tone = node("ShaderNodeValToRGB")
+    tone.color_ramp.elements[0].color = (*(n*.72 for n in color), 1)
+    tone.color_ramp.elements[1].color = (*(min(1, n*1.10) for n in color), 1)
+    link(grain.outputs["Fac"], tone.inputs["Fac"])
+    link(tone.outputs[0], shader.inputs["Base Color"])
+    bump = node("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = .22
+    bump.inputs["Distance"].default_value = .025 if texture == "limestone" else .007
+    link(grain.outputs["Fac"], bump.inputs["Height"])
+    link(bump.outputs["Normal"], shader.inputs["Normal"])
+    if texture == "brushed-metal":
+        shader.inputs["Metallic"].default_value = .92
+        shader.inputs["Anisotropic IOR Level"].default_value = .62
+    return material
+
+
 def main(path, output):
     spec = json.loads(path.read_text(encoding="utf-8"))
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -62,7 +96,7 @@ def main(path, output):
     scene.render.engine = "CYCLES"
     scene.cycles.samples = spec.get("samples", 96)
     scene.cycles.adaptive_threshold = 0.035
-    scene.cycles.use_denoising = spec.get("denoise", True)
+    scene.cycles.use_denoising = spec.get("denoise", True) and getattr(_cycles, "with_openimagedenoise", True)
     scene.cycles.max_bounces = 12
     scene.cycles.transmission_bounces = 8
     scene.cycles.transparent_max_bounces = 8
@@ -81,6 +115,9 @@ def main(path, output):
         if spec.get("products"):
             raise ValueError("Keep synthetic fixtures separate from supplier scenes")
         fixture_scene.build(path.parent, spec, colors)
+    elif spec.get("set_only"):
+        if spec.get("products") or not spec.get("platforms") or not scene.render.film_transparent:
+            raise ValueError("Set-only mode requires transparent output, physical platforms and no products")
     else:
         if not spec.get("products"):
             raise ValueError("Supply at least one approved model")
@@ -91,7 +128,7 @@ def main(path, output):
                             fixture_scene.material("Set", spec.get("floor", colors[0]), rough=.31), .015)
     for platform in spec.get("platforms", []):
         fixture_scene.block("Studio riser", platform["position"], platform["dimensions"],
-                            fixture_scene.material("Riser", platform.get("color", colors[1]), rough=.44), .035)
+                            platform_material(platform, colors[1]), platform.get("bevel", .035))
     for light in spec.get("lights", fixture_scene.LIGHTS):
         data = bpy.data.lights.new(light["name"], "AREA")
         data.energy = light["watts"]
@@ -108,6 +145,9 @@ def main(path, output):
     scene.camera = bpy.context.object
     aim(scene.camera, camera.get("target", (0, 0, 1)))
     scene.camera.data.lens = camera.get("lens", 58)
+    if "orthographic_scale" in camera:
+        scene.camera.data.type = "ORTHO"
+        scene.camera.data.ortho_scale = camera["orthographic_scale"]
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGBA" if scene.render.film_transparent else "RGB"
     scene.render.filepath = str(output)
@@ -126,7 +166,7 @@ def main(path, output):
         raise RuntimeError("Cycles exhausted device and denoising fallbacks")
     output.with_suffix(".render.json").write_text(json.dumps({
         "engine": "Cycles", "device": device, "resolution": [scene.render.resolution_x, scene.render.resolution_y],
-        "samples": scene.cycles.samples, "denoised": scene.cycles.use_denoising, "synthetic": "fixture" in spec or spec.get("synthetic",False), "blender": bpy.app.version_string,
+        "samples": scene.cycles.samples, "set_only": bool(spec.get("set_only")), "denoised": scene.cycles.use_denoising, "synthetic": "fixture" in spec or spec.get("synthetic",False), "blender": bpy.app.version_string,
     }, indent=2), encoding="utf-8")
 
 

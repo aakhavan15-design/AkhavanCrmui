@@ -54,3 +54,38 @@ def verify_human_review(record, proof_sha, policies=None):
     required=("authenticity","technical","printer")
     return {"score":sum(scores.values()),"passed":sum(scores.values())>=90 and all(gates.get(k) is True for k in required),
             "reviewer":record["reviewer"],"proof_sha256":proof_sha}
+
+
+QA_CRITERIA={
+    "photo_materials":"Review source light, believable finish, reflections and shadows",
+    "perspective":"Review grounding and consistent photographic perspective",
+    "cohesion":"Review ingredient relevance, white page integration and visible edges",
+    "hierarchy":"Review hero scale, negative space, typesetting and repeated rhythms",
+    "identity":"Review label, physical proportions, group and variant identity",
+    "continuity":"Review reading order, group transitions and binding across facing pages",
+}
+
+
+def assess_creative(image, notes):
+    """Report leads from real rendered pixels, leaving art approval to a named reviewer."""
+    diagnostics=image_metrics(image)
+    findings=list(dict.fromkeys(notes))
+    if diagnostics["white_fraction"]<.56:
+        findings.append("Review whether photographic scenery overwhelms the required white substrate.")
+    if diagnostics["contrast"]<17:
+        findings.append("Review tonal separation and material legibility at print scale.")
+    return {"image_diagnostics":diagnostics,
+            "art_review":{"status":"PENDING","criteria":QA_CRITERIA,"findings":findings,
+                          "request":"Review the rendered facing PDF and its source-pixel evidence. Use the proof SHA-256 for approval."}}
+
+def verify_review(report, review):
+    if (review.get("proof_sha256")!=report["proof_sha256"] or
+        not isinstance(review.get("reviewer"),str) or not review["reviewer"].strip()):
+        raise ValueError("Named reviewer and matching rendered artifact SHA-256 required")
+    judgements=review.get("criteria",{})
+    if set(judgements)!=set(QA_CRITERIA):
+        raise ValueError("Review each photographic and editorial criterion")
+    for result in judgements.values():
+        if result.get("status") not in {"approved","changes-required"} or not str(result.get("note","")).strip():
+            raise ValueError("Every criterion requires a decision and specific note")
+    return all(r["status"]=="approved" for r in judgements.values()) and all(report["technical_checks"].values())

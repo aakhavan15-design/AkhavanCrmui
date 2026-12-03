@@ -210,7 +210,7 @@ return errors;
 }"""
 
 
-def render_proof(html_file, target, chromium=None):
+def render_proof(html_file, target, chromium=None, dom_check=CHECK_DOM):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=chromium)
         page = browser.new_page(viewport={"width": 670, "height": 940})
@@ -248,7 +248,7 @@ def render_proof(html_file, target, chromium=None):
             missing = sorted(f"U+{ord(c):04X}" for c in characters if not font.has_glyph(ord(c),fallback=False))
             if missing:
                 raise ValueError(f"{path.name}: missing glyphs {', '.join(missing)}")
-        result = page.evaluate(CHECK_DOM)
+        result = page.evaluate(dom_check)
         if result:
             raise ValueError("; ".join(result))
         page.pdf(path=target, print_background=True, prefer_css_page_size=True)

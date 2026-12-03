@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "title": "ISTAK / هلو",
+  "brief": "Half-page ingredient composition. The whole and sliced fruit share the bottle’s ground plane and overlap only the lower contour.",
+  "pages": [
+    {
+      "number": 4,
+      "section": "istak",
+      "reading_order": [
+        "IST-0223"
+      ]
+    }
+  ],
+  "light": {
+    "description": "Large angled softbox from upper left; retained supplier photograph lighting",
+    "cast": [
+      0.37,
+      0.13
+    ],
+    "softness": 1.05,
+    "strength": 0.83
+  },
+  "layers": [
+    {
+      "id": "persian-brand",
+      "kind": "brand",
+      "asset": "ak_fa_br",
+      "anchor": [
+        136,
+        24
+      ],
+      "height_mm": 7,
+      "depth": 90
+    },
+    {
+      "id": "peach-stone",
+      "kind": "surface",
+      "asset": "limestone",
+      "anchor": [
+        88,
+        175
+      ],
+      "height_mm": 27,
+      "depth": -4,
+      "ground_mm": 159
+    },
+    {
+      "id": "IST-0223",
+      "kind": "product",
+      "asset": "IST-0223",
+      "anchor": [
+        104,
+        158
+      ],
+      "height_mm": 78,
+      "depth": 2,
+      "support": "peach-stone"
+    },
+    {
+      "id": "fresh-peach",
+      "kind": "ingredient",
+      "asset": "peach",
+      "anchor": [
+        73,
+        160
+      ],
+      "height_mm": 29,
+      "depth": 4,
+      "target": "IST-0223",
+      "support": "peach-stone"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "peach-half",
+      "format": "half-page",
+      "members": [
+        "IST-0223",
+        "peach-stone",
+        "fresh-peach"
+      ],
+      "intent": "One large glass bottle, peach skin and sliced flesh on a limestone presentation plane."
+    },
+    {
+      "id": "peach-ingredient",
+      "format": "ingredient-integrated",
+      "members": [
+        "IST-0223",
+        "fresh-peach"
+      ],
+      "intent": "The lower contour meets a verified flavor ingredient."
+    }
+  ],
+  "text": [
+    {
+      "id": "category-peach",
+      "value": "نوشیدنی هلو",
+      "box": [
+        25,
+        31,
+        118,
+        20
+      ],
+      "size_pt": 31,
+      "weight": 900,
+      "dir": "rtl"
+    },
+    {
+      "id": "deck-peach",
+      "value": "ایستک · نوشیدنی میوه‌ای",
+      "box": [
+        25,
+        52,
+        118,
+        9
+      ],
+      "size_pt": 10,
+      "weight": 500,
+      "dir": "rtl"
+    },
+    {
+      "id": "IST-0223-name",
+      "value": "نوشیدنی هلو",
+      "box": [
+        75,
+        188,
+        68,
+        8
+      ],
+      "size_pt": 10,
+      "weight": 700,
+      "dir": "rtl"
+    },
+    {
+      "id": "IST-0223-stock",
+      "value": "IST-0223",
+      "box": [
+        75,
+        196.5,
+        68,
+        5
+      ],
+      "size_pt": 7.6,
+      "weight": 500,
+      "dir": "ltr",
+      "sku": "IST-0223"
+    },
+    {
+      "id": "division-peach",
+      "value": "ISTAK  /  AKHAVAN",
+      "box": [
+        22,
+        221,
+        90,
+        6
+      ],
+      "size_pt": 8,
+      "weight": 700,
+      "dir": "ltr"
+    },
+    {
+      "id": "page-peach",
+      "value": "۰۴",
+      "box": [
+        123,
+        220.5,
+        20,
+        7
+      ],
+      "size_pt": 9,
+      "weight": 700,
+      "dir": "rtl"
+    }
+  ],
+  "scale": []
+}
